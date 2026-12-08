@@ -1,0 +1,2503 @@
+<!-- Pagina aonde mostrara o conteudo pratico e teorico da programação avançado -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- Titulo -->
+        <title>Além do Código - Avançado</title>
+
+        <!-- Criando arquivo css dessa pagina -->
+        <link rel="stylesheet" href="avancado.css">
+
+        <!-- Importando css que tem a animação -->
+        <link rel="stylesheet" href="transicao.css">
+
+        <!-- Ícone que aparece na aba do navegador -->
+        <link rel="icon" type="image/png" href="/img/logo-icone.png">
+    </head>
+    <body>
+
+        <!-- Cabeçalho do site -->
+        <header>
+            <!-- nav = usado para criar uma barra de navegação -->
+
+            <!-- Barra de navegação -->
+            <nav>
+                <!-- Texto 1 -->
+                <!-- <span> = adicionando a tag no html e usando no css para mudar a cor do texto dando destaque -->
+                    <a href="aprendizado-avancado.html" class="logo"><img src="/img/logo-icone.png" alt="Logo do Além do Código">
+                        <h1>Além do <span>Código</span></h1>
+                    </a>
+                
+                <!-- <ul> = lista não ordenada -->
+                <!-- Links -->
+                <ul>
+                    <!-- <li> = cada elemento da lista -->
+                    <!-- utilizando a class ativo no inicio pq a pagina que esta aberta no momento tera destaque na ... -->
+                    <!-- barra de navegação -->
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="introducao.html">Introdução</a></li>
+                    <li><a href="niveis.html" class="ativo">Aprendizado</a></li>
+                    <li><a href="linguagens.html">Linguagens</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- conteudo principal da pagina -->
+        <main>
+            <!-- Seção de introdução do aprendizado avançado -->
+            <section id="inicio">
+
+                <!-- Mostrando o nível do aprendizado destacado -->
+                <span class="nivel">Aprendizado - Avançado</span>
+
+                <!-- Título principal -->
+                <h1>
+                    Explorando conceitos <span>Avançados</span> de Programação
+                </h1>
+
+                <!-- Parágrafo de apresentação -->
+                <p>
+                    Agora que você já conhece os principais fundamentos da programação,
+                    vamos aprofundar seus conhecimentos! Aqui você aprenderá a utilizar
+                    bibliotecas, trabalhar com programação orientada a objetos e conhecer
+                    diferentes estruturas de dados, como listas, filas, pilhas e
+                    tabelas hash.
+                </p>
+
+            </section>
+
+            <!-- Seção com todos os conteúdos do aprendizado avançado -->
+            <section id="conteudo-aprendizado">
+
+                <!-- Div que agrupa todos os conteúdos -->
+                <div class="conteudo-aula">
+
+                    <!-- Conteúdo sobre bibliotecas -->
+                    <article class="topico-aula">
+
+                        <!-- Título -->
+                        <h2>1. O que são Bibliotecas?</h2>
+
+                        <!-- Explicação -->
+                        <p>
+                            Em programação, bibliotecas são conjuntos de funcionalidades
+                            já desenvolvidas que podemos utilizar em nossos programas.
+                            Elas permitem realizar tarefas sem precisar escrever todo
+                            o código do zero, facilitando o desenvolvimento e
+                            economizando tempo.
+                        </p>
+
+                        <!-- Exemplo de importação de uma biblioteca -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Título -->
+                            <h3>Como importar uma biblioteca?</h3>
+
+                            <!-- Explicação -->
+                            <p>
+                                Para utilizar uma biblioteca, primeiro precisamos importá-la
+                                com o comando <code>import</code>, seguido do nome da biblioteca.
+                                Depois disso, podemos acessar suas funcionalidades utilizando
+                                o nome da biblioteca seguido de um ponto.
+                            </p>
+
+                            <!-- Código Python -->
+                            <pre><code>
+                        import math
+
+                        # Utilizando uma função da biblioteca math
+                        resultado = math.sqrt(25)
+
+                        print(resultado)
+                            </code></pre>
+
+                            <!-- Explicação do código -->
+                            <div class="exemplo-codigo">
+
+                                <p>
+                                    <strong>import math:</strong> importa a biblioteca
+                                    <code>math</code>, que oferece funções matemáticas.
+                                </p>
+
+                                <p>
+                                    <strong>math.sqrt(25):</strong> utiliza a função
+                                    <code>sqrt()</code> da biblioteca para calcular a raiz
+                                    quadrada de 25.
+                                </p>
+
+                                <p>
+                                    <strong>Resultado:</strong> o programa exibirá <code>5.0</code> no terminal.
+                                </p>
+
+                                <p>
+                                    <strong>Outras formas de importar:</strong> também é possível
+                                    importar apenas uma função, com <code>from math import sqrt</code>,
+                                    e utilizá-la diretamente, como em <code>sqrt(25)</code>. Outra opção
+                                    é dar um apelido à biblioteca com <code>import math as m</code>,
+                                    utilizando depois <code>m.sqrt(25)</code>.
+                                </p>
+
+                            </div>
+                        </div>
+
+                        <!-- Apresentando algumas bibliotecas Python -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Título -->
+                            <h3>Principais bibliotecas do Python</h3>
+
+                            <!-- Introdução -->
+                            <p>
+                                O Python possui diversas bibliotecas que facilitam o desenvolvimento
+                                de programas. Cada uma oferece funcionalidades específicas,
+                                permitindo trabalhar com diferentes tipos de tarefas.
+                                Conheça algumas das principais:
+                            </p>
+
+                            <!-- Lista de bibliotecas -->
+                            <ul>
+
+                                <li>
+                                    <strong>math:</strong> oferece funções matemáticas,
+                                    como raiz quadrada, potência e arredondamento.
+                                </li>
+
+                                <li>
+                                    <strong>random:</strong> permite gerar números aleatórios,
+                                    escolher elementos de listas e embaralhar valores.
+                                </li>
+
+                                <li>
+                                    <strong>datetime:</strong> permite trabalhar com datas,
+                                    horários e intervalos de tempo.
+                                </li>
+
+                                <li>
+                                    <strong>statistics:</strong> oferece funções estatísticas,
+                                    como cálculo de média, mediana e desvio padrão.
+                                </li>
+
+                                <li>
+                                    <strong>json:</strong> permite converter e manipular dados
+                                    no formato JSON, muito utilizado na comunicação entre sistemas.
+                                </li>
+
+                            </ul>
+
+                            <!-- Observação -->
+                            <p>
+                                Essas bibliotecas já fazem parte da instalação padrão do Python,
+                                portanto não precisamos instalá-las separadamente. Todas são
+                                importadas da mesma forma que a biblioteca <code>math</code>,
+                                utilizando o comando <code>import</code>.
+                            </p>
+
+                        </div>
+                    </article>
+
+                    <!-- Segundo assunto: Programação Orientada a Objetos -->
+                    <article class="topico-aula">
+
+                        <!-- Texto 2 -->
+                        <h2>2. Programação Orientada a Objetos (POO)</h2>
+
+                        <!-- Paragrafo -->
+                        <p>
+                            A Programação Orientada a Objetos (POO) é um paradigma de programação
+                            que organiza o código por meio de classes e objetos. Com ela, podemos
+                            representar elementos do mundo real ou de um sistema, agrupando suas
+                            características e funcionalidades em uma mesma estrutura.
+                        </p>
+
+                        <!-- Introdução à Programação Orientada a Objetos -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>O que é Programação Orientada a Objetos?</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Na POO, podemos representar elementos por meio de objetos.
+                                Por exemplo, em um sistema escolar, podemos representar um aluno
+                                com informações como nome, idade e matrícula, além de funcionalidades,
+                                como exibir seus dados.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Dessa forma, conseguimos organizar as informações e funcionalidades
+                                relacionadas a cada elemento, deixando o código mais organizado,
+                                reutilizável e fácil de manter.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Para trabalhar com esse paradigma, utilizamos principalmente
+                                <strong>classes</strong> e <strong>objetos</strong>, que são os
+                                conceitos fundamentais da Programação Orientada a Objetos.
+                            </p>
+
+                        </div>
+
+                        <!-- Explicando classes e objetos -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>O que são classes e objetos?</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Uma <strong>classe</strong> funciona como um modelo utilizado para
+                                criar objetos. Nela, definimos quais características e funcionalidades
+                                os objetos criados a partir dela poderão possuir.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Já um <strong>objeto</strong> é uma instância de uma classe, ou seja,
+                                é um elemento criado a partir daquele modelo. Cada objeto pode possuir
+                                seus próprios valores para as características definidas na classe.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Por exemplo, podemos criar uma classe chamada <code>Aluno</code>,
+                                que define características como nome e idade. A partir dela,
+                                podemos criar diferentes objetos, representando alunos distintos.
+                            </p>
+
+                        </div>
+
+                        <!-- Exemplo de criação de classes e objetos -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>Exemplo: criando uma classe e seus objetos</h3>
+
+                            <!-- Criando uma classe chamada Aluno -->
+                            <pre><code>
+                        class Aluno:
+                            def apresentar(self):
+                                print("Sou um aluno!")
+
+                        aluno1 = Aluno()
+                        aluno2 = Aluno()
+
+                        aluno1.apresentar()
+                        aluno2.apresentar()</code></pre>
+
+                        </div>
+
+                        <!-- Explicação sobre a criação de classes e objetos -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>Entendendo o código</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                A palavra-chave <code>class</code> cria uma classe, que funciona
+                                como um modelo para criar objetos. Nesse exemplo, criamos
+                                a classe <code>Aluno</code>.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Dentro dela, utilizamos <code>def</code> para criar o método
+                                <code>apresentar()</code>, responsável por executar uma funcionalidade.
+                                Atenção à indentação: o método precisa ficar um nível à frente
+                                da palavra <code>class</code>, para o Python saber que ele
+                                pertence à classe.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                O parâmetro <code>self</code> representa o objeto que está utilizando
+                                o método. Quando chamamos <code>aluno1.apresentar()</code>, o Python
+                                passa o objeto <code>aluno1</code> automaticamente para o <code>self</code>.
+                                Por isso, todo método de uma classe deve ter o <code>self</code>
+                                como primeiro parâmetro.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Em seguida, utilizamos <code>Aluno()</code> para criar dois objetos:
+                                <code>aluno1</code> e <code>aluno2</code>, ambos criados a partir
+                                da mesma classe.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Por fim, chamamos o método de cada objeto. Assim, cada um executa
+                                sua funcionalidade e exibe a mensagem no terminal. Como os dois
+                                objetos usam o mesmo método, a mensagem <code>Sou um aluno!</code>
+                                aparecerá duas vezes.
+                            </p>
+
+                        </div>
+
+                        <!-- Exercício prático sobre classes e objetos -->
+                        <div class="exercicio-pratico">
+
+                            <!-- Texto 3 -->
+                            <h3>Hora de praticar!</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Agora é sua vez de criar uma classe e utilizar objetos para
+                                executar uma funcionalidade simples em Python.
+                            </p>
+
+                            <!-- Texto 4 -->
+                            <h4>Sons de animais</h4>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Crie uma classe chamada <code>Animal</code> que possua um método
+                                chamado <code>emitir_som()</code>. Esse método deve utilizar
+                                <code>print()</code> para mostrar a mensagem
+                                <code>"Eu sou um animal!"</code>.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p><strong>O programa deve:</strong></p>
+
+                            <!-- Lista não ordenada -->
+                            <ul>
+                                <li>Criar a classe <code>Animal</code>.</li>
+                                <li>Criar o método <code>emitir_som()</code> utilizando <code>self</code>.</li>
+                                <li>Criar dois objetos a partir da classe: <code>animal1</code> e <code>animal2</code>.</li>
+                                <li>Chamar o método de cada objeto para exibir a mensagem na tela.</li>
+                            </ul>
+
+                        </div>
+
+                        <!-- Editor de código do exercício de POO -->
+                        <div class="editor-codigo">
+
+                            <!-- Cabeçalho do editor -->
+                            <div class="editor-cabecalho">
+                                <span>Python</span>
+                                <span>main.py</span>
+                            </div>
+
+                            <!-- Campo para o aluno escrever o código -->
+                            <textarea id="codigoAlunoPOO" placeholder="Escreva seu código Python aqui..."></textarea>
+
+                            <!-- Botão para executar o código -->
+                            <button id="executarCodigoPOO">
+                                Run Code
+                            </button>
+
+                        </div>
+
+                        <!-- Terminal do exercício de POO -->
+                        <div class="terminal">
+
+                            <!-- Cabeçalho do terminal -->
+                            <div class="terminal-cabecalho">
+                                <span>Terminal</span>
+                            </div>
+
+                            <!-- Área onde o JavaScript exibirá o resultado -->
+                            <div id="saidaTerminalPOO">
+                                <p>Aguardando execução do código...</p>
+                            </div>
+
+                        </div>
+
+                        <!-- Explicando o construtor -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>O que é o construtor __init__()?</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                O construtor é um método especial utilizado para inicializar
+                                um objeto no momento em que ele é criado. Em Python, utilizamos
+                                <code>__init__()</code> para definir os atributos que cada objeto
+                                deverá possuir.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Os parâmetros definidos no construtor recebem as informações
+                                fornecidas durante a criação do objeto. Dessa forma, podemos
+                                inicializar seus atributos sem precisar atribuir cada valor
+                                separadamente depois.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Atenção ao nome: <code>__init__</code> é escrito com dois
+                                underscores antes e dois depois. Se o nome estiver diferente,
+                                o Python não o reconhecerá como construtor.
+                            </p>
+
+                        </div>
+
+                        <!-- Exemplo de utilização do construtor -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>Exemplo: utilizando o construtor</h3>
+
+                            <!-- Exemplo em Python -->
+                            <pre><code>
+                        class Aluno:
+                            def __init__(self, nome, idade):
+                                self.nome = nome
+                                self.idade = idade
+
+                            def apresentar(self):
+                                print("Nome:", self.nome)
+                                print("Idade:", self.idade)
+
+
+                        aluno1 = Aluno("Carlos", 18)
+                        aluno2 = Aluno("Mariana", 20)
+
+                        aluno1.apresentar()
+                        aluno2.apresentar()</code></pre>
+
+                        </div>
+
+                        <!-- Explicando o funcionamento do construtor -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>Entendendo o código</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                O método <code>__init__()</code> é chamado automaticamente quando
+                                criamos um objeto. Nesse exemplo, ele recebe os parâmetros
+                                <code>nome</code> e <code>idade</code>, que representam as informações
+                                que serão fornecidas durante a criação de cada aluno.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                As instruções <code>self.nome = nome</code> e
+                                <code>self.idade = idade</code> armazenam os valores recebidos
+                                nos atributos do próprio objeto. Assim, cada aluno possui
+                                suas próprias informações.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Ao escrever <code>Aluno("Carlos", 18)</code>, criamos um objeto
+                                da classe <code>Aluno</code> e passamos o nome e a idade para
+                                o construtor. O mesmo acontece em <code>Aluno("Mariana", 20)</code>,
+                                criando outro objeto com informações diferentes.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Por fim, quando chamamos <code>aluno1.apresentar()</code> e
+                                <code>aluno2.apresentar()</code>, o método utiliza os atributos
+                                de cada objeto para exibir seus respectivos nomes e idades
+                                no terminal. Dessa forma, podemos utilizar o mesmo método
+                                para apresentar informações de diferentes objetos.
+                            </p>
+
+                        </div>
+
+                        <!-- Exercício prático sobre construtores -->
+                        <div class="exercicio-pratico">
+
+                            <!-- Texto 3 -->
+                            <h3>Hora de praticar!</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Agora é sua vez de criar uma classe utilizando o construtor
+                                <code>__init__()</code> para inicializar os atributos de seus objetos.
+                            </p>
+
+                            <!-- Texto 4 -->
+                            <h4>Cadastro de produtos</h4>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Crie uma classe chamada <code>Produto</code> que possua um construtor
+                                responsável por receber o nome e o preço de um produto.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p><strong>O programa deve:</strong></p>
+
+                            <!-- Lista não ordenada -->
+                            <ul>
+                                <li>Criar a classe <code>Produto</code>.</li>
+                                <li>Utilizar <code>__init__()</code> para receber o nome e o preço.</li>
+                                <li>Armazenar as informações nos atributos utilizando <code>self</code>.</li>
+                                <li>Criar um método chamado <code>mostrar_produto()</code> para apresentar os dados.</li>
+                                <li>Criar dois objetos com produtos e preços diferentes.</li>
+                                <li>Chamar o método de cada objeto para apresentar suas informações.</li>
+                            </ul>
+
+                        </div>
+
+                        <!-- Editor de código do exercício de construtores -->
+                        <div class="editor-codigo">
+
+                            <!-- Cabeçalho do editor -->
+                            <div class="editor-cabecalho">
+                                <span>Python</span>
+                                <span>main.py</span>
+                            </div>
+
+                            <!-- Campo para escrever o código -->
+                            <textarea id="codigoAlunoConstrutor" placeholder="Escreva seu código Python aqui..."></textarea>
+
+                            <!-- Botão para executar o código -->
+                            <button id="executarCodigoConstrutor">
+                                Run Code
+                            </button>
+
+                        </div>
+
+                        <!-- Terminal do exercício de construtores -->
+                        <div class="terminal">
+
+                            <!-- Cabeçalho do terminal -->
+                            <div class="terminal-cabecalho">
+                                <span>Terminal</span>
+                            </div>
+
+                            <!-- Área onde o JavaScript exibirá o resultado -->
+                            <div id="saidaTerminalConstrutor">
+                                <p>Aguardando execução do código...</p>
+                            </div>
+
+                        </div>
+
+                                            <!-- Introduzindo herança -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>O que é herança?</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                A herança é um conceito da Programação Orientada a Objetos
+                                que permite que uma classe herde atributos e métodos de
+                                outra classe. Dessa forma, podemos reaproveitar funcionalidades
+                                sem precisar escrever o mesmo código novamente.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                A classe que fornece suas características é chamada de
+                                <strong>classe pai</strong>, enquanto a classe que herda essas
+                                características é chamada de <strong>classe filha</strong>.
+                                Em Python, indicamos essa relação colocando o nome da classe
+                                pai entre parênteses durante a criação da classe filha.
+                            </p>
+
+                        </div>
+
+                        <!-- Exemplo de herança -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>Exemplo de herança em Python</h3>
+
+                            <!-- Exemplo de código -->
+                            <pre><code>
+                        class Animal:
+                            def emitir_som(self):
+                                print("O animal está fazendo um som.")
+
+
+                        class Cachorro(Animal):
+                            pass
+
+
+                        class Gato(Animal):
+                            pass
+
+
+                        cachorro = Cachorro()
+                        gato = Gato()
+
+                        cachorro.emitir_som()
+                        gato.emitir_som()</code></pre>
+
+                        </div>
+
+                        <!-- Explicando o funcionamento da herança -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>Entendendo o código</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                A classe <code>Animal</code> é a classe pai e possui o método
+                                <code>emitir_som()</code>. As classes <code>Cachorro</code>
+                                e <code>Gato</code> são classes filhas, pois herdam as
+                                características de <code>Animal</code>.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Ao escrever <code>class Cachorro(Animal)</code> e
+                                <code>class Gato(Animal)</code>, indicamos que essas classes
+                                devem herdar os métodos e atributos da classe <code>Animal</code>.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                A palavra-chave <code>pass</code> é utilizada quando não queremos
+                                adicionar nenhuma instrução dentro de uma classe ou função.
+                                Ela funciona como uma instrução vazia, permitindo que a estrutura
+                                seja criada sem apresentar um erro.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Por fim, criamos os objetos <code>cachorro</code> e
+                                <code>gato</code>. Ao chamar <code>emitir_som()</code> por meio
+                                deles, ambos executam o método herdado de <code>Animal</code>,
+                                sem precisar que ele seja criado novamente em cada classe.
+                                Repare que a mensagem exibida será a mesma para os dois,
+                                já que nenhum deles possui um método próprio.
+                            </p>
+
+                        </div>
+
+                        <!-- Exercício prático sobre herança -->
+                        <div class="exercicio-pratico">
+
+                            <!-- Texto 4 -->
+                            <h3>Hora de praticar!</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Agora é sua vez de utilizar a herança para criar classes
+                                que compartilham uma mesma funcionalidade, sem precisar
+                                repetir código.
+                            </p>
+
+                            <!-- Texto 5 -->
+                            <h4>Funcionários de uma empresa</h4>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Imagine uma empresa com diferentes cargos, onde todos os funcionários
+                                têm uma ação em comum: trabalhar. Crie uma classe chamada
+                                <code>Funcionario</code> com um método chamado <code>trabalhar()</code>,
+                                que utilize <code>print()</code> para mostrar a mensagem
+                                <code>"O funcionário está trabalhando!"</code>.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Em seguida, crie duas classes chamadas <code>Gerente</code>
+                                e <code>Desenvolvedor</code>, que devem herdar de
+                                <code>Funcionario</code>.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p><strong>O programa deve:</strong></p>
+
+                            <!-- Lista não ordenada -->
+                            <ul>
+                                <li>Criar a classe <code>Funcionario</code> com o método <code>trabalhar()</code> utilizando <code>self</code>.</li>
+                                <li>Criar as classes <code>Gerente</code> e <code>Desenvolvedor</code> herdando de <code>Funcionario</code>.</li>
+                                <li>Utilizar <code>pass</code> nas classes filhas, pois elas não terão código próprio.</li>
+                                <li>Criar um objeto de cada classe filha: <code>gerente1</code> e <code>dev1</code>.</li>
+                                <li>Chamar o método <code>trabalhar()</code> por meio dos dois objetos.</li>
+                            </ul>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                <strong>Dica:</strong> as classes <code>Gerente</code> e
+                                <code>Desenvolvedor</code> não possuem o método
+                                <code>trabalhar()</code>, mas ainda assim conseguem usá-lo.
+                                Isso acontece porque elas herdaram esse método de
+                                <code>Funcionario</code>.
+                            </p>
+
+                        </div>
+
+                        <!-- Editor de código do exercício de herança -->
+                        <div class="editor-codigo">
+
+                            <!-- Cabeçalho do editor -->
+                            <div class="editor-cabecalho">
+                                <span>Python</span>
+                                <span>main.py</span>
+                            </div>
+
+                            <!-- Campo para escrever o código -->
+                            <textarea id="codigoAlunoHeranca" placeholder="Escreva seu código Python aqui..."></textarea>
+
+                            <!-- Botão para executar o código -->
+                            <button id="executarCodigoHeranca">
+                                Run Code
+                            </button>
+
+                        </div>
+
+                            <!-- Terminal do exercício de herança -->
+                        <div class="terminal">
+
+                            <!-- Cabeçalho do terminal -->
+                            <div class="terminal-cabecalho">
+                                <span>Terminal</span>
+                            </div>
+
+                            <!-- Área onde o JavaScript exibirá o resultado -->
+                            <div id="saidaTerminalHeranca">
+                                <p>Aguardando execução do código...</p>
+                            </div>
+
+                        </div>
+
+                        <!-- Introduzindo polimorfismo -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>O que é polimorfismo?</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                O polimorfismo é um conceito da Programação Orientada a Objetos
+                                que permite que diferentes classes utilizem métodos com o mesmo
+                                nome, mas apresentem comportamentos diferentes.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Dessa forma, podemos chamar um mesmo método em objetos de classes
+                                diferentes, fazendo com que cada um execute uma funcionalidade
+                                de acordo com sua própria classe. A palavra "polimorfismo"
+                                significa, justamente, "muitas formas".
+                            </p>
+
+                        </div>
+
+                        <!-- Exemplo de polimorfismo -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>Exemplo de polimorfismo em Python</h3>
+
+                            <!-- Exemplo de código -->
+                            <pre><code>
+                        class Cachorro:
+                            def emitir_som(self):
+                                print("Au au!")
+
+                        class Gato:
+                            def emitir_som(self):
+                                print("Miau!")
+
+                        class Vaca:
+                            def emitir_som(self):
+                                print("Muuu!")
+
+
+                        animais = [Cachorro(), Gato(), Vaca()]
+
+                        for animal in animais:
+                            animal.emitir_som()</code></pre>
+
+                        </div>
+
+                        <!-- Explicando o funcionamento do polimorfismo -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>Entendendo o código</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Primeiro, criamos as classes <code>Cachorro</code>,
+                                <code>Gato</code> e <code>Vaca</code>. Cada uma possui
+                                um método chamado <code>emitir_som()</code>, responsável
+                                por apresentar um som diferente.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Em seguida, criamos uma lista chamada <code>animais</code>,
+                                armazenando um objeto de cada classe. Assim, temos diferentes
+                                objetos reunidos em uma mesma lista.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                O laço <code>for</code> percorre os elementos da lista e,
+                                para cada objeto, chama o método <code>emitir_som()</code>.
+                                Como cada classe possui sua própria implementação desse método,
+                                o resultado apresentado é diferente para cada animal.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Esse comportamento representa o polimorfismo: utilizamos
+                                o mesmo método em diferentes objetos, mas cada um executa
+                                uma funcionalidade de acordo com sua própria classe. Repare
+                                que o laço não precisa saber qual é o tipo de cada animal:
+                                basta que todos possuam o método <code>emitir_som()</code>.
+                            </p>
+
+                        </div>
+                        <!-- Exercício prático sobre polimorfismo -->
+                        <div class="exercicio-pratico">
+
+                            <!-- Texto 4 -->
+                            <h3>Hora de praticar!</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Agora é sua vez de utilizar o polimorfismo para fazer com que
+                                diferentes classes executem métodos com o mesmo nome,
+                                mas apresentem resultados diferentes.
+                            </p>
+
+                            <!-- Texto 5 -->
+                            <h4>Meios de transporte</h4>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Crie três classes chamadas <code>Carro</code>,
+                                <code>Moto</code> e <code>Aviao</code>. Cada classe deve
+                                possuir um método chamado <code>mover()</code>, utilizando
+                                <code>print()</code> para apresentar uma mensagem diferente
+                                sobre como cada transporte se movimenta.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p><strong>O programa deve:</strong></p>
+
+                            <!-- Lista não ordenada -->
+                            <ul>
+                                <li>Criar as três classes: <code>Carro</code>, <code>Moto</code> e <code>Aviao</code>.</li>
+                                <li>Criar o método <code>mover()</code> em cada classe.</li>
+                                <li>Apresentar uma mensagem diferente em cada método.</li>
+                                <li>Criar uma lista contendo um objeto de cada classe.</li>
+                                <li>Utilizar um laço <code>for</code> para percorrer a lista e chamar o método <code>mover()</code> de cada objeto.</li>
+                            </ul>
+
+                            <!-- Paragrafo com dicas -->
+                            <p>
+                                <strong>Dica:</strong> Para criar a lista com os objetos, utilize
+                                a estrutura <code>[Carro(), Moto(), Aviao()]</code>. Depois,
+                                utilize <code>for</code> para percorrer a lista e chamar
+                                <code>mover()</code> de cada objeto.
+                            </p>
+
+                        </div>
+
+                        <!-- Editor de código do exercício de polimorfismo -->
+                        <div class="editor-codigo">
+
+                            <!-- Cabeçalho do editor -->
+                            <div class="editor-cabecalho">
+                                <span>Python</span>
+                                <span>main.py</span>
+                            </div>
+
+                            <!-- Campo para escrever o código -->
+                            <textarea id="codigoAlunoPolimorfismo" placeholder="Escreva seu código Python aqui..."></textarea>
+
+                            <!-- Botão para executar o código -->
+                            <button id="executarCodigoPolimorfismo">
+                                Run Code
+                            </button>
+
+                        </div>
+
+                        <!-- Terminal do exercício de polimorfismo -->
+                        <div class="terminal">
+
+                            <!-- Cabeçalho do terminal -->
+                            <div class="terminal-cabecalho">
+                                <span>Terminal</span>
+                            </div>
+
+                            <!-- Área onde o JavaScript exibirá o resultado -->
+                            <div id="saidaTerminalPolimorfismo">
+                                <p>Aguardando execução do código...</p>
+                            </div>
+
+                        </div>
+
+                        <!-- Introduzindo sobrescrita de métodos -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>O que é sobrescrita de métodos?</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                A sobrescrita de métodos acontece quando uma classe filha
+                                cria sua própria versão de um método que já existe na
+                                classe pai. Dessa forma, podemos modificar o comportamento
+                                de uma funcionalidade herdada sem alterar o método original.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Para realizar a sobrescrita, basta declarar na classe filha
+                                um método com o mesmo nome do método herdado, permitindo
+                                que o objeto utilize a nova implementação em vez da original.
+                            </p>
+
+                        </div>
+
+                        <!-- Exemplo de sobrescrita de métodos -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>Exemplo de sobrescrita de métodos em Python</h3>
+
+                            <!-- Exemplo de código -->
+                            <pre><code>
+                        class Animal:
+                            def emitir_som(self):
+                                print("O animal está fazendo um som.")
+
+
+                        class Cachorro(Animal):
+                            def emitir_som(self):
+                                print("Au au!")
+
+
+                        class Gato(Animal):
+                            def emitir_som(self):
+                                print("Miau!")
+
+
+                        animal = Animal()
+                        cachorro = Cachorro()
+                        gato = Gato()
+
+                        animal.emitir_som()
+                        cachorro.emitir_som()
+                        gato.emitir_som()</code></pre>
+
+                        </div>
+
+                        <!-- Explicando o funcionamento da sobrescrita de métodos -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>Entendendo o código</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Primeiro, criamos a classe <code>Animal</code>, que possui
+                                o método <code>emitir_som()</code>. Esse método apresenta
+                                uma mensagem genérica sobre o som de um animal.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Em seguida, criamos as classes <code>Cachorro</code> e
+                                <code>Gato</code>, que herdam de <code>Animal</code>.
+                                Porém, cada uma declara novamente o método
+                                <code>emitir_som()</code>, criando sua própria implementação.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Ao fazer isso, as classes filhas sobrescrevem o método
+                                herdado. Assim, quando chamamos <code>emitir_som()</code>
+                                por meio de um objeto <code>Cachorro</code> ou
+                                <code>Gato</code>, é executada a versão definida em sua
+                                própria classe, e não a versão original de <code>Animal</code>.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Por fim, criamos três objetos e chamamos o mesmo método
+                                em cada um deles. O objeto <code>animal</code> apresenta
+                                a mensagem original, enquanto <code>cachorro</code> e
+                                <code>gato</code> apresentam suas próprias mensagens.
+                            </p>
+
+                        </div>
+
+                        <!-- Exercício prático sobre sobrescrita de métodos -->
+                        <div class="exercicio-pratico">
+
+                            <!-- Texto 4 -->
+                            <h3>Hora de praticar!</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Agora é sua vez de utilizar a sobrescrita de métodos para
+                                modificar o comportamento de uma funcionalidade herdada.
+                            </p>
+
+                            <!-- Texto 5 -->
+                            <h4>Funcionários de uma empresa</h4>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Crie uma classe chamada <code>Funcionario</code> com um método
+                                chamado <code>apresentar_cargo()</code>, que utilize
+                                <code>print()</code> para mostrar a mensagem
+                                <code>"Sou um funcionário da empresa!"</code>.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Em seguida, crie duas classes chamadas <code>Gerente</code>
+                                e <code>Desenvolvedor</code>, que devem herdar de
+                                <code>Funcionario</code> e sobrescrever o método
+                                <code>apresentar_cargo()</code>, apresentando mensagens
+                                diferentes para cada cargo.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p><strong>O programa deve:</strong></p>
+
+                            <!-- Lista não ordenada -->
+                            <ul>
+                                <li>Criar a classe <code>Funcionario</code> com o método <code>apresentar_cargo()</code>.</li>
+                                <li>Criar as classes <code>Gerente</code> e <code>Desenvolvedor</code> herdando de <code>Funcionario</code>.</li>
+                                <li>Sobrescrever o método <code>apresentar_cargo()</code> nas duas classes filhas.</li>
+                                <li>Criar um objeto de cada classe.</li>
+                                <li>Chamar o método de cada objeto para mostrar as mensagens no terminal.</li>
+                            </ul>
+
+                        </div>
+
+                        <!-- Editor de código do exercício de sobrescrita -->
+                        <div class="editor-codigo">
+
+                            <!-- Cabeçalho do editor -->
+                            <div class="editor-cabecalho">
+                                <span>Python</span>
+                                <span>main.py</span>
+                            </div>
+
+                            <!-- Campo para escrever o código -->
+                            <textarea id="codigoAlunoSobrescrita" placeholder="Escreva seu código Python aqui..."></textarea>
+
+                            <!-- Botão para executar o código -->
+                            <button id="executarCodigoSobrescrita">
+                                Run Code
+                            </button>
+
+                        </div>
+
+                        <!-- Terminal do exercício de sobrescrita -->
+                        <div class="terminal">
+
+                            <!-- Cabeçalho do terminal -->
+                            <div class="terminal-cabecalho">
+                                <span>Terminal</span>
+                            </div>
+
+                            <!-- Área onde o JavaScript exibirá o resultado -->
+                            <div id="saidaTerminalSobrescrita">
+                                <p>Aguardando execução do código...</p>
+                            </div>
+
+                        </div>
+                    </article>
+
+                                    <!-- Terceiro assunto: Estruturas de dados -->
+                    <article class="topico-aula">
+
+                        <!-- Texto 3 -->
+                        <h2>3. Estruturas de dados</h2>
+
+                        <!-- Introduzindo listas -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>O que são listas?</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Uma lista é uma estrutura de dados utilizada para armazenar
+                                vários elementos em uma única variável. Esses elementos
+                                podem ser números, textos ou até mesmo outros tipos de dados.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Em Python, as listas são criadas utilizando colchetes
+                                <code>[]</code>, e seus elementos são separados por vírgulas.
+                                Cada elemento possui uma posição, chamada de índice,
+                                que começa em zero.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                As listas permitem adicionar, modificar e remover elementos,
+                                sendo muito úteis quando precisamos trabalhar com conjuntos
+                                de informações.
+                            </p>
+
+                        </div>
+
+                        <!-- Exemplo de criação e acesso aos elementos -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>Criando e acessando listas</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Para criar uma lista, basta definir uma variável e atribuir
+                                os elementos entre colchetes. Podemos acessar cada elemento
+                                utilizando seu índice, lembrando que a primeira posição é zero.
+                                No exemplo abaixo, <code>nomes[0]</code> mostra Ana e
+                                <code>nomes[2]</code> mostra Mariana.
+                            </p>
+
+                            <!-- Codigo -->
+                            <pre><code>
+                        nomes = ["Ana", "Carlos", "Mariana", "Pedro"]
+
+                        print(nomes[0])
+                        print(nomes[2])
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Manipulando listas -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>Adicionando, modificando e removendo elementos</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Python oferece alguns métodos que facilitam a manipulação
+                                de listas. Com eles, podemos inserir novos elementos,
+                                alterar informações existentes e remover elementos.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                O método <code>append()</code> adiciona um elemento ao final
+                                da lista, enquanto <code>insert()</code> permite escolher
+                                a posição em que o novo elemento será inserido.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Para modificar um elemento, basta acessar sua posição
+                                utilizando o índice e atribuir um novo valor.
+                                Já o método <code>remove()</code> remove um elemento
+                                pelo seu valor, e <code>pop()</code> remove um elemento
+                                pela sua posição.
+                            </p>
+
+                        </div>
+
+                        <!-- Exemplo de manipulação de listas -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>Exemplo de manipulação de listas</h3>
+
+                            <!-- Codigo -->
+                            <pre><code>
+                        frutas = ["Maçã", "Banana", "Uva"]
+
+                        # Adicionando elementos
+                        frutas.append("Laranja")
+                        frutas.insert(1, "Morango")
+
+                        # Modificando um elemento
+                        frutas[0] = "Abacaxi"
+
+                        # Removendo elementos
+                        frutas.remove("Uva")
+                        frutas.pop(1)
+
+                        # Mostrando a lista
+                        print(frutas)
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Explicando a manipulação de listas -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>Entendendo o código</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                O método <code>append()</code> adiciona um novo elemento
+                                ao final da lista. Já o método <code>insert()</code>
+                                permite escolher a posição em que o elemento será inserido.
+                                No exemplo, utilizamos <code>insert(1, "Morango")</code>
+                                para adicionar Morango na segunda posição.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Para modificar um elemento, utilizamos seu índice e atribuímos
+                                um novo valor. Ao escrever <code>frutas[0] = "Abacaxi"</code>,
+                                substituímos o elemento que estava na primeira posição.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                O método <code>remove()</code> exclui um elemento pelo seu valor.
+                                Por exemplo, <code>remove("Uva")</code> procura e remove
+                                a fruta Uva da lista.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Já o método <code>pop()</code> remove um elemento utilizando
+                                seu índice. No exemplo, <code>pop(1)</code> remove o elemento
+                                que está na segunda posição, que nesse momento é o Morango.
+                                Caso nenhum índice seja informado, ele remove o último
+                                elemento da lista.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Por fim, utilizamos <code>print()</code> para mostrar
+                                a lista após todas as modificações. O resultado será
+                                <code>['Abacaxi', 'Banana', 'Laranja']</code>.
+                            </p>
+
+                        </div>
+
+                        <!-- Percorrendo listas -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>Percorrendo uma lista com for</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Podemos utilizar a estrutura de repetição <code>for</code>
+                                para percorrer todos os elementos de uma lista. A cada
+                                repetição, uma variável recebe o próximo elemento,
+                                até que todos tenham sido acessados. No exemplo abaixo,
+                                a variável <code>fruta</code> recebe, uma de cada vez,
+                                as frutas da lista, que são exibidas uma por linha.
+                            </p>
+
+                            <!-- Codigo -->
+                            <pre><code>
+                        frutas = ["Maçã", "Banana", "Uva", "Laranja"]
+
+                        for fruta in frutas:
+                            print(fruta)
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Exercício sobre manipulação de listas -->
+                        <div class="exercicio-pratico">
+
+                            <!-- Texto 4 -->
+                            <h3>Exercício: Manipulando listas</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Crie uma lista chamada <code>nomes</code> com pelo menos
+                                três nomes. Em seguida, realize as seguintes operações:
+                            </p>
+
+                            <!-- Lista de instruções -->
+                            <ul>
+                                <li>Adicione dois novos nomes à lista.</li>
+                                <li>Modifique um dos nomes existentes.</li>
+                                <li>Remova um nome utilizando <code>remove()</code>.</li>
+                                <li>Remova outro nome utilizando <code>pop()</code>.</li>
+                                <li>Utilize um laço <code>for</code> para percorrer a lista e mostrar todos os nomes com <code>print()</code>.</li>
+                            </ul>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Ao terminar, confira se todos os nomes exibidos correspondem
+                                ao resultado esperado após as modificações. Se tiver dúvida,
+                                acompanhe a lista passo a passo, anotando como ela fica depois
+                                de cada operação.
+                            </p>
+
+                        </div>
+
+                        <!-- Editor de código do exercício -->
+                        <div class="editor-codigo">
+
+                            <!-- Cabeçalho do editor -->
+                            <div class="editor-cabecalho">
+                                <span>Python</span>
+                                <span>main.py</span>
+                            </div>
+
+                            <!-- Área de código -->
+                            <textarea id="codigoLista" placeholder="Digite seu código Python aqui..."></textarea>
+
+                            <!-- Botão para executar -->
+                            <button id="executarCodigoLista">Run Code</button>
+
+                        </div>
+
+                        <!-- Terminal de saída -->
+                        <div class="terminal">
+
+                            <!-- Cabeçalho do terminal -->
+                            <div class="terminal-cabecalho">
+                                <span>Terminal</span>
+                            </div>
+
+                            <!-- Resultado da execução -->
+                            <div id="saidaTerminalLista">
+                                <p>Aguardando execução do código...</p>
+                            </div>
+
+                        </div>
+
+                        <!-- Introduzindo listas duplamente ligadas -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>O que são listas duplamente ligadas?</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Uma lista duplamente ligada é uma estrutura de dados formada
+                                por elementos chamados de nós. Cada nó armazena uma informação
+                                e possui duas referências: uma que aponta para o nó anterior
+                                e outra que aponta para o próximo nó.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Essa estrutura permite percorrer os elementos tanto do início
+                                para o fim quanto do fim para o início, facilitando a navegação
+                                entre os nós. Você verá os dois percursos mais adiante.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Diferentemente das listas comuns do Python, os elementos
+                                não precisam ficar armazenados em posições consecutivas
+                                da memória. Eles são conectados por meio de referências.
+                                Uma referência funciona como um "caminho" que leva de um nó
+                                até outro. Quando um nó não tem vizinho, sua referência
+                                guarda o valor <code>None</code>, que significa "nenhum".
+                            </p>
+
+                        </div>
+
+                        <!-- Criando os nós da lista duplamente ligada -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>Criando os nós</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Para construir essa estrutura, primeiro precisamos criar
+                                uma classe chamada <code>No</code>. Ela será responsável
+                                por armazenar o valor e as referências dos nós vizinhos.
+                                Ao ser criado, o nó ainda não está conectado a ninguém,
+                                por isso <code>anterior</code> e <code>proximo</code>
+                                começam com <code>None</code>.
+                            </p>
+
+                            <!-- Codigo -->
+                            <pre><code>
+                        class No:
+                            def __init__(self, valor):
+                                self.valor = valor
+                                self.anterior = None
+                                self.proximo = None
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Conectando os nós -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>Conectando os nós</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Podemos criar vários objetos da classe <code>No</code>
+                                e conectar cada um deles utilizando os atributos
+                                <code>anterior</code> e <code>proximo</code>. Repare que
+                                a conexão é feita nos dois sentidos: se <code>no1</code>
+                                aponta para <code>no2</code> como próximo, então
+                                <code>no2</code> aponta de volta para <code>no1</code>
+                                como anterior.
+                            </p>
+
+                            <!-- Codigo -->
+                            <pre><code>
+                        no1 = No("Ana")
+                        no2 = No("Carlos")
+                        no3 = No("Mariana")
+
+                        no1.proximo = no2
+
+                        no2.anterior = no1
+                        no2.proximo = no3
+
+                        no3.anterior = no2
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Exemplo de percorrimento da lista duplamente ligada -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>Percorrendo a lista</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Depois de criar e conectar os nós, precisamos aprender
+                                a percorrê-los para visualizar os valores armazenados.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Para isso, utilizamos um laço <code>while</code>, começando
+                                pelo primeiro nó e avançando para o próximo até chegar
+                                ao final da lista. Como cada nó também conhece o anterior,
+                                podemos percorrer no sentido contrário, começando pelo
+                                último nó.
+                            </p>
+
+                            <!-- Codigo -->
+                            <pre><code>
+                        # Definindo o início da lista
+                        inicio = no1
+
+                        # Percorrendo do início para o fim
+                        atual = inicio
+
+                        while atual is not None:
+                            print(atual.valor)
+                            atual = atual.proximo
+
+                        # Percorrendo do fim para o início
+                        atual = no3
+
+                        while atual is not None:
+                            print(atual.valor)
+                            atual = atual.anterior
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Explicando o percorrimento da lista -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>Entendendo o código</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Primeiro, definimos <code>inicio = no1</code> para indicar
+                                qual é o primeiro nó da lista. Depois, criamos a variável
+                                <code>atual</code>, que será utilizada para percorrer os nós.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                A condição <code>while atual is not None</code> mantém
+                                o laço em execução enquanto existir um nó.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Dentro do laço, <code>print(atual.valor)</code> mostra
+                                o valor do nó atual. Em seguida,
+                                <code>atual = atual.proximo</code> avança para o próximo nó.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Quando chegamos ao último nó, sua referência
+                                <code>proximo</code> possui o valor <code>None</code>.
+                                Assim, o laço termina. Nesse primeiro percurso, serão
+                                exibidos Ana, Carlos e Mariana, nessa ordem.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                No segundo percurso, começamos pelo último nó com
+                                <code>atual = no3</code> e utilizamos
+                                <code>atual = atual.anterior</code> para voltar um nó
+                                a cada repetição. O primeiro nó possui <code>anterior</code>
+                                com valor <code>None</code>, então o laço termina nele.
+                                Dessa vez, serão exibidos Mariana, Carlos e Ana.
+                            </p>
+
+                        </div>
+
+                        <!-- Manipulando a lista duplamente ligada -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>Adicionando, modificando e removendo nós</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Para manipular nossa lista, podemos utilizar uma variável
+                                chamada <code>inicio</code>, que aponta para o primeiro nó.
+                                A partir dela, conseguimos acessar os demais elementos.
+                            </p>
+
+                            <!-- Codigo -->
+                            <pre><code>
+                        class No:
+                            def __init__(self, valor):
+                                self.valor = valor
+                                self.anterior = None
+                                self.proximo = None
+
+                        # Criando os nós
+                        no1 = No("Ana")
+                        no2 = No("Carlos")
+                        no3 = No("Mariana")
+
+                        # Conectando os nós
+                        no1.proximo = no2
+                        no2.anterior = no1
+                        no2.proximo = no3
+                        no3.anterior = no2
+
+                        # Definindo o início da lista
+                        inicio = no1
+
+                        # Adicionando um novo nó ao final
+                        novo = No("Pedro")
+                        ultimo = no3
+
+                        ultimo.proximo = novo
+                        novo.anterior = ultimo
+
+                        # Modificando um elemento
+                        no2.valor = "João"
+
+                        # Removendo o último nó
+                        ultimo = novo.anterior
+                        ultimo.proximo = None
+                        novo.anterior = None
+
+                        # Mostrando a lista
+                        atual = inicio
+
+                        while atual is not None:
+                            print(atual.valor)
+                            atual = atual.proximo
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Explicando a manipulação da lista duplamente ligada -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>Entendendo a manipulação da lista</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Primeiro, criamos a classe <code>No</code>, que representa
+                                cada elemento da lista. Ela possui três atributos:
+                                <code>valor</code>, que armazena a informação;
+                                <code>anterior</code>, que guarda a referência do nó anterior;
+                                e <code>proximo</code>, que guarda a referência do próximo nó.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Em seguida, criamos três nós utilizando a classe
+                                <code>No</code>: Ana, Carlos e Mariana. Depois, conectamos
+                                esses nós utilizando <code>proximo</code> e
+                                <code>anterior</code>, formando a lista.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Com <code>inicio = no1</code>, definimos o primeiro nó
+                                como o início da lista. Essa variável permite acessar
+                                a lista a partir do primeiro elemento.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Para adicionar um novo elemento ao final, criamos o nó
+                                <code>novo</code>, com o valor "Pedro". Depois, utilizamos
+                                <code>ultimo</code> para acessar o último nó atual, que é
+                                Mariana. Conectamos Pedro utilizando
+                                <code>ultimo.proximo = novo</code> e
+                                <code>novo.anterior = ultimo</code>. Como a lista é pequena,
+                                já sabemos que Mariana é o último nó. Em uma lista maior,
+                                seria necessário percorrer os nós até encontrar aquele
+                                cujo <code>proximo</code> é <code>None</code>.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Para modificar um elemento, utilizamos
+                                <code>no2.valor = "João"</code>. Dessa forma, alteramos
+                                o valor armazenado no segundo nó, que antes era Carlos.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Depois, removemos o último nó. Utilizamos
+                                <code>novo.anterior</code> para acessar o nó anterior a Pedro.
+                                Em seguida, definimos <code>ultimo.proximo = None</code> para
+                                desconectar Pedro da lista e
+                                <code>novo.anterior = None</code> para remover sua referência
+                                ao nó anterior.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Por fim, percorremos a lista a partir de <code>inicio</code>
+                                para mostrar o resultado. Como Pedro foi removido e Carlos
+                                foi substituído por João, serão exibidos Ana, João e Mariana.
+                            </p>
+
+                        </div>
+
+                        <!-- Exercício sobre listas duplamente ligadas -->
+                        <div class="exercicio-pratico">
+
+                            <!-- Texto 4 -->
+                            <h3>Exercício: Lista duplamente ligada</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Crie uma classe chamada <code>No</code> com os atributos
+                                <code>valor</code>, <code>anterior</code> e <code>proximo</code>.
+                                Em seguida, realize as seguintes operações:
+                            </p>
+
+                            <!-- Lista de instruções -->
+                            <ul>
+                                <li>Crie pelo menos três nós com nomes diferentes.</li>
+                                <li>Conecte os nós utilizando <code>anterior</code> e <code>proximo</code>.</li>
+                                <li>Defina uma variável chamada <code>inicio</code> para representar o primeiro nó.</li>
+                                <li>Adicione um novo nó ao final da lista.</li>
+                                <li>Modifique o valor de um dos nós existentes.</li>
+                                <li>Remova o último nó da lista.</li>
+                                <li>Utilize um <code>while</code> para percorrer a lista a partir de <code>inicio</code>, mostrando os valores com <code>print()</code>.</li>
+                            </ul>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Lembre-se de atualizar as referências dos nós ao adicionar
+                                ou remover elementos, mantendo as conexões da lista corretas.
+                                Ao adicionar ou remover um nó, não esqueça de atualizar
+                                os dois lados da conexão: <code>proximo</code> e
+                                <code>anterior</code>.
+                            </p>
+
+                        </div>
+
+                        <!-- Editor de código do exercício -->
+                        <div class="editor-codigo">
+
+                            <!-- Cabeçalho do editor -->
+                            <div class="editor-cabecalho">
+                                <span>Python</span>
+                                <span>main.py</span>
+                            </div>
+
+                            <!-- Área de código -->
+                            <textarea id="codigoListaDupla" placeholder="Digite seu código Python aqui..."></textarea>
+
+                            <!-- Botão para executar -->
+                            <button id="executarCodigoListaDupla">Run Code</button>
+
+                        </div>
+
+                        <!-- Terminal de saída -->
+                        <div class="terminal">
+
+                            <!-- Cabeçalho do terminal -->
+                            <div class="terminal-cabecalho">
+                                <span>Terminal</span>
+                            </div>
+
+                            <!-- Resultado da execução -->
+                            <div id="saidaTerminalListaDupla">
+                                <p>Aguardando execução do código...</p>
+                            </div>
+
+                        </div>
+
+                                            <!-- Introduzindo filas -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>O que são filas?</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Uma fila é uma estrutura de dados que organiza os elementos
+                                seguindo o princípio FIFO (First In, First Out), ou seja,
+                                o primeiro elemento que entra é o primeiro que sai.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Um exemplo do cotidiano é uma fila de pessoas em um banco:
+                                quem chega primeiro é atendido primeiro. Na programação,
+                                podemos utilizar filas para organizar tarefas, solicitações
+                                e processos que precisam ser executados em ordem.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Em Python, podemos implementar uma fila utilizando a biblioteca
+                                <code>collections</code>, que oferece a estrutura
+                                <code>deque</code>, permitindo adicionar elementos ao final
+                                e removê-los do início com eficiência.
+                            </p>
+
+                        </div>
+
+                        <!-- Criando e manipulando filas -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>Criando e manipulando filas</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Para utilizar o <code>deque</code>, precisamos importá-lo
+                                da biblioteca <code>collections</code>. Depois, podemos
+                                adicionar elementos ao final da fila com <code>append()</code>
+                                e remover o primeiro elemento com <code>popleft()</code>.
+                            </p>
+
+                            <!-- Codigo -->
+                            <pre><code>
+                        from collections import deque
+
+                        fila = deque()
+
+                        # Adicionando elementos
+                        fila.append("Ana")
+                        fila.append("Carlos")
+                        fila.append("Mariana")
+
+                        # Removendo o primeiro elemento
+                        fila.popleft()
+
+                        # Mostrando a fila
+                        print(fila)
+                            </code></pre>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Nesse exemplo, Ana, Carlos e Mariana entram na fila nessa ordem.
+                                Ao utilizar <code>popleft()</code>, Ana, que foi a primeira a
+                                entrar, é a primeira a sair. Por isso, o <code>print()</code>
+                                mostrará <code>deque(['Carlos', 'Mariana'])</code>, que representa
+                                os elementos que permaneceram na fila.
+                            </p>
+
+                        </div>
+
+                        <!-- Exercício sobre filas -->
+                        <div class="exercicio-pratico">
+
+                            <!-- Texto 4 -->
+                            <h3>Exercício: Manipulando filas</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Crie uma fila chamada <code>fila</code> utilizando
+                                <code>deque</code>. Em seguida, realize as seguintes operações:
+                            </p>
+
+                            <!-- Lista de instruções -->
+                            <ul>
+                                <li>Adicione pelo menos quatro nomes à fila utilizando <code>append()</code>.</li>
+                                <li>Remova os dois primeiros nomes utilizando <code>popleft()</code>.</li>
+                                <li>Adicione mais um nome ao final da fila.</li>
+                                <li>Utilize <code>print()</code> para mostrar todos os elementos da fila.</li>
+                            </ul>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Lembre-se de que uma fila segue o princípio FIFO:
+                                o primeiro elemento adicionado deve ser o primeiro removido.
+                            </p>
+
+                        </div>
+
+                        <!-- Editor de código do exercício -->
+                        <div class="editor-codigo">
+
+                            <!-- Cabeçalho do editor -->
+                            <div class="editor-cabecalho">
+                                <span>Python</span>
+                                <span>main.py</span>
+                            </div>
+
+                            <!-- Área de código -->
+                            <textarea id="codigoFila" placeholder="Digite seu código Python aqui..."></textarea>
+
+                            <!-- Botão para executar -->
+                            <button id="executarCodigoFila">Run Code</button>
+
+                        </div>
+
+                        <!-- Terminal de saída -->
+                        <div class="terminal">
+
+                            <!-- Cabeçalho do terminal -->
+                            <div class="terminal-cabecalho">
+                                <span>Terminal</span>
+                            </div>
+
+                            <!-- Resultado da execução -->
+                            <div id="saidaTerminalFila">
+                                <p>Aguardando execução do código...</p>
+                            </div>
+
+                        </div>
+
+                        <!-- Introduzindo pilhas -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>O que são pilhas?</h3>
+
+                            <p>
+                                Uma pilha é uma estrutura de dados que segue o princípio
+                                LIFO (Last In, First Out), que significa "o último a entrar
+                                é o primeiro a sair".
+                            </p>
+
+                            <p>
+                                Podemos imaginar uma pilha de pratos: quando colocamos um
+                                prato sobre os outros, ele fica no topo. Na hora de retirar,
+                                removemos primeiro o prato que foi colocado por último.
+                            </p>
+
+                            <p>
+                                Em Python, podemos utilizar listas para representar pilhas.
+                                O método <code>append()</code> adiciona elementos ao topo,
+                                enquanto <code>pop()</code> remove o último elemento.
+                            </p>
+
+                        </div>
+
+                        <!-- Exemplo de utilização de pilhas -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>Exemplo de Pilha em Python</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                No exemplo abaixo, criaremos uma pilha, adicionaremos três
+                                nomes e removeremos o último elemento inserido.
+                            </p>
+
+                            <!-- Codigo -->
+                            <pre><code>
+                        # Criando a pilha
+                        pilha = []
+
+                        # Adicionando elementos
+                        pilha.append("Ana")
+                        pilha.append("Carlos")
+                        pilha.append("Mariana")
+
+                        # Removendo o último elemento
+                        pilha.pop()
+
+                        # Mostrando a pilha
+                        print(pilha)
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Explicando o exemplo de pilhas -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>Entendendo o código</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Primeiro, criamos uma lista vazia chamada <code>pilha</code>,
+                                que será utilizada para armazenar os elementos.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Utilizamos <code>append()</code> para adicionar os nomes.
+                                Cada novo elemento é colocado no final da lista, representando
+                                o topo da pilha.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Em seguida, utilizamos <code>pop()</code> para remover
+                                o último elemento inserido. Como "Mariana" foi a última
+                                a entrar, ela é a primeira a sair.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Por fim, utilizamos <code>print()</code> para mostrar
+                                os elementos que permaneceram na pilha. O resultado será
+                                <code>['Ana', 'Carlos']</code>.
+                            </p>
+
+                        </div>
+
+                        <!-- Exercício sobre pilhas -->
+                        <div class="exercicio-pratico">
+
+                            <!-- Texto 4 -->
+                            <h3>Exercício: Manipulando uma pilha</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Crie uma pilha vazia chamada <code>pilha</code> e realize
+                                as seguintes operações:
+                            </p>
+
+                            <!-- Lista de instruções -->
+                            <ol>
+                                <li>Adicione pelo menos quatro nomes utilizando <code>append()</code>.</li>
+                                <li>Remova dois elementos utilizando <code>pop()</code>.</li>
+                                <li>Adicione mais um nome à pilha.</li>
+                                <li>Utilize <code>print()</code> para mostrar todos os elementos restantes.</li>
+                            </ol>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                <strong>Dica:</strong> lembre-se de que uma pilha segue o princípio LIFO:
+                                o último elemento adicionado é o primeiro a ser removido.
+                            </p>
+
+                        </div>
+
+                        <!-- Editor de código do exercício de pilhas -->
+                        <div class="editor-codigo">
+
+                            <!-- div com o texto no topo destacado -->
+                            <div class="editor-cabecalho">
+                                <span>Python</span>
+                                <span>main.py</span>
+                            </div>
+
+                            <!-- criando campo para o usuario digitar -->
+                            <textarea id="codigoAlunoPilha" placeholder="Escreva seu código Python aqui..."></textarea>
+
+                            <!-- botao para rodar o codigo -->
+                            <button id="executarCodigoPilha">
+                                Run Code
+                            </button>
+
+                        </div>
+
+                        <!-- Terminal do exercício de pilhas -->
+                        <div class="terminal">
+
+                            <!-- div com o texto do teminal no topo destacado -->
+                            <div class="terminal-cabecalho">
+                                <span>Terminal</span>
+                            </div>
+
+                            <!-- div aonde o js vai substituir o texto abaixo pelo texto feito pelo usuario -->
+                            <div id="saidaTerminalPilha">
+                                <p>Aguardando execução do código...</p>
+                            </div>
+
+                        </div>
+
+                        <!-- Introduzindo tabelas hash -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>O que são tabelas hash?</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Uma tabela hash é uma estrutura de dados utilizada para
+                                armazenar informações por meio de pares de chave e valor.
+                                Cada chave é utilizada para identificar e localizar
+                                rapidamente uma informação.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Para organizar os dados, uma tabela hash utiliza uma função
+                                hash, responsável por transformar uma chave em um índice
+                                que indica onde o valor será armazenado.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Em Python, os dicionários (<code>dict</code>) utilizam
+                                esse conceito. Assim, podemos adicionar, consultar,
+                                modificar e remover informações utilizando suas chaves.
+                                Em um dicionário, cada chave é única: não podem existir
+                                duas chaves iguais.
+                            </p>
+
+                        </div>
+
+                        <!-- Exemplo de utilização de tabela hash -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>Armazenando e consultando informações</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                No exemplo abaixo, utilizaremos um dicionário para armazenar
+                                nomes e idades. Depois, consultaremos uma informação
+                                utilizando sua chave.
+                            </p>
+
+                            <!-- Codigo -->
+                            <pre><code>
+                        # Criando a tabela hash
+                        pessoas = {
+                            "Ana": 18,
+                            "Carlos": 22,
+                            "Mariana": 20
+                        }
+
+                        # Consultando uma informação
+                        print(pessoas["Carlos"])
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Explicando o exemplo de tabela hash -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>Entendendo o código</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Primeiro, criamos o dicionário <code>pessoas</code>,
+                                armazenando nomes e idades. Cada nome funciona como uma
+                                chave, enquanto a idade é o valor associado a ela.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Para consultar uma informação, utilizamos a chave entre
+                                colchetes. No exemplo, <code>pessoas["Carlos"]</code>
+                                retorna o valor <code>22</code>, que é a idade associada
+                                a Carlos.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Dessa forma, conseguimos localizar informações diretamente
+                                por suas chaves, sem precisar percorrer todos os elementos
+                                manualmente.
+                            </p>
+
+                        </div>
+
+                        <!-- Exemplo de manipulação de tabela hash -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>Adicionando, modificando e removendo elementos</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                No exemplo abaixo, vamos realizar diferentes operações
+                                em uma tabela hash utilizando um dicionário Python.
+                            </p>
+
+                            <!-- Codigo -->
+                            <pre><code>
+                        # Criando a tabela hash
+                        pessoas = {
+                            "Ana": 18,
+                            "Carlos": 22,
+                            "Mariana": 20
+                        }
+
+                        # Adicionando um elemento
+                        pessoas["Pedro"] = 25
+
+                        # Modificando um elemento
+                        pessoas["Ana"] = 19
+
+                        # Removendo um elemento
+                        del pessoas["Carlos"]
+
+                        # Mostrando a tabela hash
+                        print(pessoas)
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Explicando a manipulação de tabela hash -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>Entendendo o código</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Para adicionar um elemento, utilizamos
+                                <code>pessoas["Pedro"] = 25</code>. Como a chave
+                                "Pedro" ainda não existe, ela é adicionada à tabela
+                                com o valor 25.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Para modificar um elemento, utilizamos uma chave que
+                                já existe. No exemplo, alteramos a idade de Ana de
+                                18 para 19 utilizando <code>pessoas["Ana"] = 19</code>.
+                                Note que a escrita é a mesma usada para adicionar:
+                                o Python decide se vai criar ou modificar de acordo
+                                com a existência da chave.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Para remover um elemento, utilizamos a palavra-chave
+                                <code>del</code> seguida da chave que desejamos excluir.
+                                Assim, <code>del pessoas["Carlos"]</code> remove Carlos
+                                e seu valor da tabela.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Por fim, utilizamos <code>print(pessoas)</code> para
+                                mostrar todos os elementos restantes. O resultado será
+                                <code>{'Ana': 19, 'Mariana': 20, 'Pedro': 25}</code>.
+                            </p>
+
+                        </div>
+
+                        <!-- Exemplo de percorrimento de tabela hash -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>Percorrendo a tabela hash</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Podemos utilizar um laço <code>for</code> com o método
+                                <code>items()</code> para percorrer a tabela hash e
+                                mostrar todas as chaves e seus respectivos valores.
+                            </p>
+
+                            <!-- Codigo -->
+                            <pre><code>
+                        # Criando a tabela hash
+                        pessoas = {
+                            "Ana": 19,
+                            "Mariana": 20,
+                            "Pedro": 25
+                        }
+
+                        # Percorrendo a tabela
+                        for chave, valor in pessoas.items():
+                            print("Nome:", chave)
+                            print("Idade:", valor)
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Explicando o percorrimento da tabela hash -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>Entendendo o código</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                O método <code>items()</code> permite acessar todos os
+                                pares de chave e valor armazenados no dicionário.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                No laço <code>for</code>, utilizamos as variáveis
+                                <code>chave</code> e <code>valor</code> para receber
+                                cada par encontrado. A variável <code>chave</code>
+                                recebe o nome, enquanto <code>valor</code> recebe
+                                a idade correspondente.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Por fim, utilizamos <code>print()</code> para mostrar
+                                cada nome e sua respectiva idade, em duas linhas para
+                                cada pessoa.
+                            </p>
+
+                        </div>
+
+                        <!-- Exemplo de utilização do método keys() -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>Mostrando todas as chaves</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                O método <code>keys()</code> permite acessar todas as
+                                chaves armazenadas em um dicionário. Podemos utilizá-lo
+                                quando queremos visualizar apenas os identificadores
+                                dos elementos.
+                            </p>
+
+                            <!-- Codigo -->
+                            <pre><code>
+                        pessoas = {
+                            "Ana": 19,
+                            "Mariana": 20,
+                            "Pedro": 25
+                        }
+
+                        # Mostrando todas as chaves
+                        print(pessoas.keys())
+                            </code></pre>
+
+                        </div>
+
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>Entendendo o código</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                O método <code>keys()</code> retorna todas as chaves
+                                do dicionário. Nesse exemplo, as chaves são os nomes
+                                Ana, Mariana e Pedro.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Como utilizamos <code>print()</code> diretamente,
+                                o terminal mostrará
+                                <code>dict_keys(['Ana', 'Mariana', 'Pedro'])</code>.
+                                O <code>dict_keys</code> indica que se trata das chaves
+                                do dicionário, e os nomes aparecem dentro dos colchetes.
+                                Se quiser exibir apenas a lista, utilize
+                                <code>list(pessoas.keys())</code>.
+                            </p>
+
+                        </div>
+
+                        <!-- Exemplo de utilização do método values() -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>Mostrando todos os valores</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                O método <code>values()</code> permite acessar todos
+                                os valores armazenados em um dicionário, sem mostrar
+                                suas respectivas chaves.
+                            </p>
+
+                            <!-- Codigo -->
+                            <pre><code>
+                        pessoas = {
+                            "Ana": 19,
+                            "Mariana": 20,
+                            "Pedro": 25
+                        }
+
+                        # Mostrando todos os valores
+                        print(pessoas.values())
+                            </code></pre>
+
+                        </div>
+
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>Entendendo o código</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                O método <code>values()</code> retorna todos os valores
+                                armazenados no dicionário. Nesse exemplo, os valores são
+                                apenas as idades 19, 20 e 25.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Assim como no exemplo anterior, podemos utilizar
+                                <code>print()</code> diretamente para visualizar
+                                todos os valores. O terminal mostrará
+                                <code>dict_values([19, 20, 25])</code>, com as idades
+                                dentro dos colchetes.
+                            </p>
+
+                        </div>
+
+                        <!-- Exemplo de utilização do método items() -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>Mostrando chaves e valores</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Já vimos que o método <code>items()</code> permite acessar
+                                todos os pares de chave e valor de um dicionário.
+                                Agora, vamos utilizá-lo para montar uma frase com as
+                                informações de cada par, em uma única linha.
+                            </p>
+
+                            <!-- Codigo -->
+                            <pre><code>
+                        pessoas = {
+                            "Ana": 19,
+                            "Mariana": 20,
+                            "Pedro": 25
+                        }
+
+                        # Mostrando chaves e valores em uma frase
+                        for chave, valor in pessoas.items():
+                            print(chave, "tem", valor, "anos")
+                            </code></pre>
+
+                        </div>
+
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 4 -->
+                            <h3>Entendendo o código</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                O método <code>items()</code> retorna os pares de chave
+                                e valor do dicionário.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                No <code>for</code>, a variável <code>chave</code>
+                                recebe o nome e a variável <code>valor</code> recebe
+                                a idade correspondente. Diferente do exemplo anterior,
+                                utilizamos um único <code>print()</code> para juntar as
+                                duas informações. O resultado será
+                                <code>Ana tem 19 anos</code>, <code>Mariana tem 20 anos</code>
+                                e <code>Pedro tem 25 anos</code>, cada um em uma linha.
+                            </p>
+
+                        </div>
+
+                        <!-- Exercício sobre tabelas hash -->
+                        <div class="exercicio-pratico">
+
+                            <!-- Texto 4 -->
+                            <h3>Exercício: Manipulando uma tabela hash</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Crie um dicionário chamado <code>alunos</code> para
+                                armazenar nomes e idades. Em seguida, realize as seguintes
+                                operações:
+                            </p>
+
+                            <!-- Lista de instruções -->
+                            <ol>
+                                <li>Crie o dicionário com pelo menos três alunos e suas idades.</li>
+                                <li>Adicione mais dois alunos utilizando novas chaves.</li>
+                                <li>Modifique a idade de um aluno já cadastrado.</li>
+                                <li>Remova um aluno utilizando <code>del</code>.</li>
+                                <li>Mostre todas as chaves utilizando <code>keys()</code>.</li>
+                                <li>Mostre todos os valores utilizando <code>values()</code>.</li>
+                                <li>Utilize <code>items()</code> com um laço <code>for</code> para mostrar cada aluno e sua idade.</li>
+                            </ol>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                <strong>Dica:</strong> lembre-se de que cada chave identifica um valor
+                                dentro do dicionário. Você pode utilizar
+                                <code>alunos["Nome"] = idade</code> para adicionar ou
+                                modificar informações.
+                            </p>
+
+                        </div>
+
+                        <!-- Editor de código do exercício de tabela hash -->
+                        <div class="editor-codigo">
+
+                            <!-- div com o texto no topo destacado -->
+                            <div class="editor-cabecalho">
+                                <span>Python</span>
+                                <span>main.py</span>
+                            </div>
+
+                            <!-- criando campo para o usuario digitar -->
+                            <textarea id="codigoAlunoTabelaHash" placeholder="Escreva seu código Python aqui..."></textarea>
+
+                            <!-- botao para rodar o codigo -->
+                            <button id="executarCodigoTabelaHash">
+                                Run Code
+                            </button>
+
+                        </div>
+
+                        <!-- Terminal do exercício de tabela hash -->
+                        <div class="terminal">
+
+                            <!-- div com o texto do teminal no topo destacado -->
+                            <div class="terminal-cabecalho">
+                                <span>Terminal</span>
+                            </div>
+
+                            <!-- div aonde o js vai substituir o texto abaixo pelo texto feito pelo usuario -->
+                            <div id="saidaTerminalTabelaHash">
+                                <p>Aguardando execução do código...</p>
+                            </div>
+
+                        </div>
+                    </article>
+                </div>
+
+            </section>
+        </main>
+
+        <!--Rodapé do site -->
+        <footer>
+            <p> &copy; 2026 Além do Código. Todos os direitos reservados.</p>
+        </footer>
+        
+        <!-- Biblioteca Pyodide para executar Python no navegador -->
+        <script src="https://cdn.jsdelivr.net/pyodide/v314.0.8/full/pyodide.js"></script>
+
+        <!-- Criando arquivo js dessa pagina -->
+        <script src="avancado.js"></script>
+
+        <!-- Importando js que tem a transição de paginas -->
+        <script src="index.js"></script>
+    </body>
+</html>

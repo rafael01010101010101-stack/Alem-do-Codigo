@@ -1,0 +1,231 @@
+<!-- Pagina de introdução ao site Além do Código - Descobrindo a programação -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- Titulo do site -->
+        <title>Além do Código</title>
+
+        <!-- Ícone que aparece na aba do navegador -->
+        <link rel="icon" type="image/png" href="/img/logo-icone.png">
+        
+        <!-- Criando arquivo css do index -->
+        <link rel="stylesheet" href="index.css">
+
+        <!-- Criando arquivo css aonde tera a transição de entrar e sair da pagina -->
+        <link rel="stylesheet" href="transicao.css">
+    </head>
+    
+    <!-- Corpo -->
+    <body>
+        <!-- Cabeçalho do site -->
+        <header>
+            <!-- nav = usado para criar uma barra de navegação -->
+
+            <!-- Barra de navegação -->
+            <nav>
+                <!-- Texto 1 -->
+                <!-- <span> = adicionando a tag no html e usando no css para mudar a cor do texto dando destaque -->
+                    <a href="index.html" class="logo"><img src="/img/logo-icone.png" alt="Logo do Além do Código">
+                        <h1>Além do <span>Código</span></h1>
+                    </a>
+                
+                <!-- <ul> = lista não ordenada -->
+                <!-- Links -->
+                <ul>
+                    <!-- <li> = cada elemento da lista -->
+                    <!-- utilizando a class ativo no inicio pq a pagina que esta aberta no momento tera destaque na ... -->
+                    <!-- barra de navegação -->
+                    <li><a href="index.html" class="ativo">Início</a></li>
+                    <li><a href="introducao.html">Introdução</a></li>
+                    <li><a href="niveis.html">Aprendizado</a></li>
+                    <li><a href="linguagens.html">Linguagens</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Conteudo principal da pagina -->
+        <main>
+            <!-- <section> = dividir a página em partes que tratam de assuntos diferentes -->
+
+            <!-- Agrupando conteudos em uma seção-->
+            <section id="inicio">
+                <!-- Texto 2-->
+                <h2>Descubra o mundo da programação!</h2>
+
+                <!-- Texto 3-->
+                <h3>Aprender programação pode ser mais simples do que você imagina.</h3>
+
+                <!-- Paragrafo abaixo-->
+                <p>
+                    Explore conteúdos gratuitos, aprenda lógica de programação e descubra como a tecnologia funciona.
+                </p>
+
+                <!-- Indo a seção de funcionalidades ao clicar no link-->
+                <a href="#funcionalidades">Conheça nossas funcionalidades</a>
+            </section>
+
+            <!-- seção de funcionalidades-->
+            <section id="funcionalidades">
+                <!-- Texto 2-->
+                <h2>Conheça as nossas funcionalidades</h2>
+
+                <!-- <article> = representa um conteúdo que faz sentido por conta própria, mesmo que seja retirado da página onde está -->
+                <!-- Exemplo: noticias de uma pagina de noticias é um article independente -->
+
+                <!-- Card de introdução a programação -->
+                 <article class="Card">
+                    <!-- <div> = usado pra agrupar elementos, so isso, nd - nd + -->
+                    <!-- criando div com a classe icone e depois usando svg para desenhar o icone -->
+                    <!-- Ícone de livro aberto (aprender o básico) -->
+                    <div class="icone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                        </svg>
+                    </div>
+
+                    <!-- Texto 3 -->
+                    <h3>Introdução a Programação</h3>
+
+                    <!-- Paragrafo abaixo -->
+                    <p>Entenda contextos básicos e como a programação funciona</p>
+
+                    <!-- Link para ir a introdução aonde explica o basico sobre programação -->
+                    <a href="introducao.html">Acessar</a>
+                 </article>
+
+                <!-- Card de niveis de aprendizado: inicial, intermediario e avançado -->
+                 <article class="Card">
+                    <!-- Ícone de capelo de formatura (estudo e prática) -->
+                    <div class="icone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/>
+                            <path d="M22 10v6"/>
+                            <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/>
+                        </svg>
+                    </div>
+
+                    <!-- Texto 3 -->
+                    <h3>Aprendizado</h3>
+
+                    <!-- Paragrafo abaixo -->
+                    <p>Explore conteúdos práticos para aprender programação</p>
+
+                    <!-- Link para ir a area de aprendizado aonde ensina na pratica como programar -->
+                    <a href="aprendizado.html">Acessar</a>
+                 </article>
+
+                <!-- Card de linguagens de programação aonde mostrara e explicara sobre as principais -->
+                <article class="Card">
+                    <!-- Ícone de código </> (linguagens de programação) -->
+                    <div class="icone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="m18 16 4-4-4-4"/>
+                            <path d="m6 8-4 4 4 4"/>
+                            <path d="m14.5 4-5 16"/>
+                        </svg>
+                    </div>
+
+                    <!--Texto 3 -->
+                    <h3>Linguagens</h3>
+
+                    <!-- Paragrafo abaixo -->
+                    <p>Conheça diferentes linguagens e suas aplicações</p>
+
+                    <!-- Link para ir a area aonde mostrara as linguagens -->
+                    <a href="linguagens.html">Acessar</a>
+                </article>
+            </section>
+
+            <!-- Seção que explica sobre o site -->
+            <section id="sobre">
+                <!-- Texto 2 -->
+                <h2>Sobre o <span>Além do Código</span></h2>
+
+                <!-- Card 1: o que é programação -->
+                <article class="Item">
+
+                    <!-- Ícone de lâmpada (ideia, conceito) -->
+                    <div class="icone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/>
+                            <path d="M9 18h6"/>
+                            <path d="M10 22h4"/>
+                        </svg>
+                    </div>
+
+                    <!-- Texto 3 -->
+                    <h3>O que é programação</h3>
+
+                    <!-- Paragrafo explicando sobre programação -->
+                    <p>Aqui você descobre o que é programação, para que ela serve e como é usada no dia a dia, dos aplicativos do celular aos sites e sistemas que usamos o tempo todo.</p>
+                </article>
+
+                <!--Card 2: profissões que utilizam programação -->
+                <article class="Item">
+
+                    <!-- Ícone de maleta (carreira) -->
+                    <div class="icone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                            <rect width="20" height="14" x="2" y="6" rx="2"/>
+                        </svg>
+                    </div>
+
+                    <!-- Texto 3 -->
+                    <h3>Profissões</h3>
+
+                    <!-- Paragrafo explicando que sera mostrado as profissões que codificam -->
+                    <p>Conheça as profissões que utilizam programação e veja como essa habilidade abre portas em várias áreas do mercado de tecnologia.</p>
+                </article>
+
+                <!-- Elemento 3: teoria e prática -->
+                <article class="Item">
+                    
+                    <!-- Ícone de terminal (prática no código) -->
+                    <div class="icone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <polyline points="4 17 10 11 4 5"/>
+                            <line x1="12" x2="20" y1="19" y2="19"/>
+                        </svg>
+                    </div>
+
+                    <!-- Texto 3 -->
+                    <h3>Teoria e prática</h3>
+
+                    <!-- Paragrafo dizendo que sera apresentado teoricamente e praticamente como programa -->
+                    <p>Aprenda a lógica de programação de forma teórica e prática, começando pela declaração de uma variável e chegando até estruturas mais avançadas, como mapas hash.</p>
+                </article>
+
+                <!-- Elemento 4: linguagens e IDEs -->
+                <article class="Item">
+
+                    <!-- Ícone de monitor (ambiente de desenvolvimento) -->
+                    <div class="icone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <rect width="20" height="14" x="2" y="3" rx="2"/>
+                            <line x1="8" x2="16" y1="21" y2="21"/>
+                            <line x1="12" x2="12" y1="17" y2="21"/>
+                        </svg>
+                    </div>
+
+                    <!-- Texto 3 -->
+                    <h3>Linguagens e IDEs</h3>
+
+                    <!-- Paragrafo explicando que será mostrado as principais e mais usadas linguagens e as IDE delas -->
+                    <p>Veja as linguagens mais usadas, qual IDE utilizar para programar em cada uma delas e qual é o foco de cada linguagem.</p>
+                </article>
+            </section>
+        </main>
+
+        <!--Rodapé do site -->
+        <footer>
+            <p> &copy; 2026 Além do Código. Todos os direitos reservados.</p>
+        </footer>
+
+        <!-- Criando JS -->
+         <script src="index.js"></script>
+    </body>
+</html>

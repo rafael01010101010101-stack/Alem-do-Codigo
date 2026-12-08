@@ -1,0 +1,537 @@
+<!-- Pagina introdutoria a programação, explicando do zero -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- Titulo -->
+        <title>Além do Código - Introdução a Programação</title>
+
+        <!-- Ícone que aparece na aba do navegador -->
+        <link rel="icon" type="image/png" href="/img/logo-icone.png">
+
+        <!-- Criando arquivo css aonde tera a transição de entrar e sair da pagina -->
+        <link rel="stylesheet" href="transicao.css">
+
+        <link rel="stylesheet" href="introducao.css">
+    </head>
+    <body>
+
+        <!-- Cabeçalho do site -->
+        <header>
+            <!-- Barra de navegação -->
+            <nav>
+                <!-- Texto 1 -->
+                <!-- <span> = adicionando a tag no html e usando no css para mudar a cor do texto dando destaque -->
+                    <a href="introducao.html" class="logo"><img src="/img/logo-icone.png" alt="Logo do Além do Código">
+                        <h1>Além do <span>Código</span></h1>
+                    </a>
+                <!-- Links -->
+                <ul>
+                    <!-- utilizando a class ativo na linguagem pq a pagina que esta aberta no momento tera destaque na ... -->
+                    <!-- barra de navegação -->
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="introducao.html" class="ativo">Introdução</a></li>
+                    <li><a href="niveis.html">Aprendizado</a></li>
+                    <li><a href="linguagens.html">Linguagens</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Conteudo principal da pagina -->
+        <main>
+
+            <!-- Apresentação da introdução -->
+            <section id="inicio">
+
+                <!-- Texto 2 -->
+                <h2>O primeiro passo para criar o futuro!</h2>
+
+                <!-- Texto 3 -->
+                <h3>Descubra o mundo da programação.</h3>
+
+                <!-- Paragrafo -->
+                <p>
+                    Nesta página, você vai entender o que é programação,
+                    como ela funciona e por que ela está presente em tantos
+                    lugares do nosso cotidiano.
+                </p>
+
+                <!-- Botão que desce para os cards de conceito -->
+                <a href="#conceito">Vamos começar?</a>
+            </section>
+
+            <!-- Seção sobre o conceito de programação -->
+            <section id="conceito">
+                <div class="titulo-secao">
+
+                    <!-- Usando span para dar foco no texto especifico -->
+                    <h2>O que é <span>Programação?</span></h2>
+
+                    <!-- Paragrafo -->
+                    <p>
+                        Programação é o processo de criar instruções para um computador,
+                        dizendo a ele o que fazer. Com ela, podemos desenvolver sites,
+                        aplicativos, jogos e muito mais!
+                    </p>
+
+                </div>
+
+                <!-- Div com os cards informativos -->
+                <div class="cards-conceito">
+
+                    <!-- Card: Como funciona -->
+                    <article class="card-conceito">
+
+                        <!-- Texto 3 -->
+                        <h3>Como funciona?</h3>
+
+                        <!-- Paragrafo -->
+                        <p>
+                            Você escreve um código usando uma linguagem de programação, 
+                            que é uma linguagem com regras e comandos utilizados para dar instruções ao computador. 
+                            Em seguida, o computador interpreta e executa essas instruções.
+                        </p>
+
+                    </article>
+
+                    <!-- Card: Por que aprender -->
+                    <article class="card-conceito">
+
+                        <!-- Texto 3 -->
+                        <h3>Por que aprender?</h3>
+
+                        <!-- Paragrafo -->
+                        <p>
+                           Aprender a programar permite compreender as tecnologias que utilizamos diariamente, 
+                           acompanhar a transformação digital, desenvolver soluções para problemas reais 
+                           e conquistar novas oportunidades acadêmicas e profissionais em um mercado cada vez mais conectado.
+                        </p>
+
+                    </article>
+
+                    <!-- Card: Onde é usada -->
+                    <article class="card-conceito">
+
+                        <!-- Texto 3 -->
+                        <h3>Onde é usada?</h3>
+
+                        <!-- Paragrafo -->
+                        <p>
+                            A programação está presente em sites, aplicativos,
+                            jogos, inteligência artificial e até em carros.
+                        </p>
+
+                    </article>
+
+                    <!-- Card: Próximo passo -->
+                    <article class="card-conceito">
+
+                        <!-- Texto 3 -->
+                        <h3>Qual o próximo passo?</h3>
+
+                        <!-- Paragrafo -->
+                        <p>
+                            Agora que você conhece o básico, pode explorar
+                            os níveis de aprendizado e começar sua jornada.
+                        </p>
+                        <a href="niveis.html">Conhecer os níveis</a>
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- Seção das profissões que usam a programação -->
+            <section id="profissao">
+
+                <!-- Apresentação da seção -->
+                <div class="titulo-profissoes">
+
+                    <!-- Texto 2 -->
+                    <h2>Carreiras em <span>Programação</span></h2>
+
+                    <!-- Paragrafo -->
+                    <p>
+                        A programação oferece diversas oportunidades de carreira no mercado de trabalho. 
+                        É possível trabalhar diretamente desenvolvendo softwares, sites, jogos e aplicativos, 
+                        seguindo diferentes caminhos profissionais de acordo com seus interesses e habilidades.
+                    </p>
+                </div>
+
+                <!-- Div com as profissões que usam a programação -->
+                <div class="lista-profissoes">
+
+                    <!-- Desenvolvedor de Software -->
+                    <article class="card-profissao">
+
+                        <!-- Texto 3 -->
+                        <h3>Desenvolvedor de Software</h3>
+
+                        <!-- Paragrafo -->
+                        <p>
+                            Cria programas e sistemas utilizando linguagens
+                            de programação para resolver diferentes problemas.
+                        </p>
+
+                    </article>
+
+                    <!-- Desenvolvedor Web -->
+                    <article class="card-profissao">
+
+                        <!-- Texto 3 -->
+                        <h3>Desenvolvedor Web</h3>
+
+                        <!-- Paragrafo -->
+                        <p>
+                            Desenvolve sites e aplicações que funcionam
+                            diretamente na internet.
+                        </p>
+
+                    </article>
+
+                    <!-- Desenvolvedor de Jogos -->
+                    <article class="card-profissao">
+
+                        <!-- Texto 3 -->
+                        <h3>Desenvolvedor de Jogos</h3>
+
+                        <!-- Paragrafo -->
+                        <p>
+                            Utiliza programação para criar jogos,
+                            personagens, cenários e mecânicas.
+                        </p>
+
+                    </article>
+
+                    <!-- Desenvolvedor Mobile -->
+                    <article class="card-profissao">
+
+                        <!-- Texto 3 -->
+                        <h3>Desenvolvedor Mobile</h3>
+
+                        <!-- Paragrafo -->
+                        <p>
+                            Cria aplicativos para celulares e tablets,
+                            desenvolvendo funcionalidades e recursos.
+                        </p>
+
+                    </article>
+
+                    <!-- Engenheiro de Software -->
+                    <article class="card-profissao">
+
+                        <!-- Texto 3 -->
+                        <h3>Engenheiro de Software</h3>
+
+                        <!-- Paragrafo -->
+                        <p>
+                            Planeja, desenvolve e mantém sistemas,
+                            aplicando técnicas e conceitos de programação.
+                        </p>
+
+                    </article>
+
+                    <!-- Desenvolvedor Frontend e Backend -->
+                    <article class="card-profissao">
+
+                        <!-- Texto 3 -->
+                        <h3>Desenvolvedor Frontend e Backend</h3>
+
+                        <!-- Paragrafo -->
+                        <p>
+                            Trabalha na construção de aplicações, desenvolvendo
+                            tanto a parte visual quanto a lógica por trás delas.
+                        </p>
+
+                    </article>
+
+                </div>
+
+                <!-- Mensagem top -->
+                <div class="mensagem-profissoes">
+
+                    <!-- Texto 3 -->
+                    <h3>Seu futuro também pode começar com programação!</h3>
+
+                    <!-- Paragrafo -->
+                    <p>
+                        Existem diversas possibilidades para quem aprende a programar.
+                        Escolha a área que mais desperta seu interesse e comece a
+                        desenvolver suas habilidades.
+                    </p>
+                </div>
+
+            </section>
+
+            <!-- Seção de exemplo prático -->
+            <section id="exemplo">
+
+                <div class="titulo-secao">
+
+                    <!-- Texto 2 -->
+                    <h2>Seu primeiro contato com <span>Python</span></h2>
+
+                    <!-- Paragrafo -->
+                    <p>
+                        Veja como podemos utilizar uma linguagem de programação
+                        para dar instruções ao computador.
+                    </p>
+
+                </div>
+
+                <!-- Área do exemplo de código -->
+                <div class="codigo-exemplo">
+
+                    <div class="codigo-texto">
+
+                        <!-- Texto 3 -->
+                        <h3>Exibindo uma mensagem</h3>
+
+                        <!-- Paragrafo -->
+                        <p>
+                            Com apenas uma linha de código, podemos
+                            fazer o computador exibir uma mensagem na tela.
+                        </p>
+
+                    </div>
+
+                    <div class="codigo-janela">
+
+                        <!-- Paragrafo -->
+                        <p>Python</p>
+
+                        <!-- <pre> = preserva espaços e quebras de linhas do texto -->
+                        <!-- <code> = indica que o conteudo representa um codigo de programação -->
+                        <!-- code id = identificar o <code> -->
+                        <pre><code id="codigoPython">print("Olá, mundo!")</code></pre>
+                        
+                        <!-- botão para copiar o codigo -->
+                        <button id="copiarCodigo">Copiar código</button>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Seção sobre o funcionamento da programação -->
+            <section id="funcionamento">
+
+                <div class="titulo-secao">
+
+                    <!-- Texto 2 -->
+                    <h2>Como funciona a <span>Programação?</span></h2>
+
+                    <!-- Paragrafo -->
+                    <p>
+                        Para criar um programa, precisamos entender o problema,
+                        organizar uma solução e transformá-la em código.
+                    </p>
+                    
+                </div>
+
+                <div class="etapas-programacao">
+
+                    <article class="card-etapa">
+
+                        <!-- Texto 3 -->
+                        <h3>01. Problema</h3>
+
+                        <!-- Paragrafo -->
+                        <p>
+                            Primeiro, identificamos o que precisamos resolver
+                            e entendemos qual é o objetivo.
+                        </p>
+
+                    </article>
+
+                    <article class="card-etapa">
+
+                        <!-- Texto 3 -->
+                        <h3>02. Algoritmo</h3>
+
+                        <!-- Paragrafo -->
+                        <p>
+                            Depois, organizamos uma sequência de passos
+                            para encontrar uma solução.
+                        </p>
+
+                    </article>
+
+                    <article class="card-etapa">
+
+                        <!-- Texto 3 -->
+                        <h3>03. Código</h3>
+
+                        <!-- Paragrafo -->
+                        <p>
+                            Por fim, transformamos os passos em instruções
+                            usando uma linguagem de programação.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- Exemplo prático de algoritmo -->
+            <section id="algoritmo">
+
+                <div class="titulo-secao">
+
+                    <!-- Texto 2 -->
+                    <h2>Entendendo os <span>Algoritmos</span></h2>
+
+                    <!-- Paragrafo -->
+                    <p>
+                        Antes de escrever um código, precisamos organizar
+                        os passos que o computador deverá seguir.
+                    </p>
+
+                </div>
+
+                <div class="exemplo-algoritmo">
+
+                    <div class="texto-algoritmo">
+
+                        <!-- Texto 3 -->
+                        <h3>Vamos somar dois números?</h3>
+
+                        <!-- Pagrafo -->
+                        <p>
+                            Imagine que queremos criar um programa capaz
+                            de receber dois números e apresentar o resultado
+                            da soma.
+                        </p>
+
+                    </div>
+
+                    <div class="passos-algoritmo">
+
+                        <!-- Texto 3 -->
+                        <h3>Passo a passo</h3>
+
+                        <!-- <ol> = lista ordenada -->
+                        <ol>
+
+                            <!-- Cada elemento da lista -->
+                            <li>Receber o primeiro número.</li>
+                            <li>Receber o segundo número.</li>
+                            <li>Somar os dois números.</li>
+                            <li>Mostrar o resultado.</li>
+
+                        </ol>
+                    </div>
+
+                </div>
+
+                <!-- Exemplo de como cria um algoritmo de soma -->
+                <div class="pseudocodigo">
+
+                    <div class="pseudocodigo-texto">
+
+                        <!-- Texto 3 -->
+                        <h3>Representando nosso algoritmo</h3>
+
+                        <!-- Paragrafo -->
+                        <p>
+                            Veja como podemos organizar os passos da soma
+                            utilizando uma representação simples, antes de
+                            transformá-los em código Python.
+                        </p>
+
+                    </div>
+
+                    <div class="pseudocodigo-janela">
+                        <p>ALGORITMO</p>
+                    
+                    <!-- Criando simulação de codigo usando INICIO E FIM para identificar o começo e fim do codigo -->
+                        <pre><code>
+                    INÍCIO
+                        RECEBER numero1
+                        RECEBER numero2
+
+                        resultado = numero1 + numero2
+
+                        MOSTRAR resultado
+                    FIM
+                        </code></pre>
+                    </div>
+
+                </div>
+
+                <!-- Comparação entre o exemplo anterior e a programação em Python -->
+                <div class="comparacao-codigo">
+
+                    <div class="titulo-secao">
+
+                        <!-- Texto 2 -->
+                        <h2>Do algoritmo ao <span>código</span></h2>
+
+                        <!-- Paragrafo -->
+                        <p>
+                            Agora que organizamos os passos, podemos transformar
+                            nosso algoritmo em um programa utilizando Python.
+                        </p>
+
+                    </div>
+
+                    <div class="codigos-comparacao">
+
+                        <div class="codigo-comparacao">
+
+                            <!-- Texto 3 -->
+                            <!-- Pseudocódigo = oq é cada coisa da forma mais simples possivel -->
+                            <h3>Pseudocódigo</h3>
+                            
+                            <!-- pseudocodigo -->
+                            <pre><code>
+                INÍCIO
+                    RECEBER numero1
+                    RECEBER numero2
+
+                    resultado = numero1 + numero2
+
+                    MOSTRAR resultado
+                FIM
+                            </code></pre>
+                        </div>
+
+                        <div class="codigo-comparacao">
+
+                            <!-- Texto 3 -->
+                            <h3>Python</h3>
+
+                            <!-- codigo em python -->
+                            <pre><code>
+                numero1 = int(input("Digite o primeiro número: "))
+                numero2 = int(input("Digite o segundo número: "))
+
+                resultado = numero1 + numero2
+
+                print("Resultado: ", resultado)
+                            </code></pre>
+                        </div> <!-- fechamento da div codigo-comparacao, a div que tem o codigo em python -->
+
+                    </div> <!-- fechamento da div do codigos-comparacao, a div que tem o pseu -->
+
+                </div> <!-- fechamento da div do comparacao-codigo-->
+
+            </section>
+
+        </main>
+
+        <!-- Rodape da pagina -->
+        <footer>
+            <p>
+                &copy; 2026 Além do Código. Todos os direitos reservados.
+            </p>
+        </footer>
+
+        <!-- Importando o js do index que tem a transição de paginas -->
+        <script src="index.js"></script>
+
+        <!-- Criando o arquivo js do introdução -->
+        <script src="introducao.js"></script>
+    </body>
+</html>

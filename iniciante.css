@@ -1,0 +1,548 @@
+/* Remove as margens e espaçamentos padrões */
+* {
+    /* tirando margens e espaçamentos definidos pelo navegador, fazendo a pagina pegar a tela inteira... */
+    margin: 0;
+    padding: 0;
+    /* box-sizing = faz com q o widht e o height possua um tamanho e esse tamanho ja inclua o conteudo da caixa, ... */ 
+    /* o espaçamento interno e a borda*/
+    box-sizing: border-box;
+}
+
+/* Configurações do corpo da página */
+body {
+    background-color: #070D1D;
+    color: #FFFFFF;
+    font-family: Arial, sans-serif;
+}
+
+/* Rolagem suave entre as seções ao clicar em links no html inteiro */
+html {
+    /* fazendo a rolagem suavemente... */
+    scroll-behavior: smooth;
+}
+
+
+/* Estilização do cabeçalho */
+header {
+    background-color: #0B1224;
+    border-bottom: 1px solid #183B68;
+    padding: 15px 30px;
+}
+
+/* Organização da barra de navegação */
+nav {
+    /* colocando os intens lado a lado */
+    display: flex;
+    /* distribui os elementos deixando o primeiro no começo na esquerda e o ultimo no final na direita */
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Agrupa a logo e o nome do site lado a lado */
+.logo {
+    display: flex;
+    align-items: center;
+    /* espaço entre a imagem e o texto */
+    gap: 12px;
+    /* remove o sublinhado do link */
+    text-decoration: none;
+}
+
+/* Tamanho da logo */
+.logo img {
+    height: 40px;
+    /* mantém a proporção da imagem */
+    width: auto;
+}
+
+/* Estilização do nome do projeto */
+nav h1 {
+    font-size: 28px;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+/* Destaque da palavra Código com cor diferente */
+nav h1 span {
+    color: #00BFFF;
+}
+
+/* Organização das abas de navegação */
+nav ul {
+    display: flex;
+
+    /* remove as bolinhas das listas */
+    list-style: none;
+    /* 30px de espaço em relação a outros itens */
+    gap: 30px;
+}
+
+/* Estilização dos links */
+nav ul li a {
+    color: #DCE6F5;
+    /* remove o sublinhado padrão dos links */
+    text-decoration: none;
+    font-size: 16px;
+    /* faz as mudanças visuais ocorrem em 0.3 segundos */
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse nos links */
+nav ul li a:hover {
+    color: #00BFFF;
+}
+
+/* Destaque da página atual */
+nav ul li a.ativo {
+    color: #FFFFFF;
+    border: 1px solid #743BFF;
+    border-radius: 25px;
+    padding: 8px 20px;
+    box-shadow: 0 0 10px #0066FF;
+}
+
+/* Introdução da página de aprendizado */
+#inicio {
+    text-align: center;
+    padding: 70px 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Indicador do nível de aprendizado */
+#inicio .nivel {
+    display: inline-block;
+    background-color: #172554;
+    color: #60a5fa;
+    border: 1px solid #2563eb;
+    border-radius: 20px;
+    padding: 7px 16px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Título principal da página de aprendizado */
+#inicio h1 {
+    font-size: 38px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+/* Destaque da expressão dentro do título */
+#inicio h1 span {
+    background: linear-gradient(90deg, #00BFFF, #A78BFA);
+    background-clip: text;
+    color: transparent;
+}
+
+/* Parágrafo de apresentação da página */
+#inicio p {
+    color: #C4CCDA;
+    font-size: 17px;
+    line-height: 1.7;
+    max-width: 750px;
+    /* mantendo os paragrafos centralizados na horizontal */
+    margin: 0 auto;
+}
+
+/* Seção que agrupa todo o conteúdo das aulas */
+#conteudo-aprendizado {
+    padding: 30px 30px 70px;
+}
+
+/* Organização dos artigos de aprendizado */
+.conteudo-aula {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    /* deixando os elementos um em baixo do outro */
+    flex-direction: column;
+    /* espaçamento entre os elementos*/
+    gap: 30px;
+}
+
+/* Cartões individuais de cada aula */
+.topico-aula {
+    background-color: #0B1224;
+    border: 1px solid #183B68;
+    border-radius: 15px;
+    padding: 30px;
+}
+
+/* Títulos de cada aula */
+.topico-aula h2 {
+    color: #00BFFF;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+/* Parágrafos das aulas */
+.topico-aula p {
+    color: #C4CCDA;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* Estilizando todas as colunas */
+.topico-aula ul,
+.topico-aula ol {
+    color: #C4CCDA;
+    padding-left: 25px;
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+/* Blocos de exemplos de código Python */
+.topico-aula pre {
+    background-color: #0F172A;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px 0;
+    overflow-x: auto;
+}
+
+/* Texto do código Python */
+.topico-aula pre code {
+    color: #A78BFA;
+    font-family: monospace;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Subtítulos dentro de cada aula */
+.topico-aula h3 {
+    color: #A78BFA;
+    font-size: 20px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+/* Organização dos exemplos de código */
+.exemplo-codigo {
+    background-color: #111B32;
+    border: 1px solid #743BFF;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 25px 0;
+}
+
+
+/* Área dos desafios práticos */
+.exercicio-pratico {
+    background-color: #14213D;
+    border: 1px solid #3978D7;
+    border-radius: 12px;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+/* Título específico de cada desafio */
+.exercicio-pratico h4 {
+    color: #60A5FA;
+    font-size: 17px;
+    margin-top: 20px;
+    margin-bottom: 12px;
+}
+
+/* Parágrafos dos desafios práticos */
+.exercicio-pratico p {
+    margin-bottom: 12px;
+}
+
+/* ::marker = seleciona especificamente o marcador da lista, como a bolinha ou o número */
+/* Destaque dos marcadores nas listas dos desafios */
+.exercicio-pratico li::marker {
+    color: #00BFFF;
+}
+
+/* Destaque dos textos importantes nos desafios */
+.exercicio-pratico strong {
+    /* deixando os textos em negrito com a cor branca */
+    color: #FFFFFF;
+}
+
+/* Cabeçalho do editor de código */
+.editor-cabecalho {
+    display: flex;
+    /* coloca Python de um lado e main.py do outro */
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1e293b;
+    padding: 12px 18px;
+    /* cor da borda dos botões */
+    border-bottom: 1px solid #334155;
+}
+
+/* Estilização dos blocos de editor e terminal */
+.editor-codigo,
+.terminal {
+    background-color: #111827;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    /* overflow: hidden = impede que o conteúdo interno ultrapasse os cantos arredondados. */
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+/* Estilizando o "python" */
+.editor-cabecalho span:first-child {
+    color: #a78bfa;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Estilizando o main.py */
+.editor-cabecalho span:last-child {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+/* Área de escrita do código Python */
+.editor-codigo textarea {
+    width: 100%;
+    min-height: 220px;
+    padding: 20px;
+    background-color: #0f172a;
+    color: #e2e8f0;
+    border: none;
+    /* remove o contorno padrão que aparece ao selecionar a textarea */
+    outline: none;
+    /* resize: vertical: permite aumentar ou diminuir a altura somente na vertical */
+    resize: vertical;
+    font-family: monospace;
+    font-size: 15px;
+    /* line-height: controla o espaçamento entre as linhas */
+    line-height: 1.6;
+}
+
+/* Estilizando o botão do run code */
+.editor-codigo button {
+    background: linear-gradient(90deg, #2563eb, #7c3aed);
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    margin: 15px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse sobre o botão do run code */
+.editor-codigo button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(124, 58, 237, 0.4);
+}
+
+/* Cabeçalho do terminal */
+.terminal-cabecalho {
+    display: flex;
+    align-items: center;
+    background-color: #1e293b;
+    padding: 12px 18px;
+    border-bottom: 1px solid #334155;
+}
+
+/* Texto que identifica o terminal */
+.terminal-cabecalho span {
+    color: #a78bfa;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Área de exibição dos resultados do Python */
+/* .terminal > div:last-child = selecionando a ultima div da div do terminal, que é a saida, vulgo aonde vai aparecer o codigo */
+.terminal > div:last-child {
+    min-height: 120px;
+    padding: 20px;
+    background-color: #0f172a;
+    color: #e2e8f0;
+    font-family: monospace;
+    font-size: 14px;
+    line-height: 1.6;
+    /* white-space: pre-wrap = preserva as quebras de linha recebidas pelo JavaScript, inclusive o \n */
+    white-space: pre-wrap;
+    /* overflow-wrap: break-word = permite quebrar textos muito longos para não ultrapassarem o terminal */
+    overflow-wrap: break-word;
+}
+
+/* Destaque visual ao selecionar a área de escrita */
+.editor-codigo textarea:focus {
+    box-shadow: inset 0 0 0 1px #7c3aed;
+}
+
+/* Espaçamento entre o editor e o terminal */
+.editor-codigo {
+    margin-bottom: 15px;
+}
+
+/* Estilização da barra de rolagem da área de código */
+.editor-codigo textarea {
+    /* scrollbar-width: thin = deixa a barra de rolagem mais fina */
+    scrollbar-width: thin;
+    /* cor da barra */
+    scrollbar-color: #475569 #0f172a;
+}
+
+/* Organização do conteúdo interno do editor */
+.editor-codigo {
+    display: flex;
+    /* organiza os elementos na vertical */
+    flex-direction: column;
+    /* alinha os elementos a esquerda */
+    align-items: flex-start;
+}
+
+/* Rodapé do site */
+footer {
+    background-color: #0B1224;
+    border-top: 1px solid #183B68;
+    color: #C4CCDA;
+    text-align: center;
+    font-size: 14px;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Responsividade do cabeçalho para diferentes tamanhos de telas */
+@media (max-width: 800px) {
+
+    /* Cabeçalho */
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* Introdução */
+    #inicio {
+        padding: 60px 25px;
+    }
+
+    #inicio h1 {
+        font-size: 32px;
+    }
+
+    /* Conteúdo das aulas */
+    #conteudo-aprendizado {
+        padding: 25px 20px 60px;
+    }
+
+    .topico-aula {
+        padding: 25px;
+    }
+
+}
+
+/* Responsividade para celulares */
+@media (max-width: 600px) {
+
+    /* Cabeçalho */
+    header {
+        padding: 15px 20px;
+    }
+
+    nav h1 {
+        font-size: 24px;
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+
+    nav ul li a {
+        font-size: 14px;
+    }
+
+    nav ul li a.ativo {
+        padding: 6px 12px;
+    }
+
+    /* Introdução */
+    #inicio {
+        padding: 50px 20px;
+    }
+
+    #inicio h1 {
+        font-size: 28px;
+    }
+
+    #inicio p {
+        font-size: 15px;
+    }
+
+    /* Conteúdo das aulas */
+    #conteudo-aprendizado {
+        padding: 20px 15px 50px;
+    }
+
+    .topico-aula {
+        padding: 18px;
+    }
+
+    .topico-aula h2 {
+        font-size: 22px;
+    }
+
+    .topico-aula h3 {
+        font-size: 18px;
+    }
+
+    .topico-aula p {
+        font-size: 14px;
+    }
+
+    /* Exemplos e explicações */
+    .topico-aula pre {
+        padding: 15px;
+    }
+
+    .topico-aula pre code {
+        font-size: 12px;
+    }
+
+    .explicacao-codigo,
+    .tipos-dados,
+    .conversao-dados,
+    .operadores-lista,
+    .comparacao-repeticao {
+        padding: 15px;
+    }
+
+    /* Desafios práticos */
+    .exercicio-pratico {
+        padding: 18px;
+    }
+
+    /* Editor de código */
+    .editor-codigo textarea {
+        min-height: 180px;
+        padding: 15px;
+        font-size: 13px;
+    }
+
+    .editor-codigo button {
+        margin: 12px 15px;
+    }
+
+    /* Terminal */
+    .terminal > div:last-child {
+        padding: 15px;
+        font-size: 13px;
+    }
+
+    /* Rodapé */
+    footer {
+        padding: 20px;
+    }
+
+}

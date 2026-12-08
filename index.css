@@ -1,0 +1,483 @@
+/* Remove as margens e espaçamentos padrões */
+* {
+    /* tirando margens e espaçamentos definidos pelo navegador, fazendo a pagina pegar a tela inteira... */
+    margin: 0;
+    padding: 0;
+    /* box-sizing = faz com q o widht e o height possua um tamanho e esse tamanho ja inclua o conteudo da caixa, ... */ 
+    /* o espaçamento interno e a borda*/
+    box-sizing: border-box;
+}
+
+/* Configurações do corpo da página */
+body {
+    background-color: #070D1D;
+    color: #FFFFFF;
+    font-family: Arial, sans-serif;
+}
+
+/* Rolagem suave entre as seções ao clicar em links no html inteiro */
+html {
+    /* fazendo a rolagem suavemente... */
+    scroll-behavior: smooth;
+}
+
+
+/* Estilização do cabeçalho */
+header {
+    background-color: #0B1224;
+    border-bottom: 1px solid #183B68;
+    padding: 15px 30px;
+}
+
+/* Organização da barra de navegação */
+nav {
+    /* colocando os intens lado a lado */
+    display: flex;
+    /* distribui os elementos deixando o primeiro no começo na esquerda e o ultimo no final na direita */
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Agrupa a logo e o nome do site lado a lado */
+.logo {
+    display: flex;
+    align-items: center;
+    /* espaço entre a imagem e o texto */
+    gap: 12px;
+    /* remove o sublinhado do link */
+    text-decoration: none;
+}
+
+/* Tamanho da logo */
+.logo img {
+    height: 40px;
+    /* mantém a proporção da imagem */
+    width: auto;
+}
+
+/* Estilização do nome do projeto */
+nav h1 {
+    font-size: 28px;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+/* Destaque da palavra Código com cor diferente */
+nav h1 span {
+    color: #00BFFF;
+}
+
+/* Organização das abas de navegação */
+nav ul {
+    display: flex;
+
+    /* remove as bolinhas das listas */
+    list-style: none;
+    /* 30px de espaço em relação a outros itens */
+    gap: 30px;
+}
+
+/* Estilização dos links */
+nav ul li a {
+    color: #DCE6F5;
+    /* remove o sublinhado padrão dos links */
+    text-decoration: none;
+    font-size: 16px;
+    /* faz as mudanças visuais ocorrem em 0.3 segundos */
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse nos links */
+nav ul li a:hover {
+    color: #00BFFF;
+}
+
+/* Destaque da página atual */
+nav ul li a.ativo {
+    color: #FFFFFF;
+    border: 1px solid #743BFF;
+    border-radius: 25px;
+    padding: 8px 20px;
+    box-shadow: 0 0 10px #0066FF;
+}
+
+/* Mudando o espaçamento interno e centralizando os textos do section inicio */
+#inicio {
+    padding: 80px 40px;
+    text-align: center;
+}
+
+/* h2 do section inicio */
+#inicio h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+/* h3 do section inicio */
+#inicio h3 {
+    color: #B05CFF;
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+/* p da section inicio */
+#inicio p {
+    color: #C4CCDA;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* Botão da section inicio para acessar as funcionalidades */
+#inicio a {
+    display: inline-block;
+    background: linear-gradient(90deg, #00BFFF, #743BFF);
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse no botão do section inicio */
+#inicio a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 15px #0066FF;
+}
+
+/* Seção de funcionalidades */
+#funcionalidades {
+    padding: 60px 40px;
+    text-align: center;
+    /* organiza o título e os cards em coluna, com os cards lado a lado dentro de um grid */
+    display: grid;
+    /* cria colunas automáticas de no mínimo 260px, que se ajustam ao tamanho da tela */
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    max-width: 1100px;
+    /* centraliza a seção na página */
+    margin: 0 auto;
+}
+
+/* Título da seção ocupa a linha inteira do grid */
+#funcionalidades h2 {
+    /* começa na primeira coluna e vai até a última */
+    grid-column: 1 / -1;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+/* Cards de funcionalidades */
+.Card {
+    background-color: #0B1224;
+    border: 1px solid #183B68;
+    border-radius: 20px;
+    padding: 30px 25px;
+    /* organiza o conteúdo do card em coluna para o botão ficar sempre embaixo */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse no card */
+.Card:hover {
+    transform: translateY(-5px);
+    border-color: #743BFF;
+    box-shadow: 0 0 15px #0066FF;
+}
+
+/* Círculo que envolve o ícone (usado nos cards e nos itens da seção sobre) */
+.icone {
+    width: 70px;
+    height: 70px;
+    /* centraliza o desenho dentro do círculo */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* deixa a caixa redonda */
+    border-radius: 50%;
+    background-color: rgba(0, 191, 255, 0.1);
+    border: 1px solid #183B68;
+    /* a cor do desenho vem daqui (o SVG usa currentColor) */
+    color: #00BFFF;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+/* Desenho do ícone */
+.icone svg {
+    width: 34px;
+    height: 34px;
+    /* só contorno, sem preenchimento */
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    /* pontas e cantos arredondados */
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* Quando passa o mouse no card ou no item, o ícone muda para roxo e brilha */
+.Card:hover .icone,
+.Item:hover .icone {
+    color: #B05CFF;
+    border-color: #9B30FF;
+    box-shadow: 0 0 12px #743BFF;
+}
+
+/* Título do card */
+.Card h3 {
+    color: #00BFFF;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+/* Texto do card */
+.Card p {
+    color: #C4CCDA;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+    /* empurra o botão para o final do card */
+    flex-grow: 1;
+}
+
+/* Botão de acesso do card */
+.Card a {
+    display: inline-block;
+    border: 1px solid #743BFF;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 10px 24px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse no botão do card */
+.Card a:hover {
+    background: linear-gradient(90deg, #00BFFF, #743BFF);
+    border-color: transparent;
+}
+
+/* Seção sobre o site */
+#sobre {
+    padding: 60px 40px;
+    text-align: center;
+    max-width: 1100px;
+    /* centraliza a seção na página */
+    margin: 0 auto;
+    /* 4 colunas em tela grande, que descem de linha em telas menores */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+}
+
+/* Título da seção ocupa a linha inteira */
+#sobre h2 {
+    grid-column: 1 / -1;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+/* Destaque no nome do site */
+#sobre h2 span {
+    color: #00BFFF;
+}
+
+/* Cada elemento da seção sobre */
+.Item {
+    /* organiza ícone, título e texto em coluna */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #0B1224;
+    border: 1px solid #183B68;
+    border-radius: 20px;
+    padding: 35px 25px;
+    /* necessário para a linha colorida do topo ficar presa dentro do card */
+    position: relative;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.Item::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, #00BFFF, #743BFF);
+}
+
+/* Efeito ao passar o mouse no item */
+.Item:hover {
+    transform: translateY(-5px);
+    border-color: #743BFF;
+    box-shadow: 0 0 15px #0066FF;
+}
+
+/* Título do item */
+.Item h3 {
+    color: #FFFFFF;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+/* Texto do item */
+.Item p {
+    color: #C4CCDA;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Rodapé do site */
+footer {
+    background-color: #0B1224;
+    border-top: 1px solid #183B68;
+    color: #C4CCDA;
+    text-align: center;
+    font-size: 14px;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Responsividade do cabeçalho para diferentes tamanhos de telas */
+@media (max-width: 800px) {
+
+    /* Cabeçalho */
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* Introdução */
+    #inicio {
+        padding: 60px 25px;
+    }
+
+    #inicio h1 {
+        font-size: 32px;
+    }
+
+    /* Conteúdo das aulas */
+    #conteudo-aprendizado {
+        padding: 25px 20px 60px;
+    }
+
+    .topico-aula {
+        padding: 25px;
+    }
+
+}
+
+/* Responsividade para celulares */
+@media (max-width: 600px) {
+
+    /* Cabeçalho */
+    header {
+        padding: 15px 20px;
+    }
+
+    nav h1 {
+        font-size: 24px;
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+
+    nav ul li a {
+        font-size: 14px;
+    }
+
+    nav ul li a.ativo {
+        padding: 6px 12px;
+    }
+
+    /* Introdução */
+    #inicio {
+        padding: 50px 20px;
+    }
+
+    #inicio h1 {
+        font-size: 28px;
+    }
+
+    #inicio p {
+        font-size: 15px;
+    }
+
+    /* Conteúdo das aulas */
+    #conteudo-aprendizado {
+        padding: 20px 15px 50px;
+    }
+
+    .topico-aula {
+        padding: 18px;
+    }
+
+    .topico-aula h2 {
+        font-size: 22px;
+    }
+
+    .topico-aula h3 {
+        font-size: 18px;
+    }
+
+    .topico-aula p {
+        font-size: 14px;
+    }
+
+    /* Exemplos e explicações */
+    .topico-aula pre {
+        padding: 15px;
+    }
+
+    .topico-aula pre code {
+        font-size: 12px;
+    }
+
+    .explicacao-codigo,
+    .tipos-dados,
+    .conversao-dados,
+    .operadores-lista,
+    .comparacao-repeticao {
+        padding: 15px;
+    }
+
+    /* Desafios práticos */
+    .exercicio-pratico {
+        padding: 18px;
+    }
+
+    /* Editor de código */
+    .editor-codigo textarea {
+        min-height: 180px;
+        padding: 15px;
+        font-size: 13px;
+    }
+
+    .editor-codigo button {
+        margin: 12px 15px;
+    }
+
+    /* Terminal */
+    .terminal > div:last-child {
+        padding: 15px;
+        font-size: 13px;
+    }
+
+    /* Rodapé */
+    footer {
+        padding: 20px;
+    }
+
+}

@@ -1,0 +1,334 @@
+<!-- Pagina apresentando as linguagens de programação, IDE e ferramentas de desenvolvimento mais usadas -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- Titulo da pagina -->
+        <title>Além do Código - Linguagens</title>
+
+        <!-- Ícone que aparece na aba do navegador -->
+        <link rel="icon" type="image/png" href="/img/logo-icone.png">
+
+        <!-- Criando arquivo css -->
+        <link rel="stylesheet" href="linguagens.css">
+
+        <!-- Criando arquivo css aonde tera a transição de entrar e sair da pagina -->
+        <link rel="stylesheet" href="transicao.css">
+    </head>
+
+    <!-- Corpo -->
+    <body>
+
+        <!-- Cabeçalho do site -->
+        <header>
+            <!-- Barra de navegação -->
+            <nav>
+                <!-- Texto 1 -->
+                <!-- <span> = adicionando a tag no html e usando no css para mudar a cor do texto dando destaque -->
+                    <a href="linguagens.html" class="logo"><img src="/img/logo-icone.png" alt="Logo do Além do Código">
+                        <h1>Além do <span>Código</span></h1>
+                    </a>
+                <!-- Links -->
+                <ul>
+                    <!-- utilizando a class ativo na linguagem pq a pagina que esta aberta no momento tera destaque na ... -->
+                    <!-- barra de navegação -->
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="introducao.html">Introdução</a></li>
+                    <li><a href="niveis.html">Aprendizado</a></li>
+                    <li><a href="linguagens.html" class="ativo">Linguagens</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Conteudo principal da pagina -->
+        <main>
+            <!-- Agrupando conteudos em uma seção-->
+            <section id="inicio">
+                <!-- Texto 2-->
+                <h2>Explore as principais linguagens de programação!</h2>
+
+                <!-- Texto 3-->
+                <h3>Existem diversas linguagens para diferentes desafios.</h3>
+
+                <!-- Paragrafo abaixo-->
+                <p>
+                    Veja para que servem as linguagens mais usadas na tecnologia, onde se aplicam e quais IDEs costumam acompanhá-las.
+                </p>
+
+                <!-- Indo a seção de linguagens ao clicar no link-->
+                <a href="#linguagens">Conheça as linguagens</a>
+            </section>
+
+            <!-- Seção dos cards de linguagens -->
+            <section id="linguagens">
+            
+                <!-- Texto 2-->
+                <h2>Conheça as principais linguagens de programação</h2>
+
+                <!-- Card de Python -->
+                <!-- Todos os cards possuem os seus respectivos class para manipular o seu hover separadamente no css -->
+                <article class="Card card-python">
+                    <!-- criando a div e definindo como class icone -->
+                    <div class="icone">
+                        <!-- desenhando o icone com svg -->
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path class="py-azul" d="M11.9 2C7.4 2 7.7 4 7.7 4v2.1h4.3v.6H6.1C3.4 6.7 2 8.5 2 11.5s1.4 4.8 3.6 4.8h1.5v-2.3c0-2.1 1.7-3.8 3.8-3.8h4.2c1.9 0 3.4-1.5 3.4-3.4V4.1C20.5 2.7 17.5 2 11.9 2zM9.6 3.5a.9.9 0 1 1 0 1.8.9.9 0 0 1 0-1.8z"/>
+                            <path class="py-amarelo" d="M12.1 22c4.5 0 4.2-2 4.2-2v-2.1H12v-.6h5.9c2.7 0 4.1-1.8 4.1-4.8s-1.4-4.8-3.6-4.8h-1.5v2.3c0 2.1-1.7 3.8-3.8 3.8H6.7c-1.9 0-3.4 1.5-3.4 3.4v3.5C3.5 21.3 6.5 22 12.1 22zm2.3-1.5a.9.9 0 1 1 0-1.8.9.9 0 0 1 0 1.8z"/>
+                        </svg>
+                    </div>
+                    <!-- Texto 3 -->
+                    <h3>Python</h3>
+                    <!-- Paragrafo -->
+                    <p>Ideal para análise de dados, inteligência artificial, automação e backend. Principais IDEs: VS Code e PyCharm.</p>
+                </article>
+
+                <!-- TODOS OS CARDS SEGUEM ESSE MESMO MODELO -->
+
+                <!-- Card de JavaScript -->
+                <article class="Card card-js">
+                    <div class="icone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M3 3h18v18H3V3zm16 16V5H5v14h14z"/>
+                            <path d="M10.4 16.5c0 1.4-.8 2.2-2.2 2.2-1.2 0-1.9-.6-2.2-1.4l1.2-.7c.2.4.5.7 1 .7.5 0 .8-.2.8-.8V11h1.4v5.5zm6.7-.1c0 1.5-1.1 2.3-2.7 2.3-1.5 0-2.5-.8-3-1.7l1.2-.7c.3.6.8 1 1.6 1 .7 0 1.1-.3 1.1-.8 0-.5-.4-.8-1.2-1.1l-.4-.2c-1.2-.5-2-1.1-2-2.4 0-1.2.9-2.1 2.4-2.1 1.1 0 1.8.4 2.4 1.3l-1.2.7c-.3-.5-.6-.8-1.1-.8-.5 0-.8.3-.8.7 0 .5.3.7 1.1 1l.4.2c1.4.6 2.2 1.2 2.2 2.5z"/>
+                        </svg>
+                    </div>
+                    <h3>JavaScript</h3>
+                    <p>Essencial para criar páginas web interativas (frontend) e servidores com Node.js. Principal IDE: VS Code.</p>
+                </article>
+
+                <!-- Card de TypeScript -->
+                <article class="Card card-ts">
+                    <div class="icone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M3 3h18v18H3V3zm16 16V5H5v14h14z"/>
+                            <path d="M11.5 11H6.8v1.4h1.6V18h1.5v-5.6h1.6V11zm6.8 5c0-1.3-.8-1.9-2.1-2.5l-.4-.2c-.6-.3-.9-.5-.9-.9 0-.4.3-.7.9-.7.5 0 .9.2 1.1.7l1.2-.8c-.5-.9-1.2-1.3-2.3-1.3-1.4 0-2.4.9-2.4 2.1 0 1.3.8 1.9 2 2.4l.4.2c.7.3 1.1.5 1.1 1.1 0 .5-.4.8-1.1.8-.8 0-1.3-.4-1.6-1l-1.2.7c.5 1 1.4 1.6 2.9 1.6 1.5 0 2.4-.8 2.4-2.2z"/>
+                        </svg>
+                    </div>
+                    <h3>TypeScript</h3>
+                    <p>Adiciona tipagem estática ao JavaScript, trazendo mais segurança para aplicações web de grande porte. Principal IDE: VS Code.</p>
+                </article>
+
+                <!-- Card de C -->
+                <article class="Card card-c">
+                    <div class="icone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 2 3.5 7v10L12 22l8.5-5V7L12 2zm6.8 14-6.8 4-6.8-4V8l6.8-4 6.8 4v8z"/>
+                            <path d="M12.4 16.8c-2.7 0-4.7-1.9-4.7-4.8s2-4.8 4.7-4.8c1.8 0 3.2.8 4 2.1l-1.7 1c-.4-.7-1.2-1.2-2.3-1.2-1.7 0-2.8 1.2-2.8 2.9s1.1 2.9 2.8 2.9c1.1 0 1.9-.5 2.4-1.2l1.7 1c-.8 1.3-2.2 2.2-4 2.2z"/>
+                        </svg>
+                    </div>
+                    <h3>C</h3>
+                    <p>Base para sistemas operacionais, drivers, sistemas embarcados e programas de alta eficiência. IDEs/Editores: VS Code, Code::Blocks e CLion.</p>
+                </article>
+
+                <!-- Card de C++ -->
+                <article class="Card card-cpp">
+                    <div class="icone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 2 3.5 7v10L12 22l8.5-5V7L12 2zm6.8 14-6.8 4-6.8-4V8l6.8-4 6.8 4v8z"/>
+                            <path d="M9.8 16.3c-2.3 0-3.9-1.6-3.9-4.3s1.6-4.3 3.9-4.3c1.5 0 2.7.7 3.3 1.8l-1.4.8c-.4-.6-1-1-1.9-1-1.4 0-2.3 1-2.3 2.5s.9 2.5 2.3 2.5c.9 0 1.5-.4 1.9-1l1.4.8c-.6 1.1-1.8 1.8-3.3 1.8zm5.2-3.4h-1v1h-.8v-1h-1v-.8h1v-1h.8v1h1v.8zm3.2 0h-1v1h-.8v-1h-1v-.8h1v-1h.8v1h1v.8z"/>
+                        </svg>
+                    </div>
+                    <h3>C++</h3>
+                    <p>Indicado para motores de jogos, aplicações de alto desempenho, sistemas críticos e software desktop. IDEs: Visual Studio, CLion e VS Code.</p>
+                </article>
+
+                <!-- Card de C# -->
+                <article class="Card card-csharp">
+                    <div class="icone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 2 3.5 7v10L12 22l8.5-5V7L12 2zm6.8 14-6.8 4-6.8-4V8l6.8-4 6.8 4v8z"/>
+                            <path d="M9.8 16.3c-2.3 0-3.9-1.6-3.9-4.3s1.6-4.3 3.9-4.3c1.5 0 2.7.7 3.3 1.8l-1.4.8c-.4-.6-1-1-1.9-1-1.4 0-2.3 1-2.3 2.5s.9 2.5 2.3 2.5c.9 0 1.5-.4 1.9-1l1.4.8c-.6 1.1-1.8 1.8-3.3 1.8zm8.1-2.8h-.9v1.1h-.8v-1.1h-1.1v1.1h-.8v-1.1h-.9v-.8h.9v-1.1h-.9v-.8h.9V9.5h.8v1.1h1.1V9.5h.8v1.1h.9v.8h-.9v1.1h.9v.8zm-2.6-.8h1.1v-1.1h-1.1v1.1z"/>
+                        </svg>
+                    </div>
+                    <h3>C# (C-Sharp)</h3>
+                    <p>Muito usado em sistemas corporativos (.NET), aplicações desktop e jogos na Unity. Principal IDE: Visual Studio.</p>
+                </article>
+
+                <!-- Card de Java -->
+                <article class="Card card-java">
+                    <div class="icone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M8.851 18.56s-.917.534.653.714c1.902.218 2.874.187 4.969-.211 0 0 .552.346 1.321.646-4.699 2.013-10.633-.118-6.943-1.149M8.276 15.933s-1.028.761.542.924c2.032.209 3.636.227 6.413-.308 0 0 .384.389.987.602-5.679 1.661-12.007.13-7.942-1.218M13.116 11.475c1.158 1.333-.304 2.533-.304 2.533s2.939-1.518 1.589-3.418c-1.261-1.772-2.228-2.652 3.007-5.688 0-.001-8.216 2.051-4.292 6.573M19.33 20.504s.679.559-.747.991c-2.712.822-11.288 1.069-13.669.033-.856-.373.75-.89 1.254-.998.527-.114.828-.093.828-.093-.953-.671-6.156 1.317-2.643 1.887 9.58 1.553 17.462-.7 14.977-1.82M9.292 13.21s-4.362 1.036-1.544 1.412c1.189.159 3.561.123 5.77-.062 1.806-.152 3.618-.477 3.618-.477s-.637.272-1.098.587c-4.429 1.165-12.986.623-10.522-.568 2.082-1.006 3.776-.892 3.776-.892M17.116 17.584c4.503-2.34 2.421-4.589.968-4.285-.355.074-.515.138-.515.138s.132-.207.385-.297c2.875-1.011 5.086 2.981-.928 4.562 0-.001.07-.062.09-.118M14.401 0s2.494 2.494-2.365 6.33c-3.896 3.077-.888 4.832-.001 6.836-2.274-2.053-3.943-3.858-2.824-5.539 1.644-2.469 6.197-3.665 5.19-7.627M9.734 23.924c4.322.277 10.959-.153 11.116-2.198 0 0-.302.775-3.572 1.391-3.688.694-8.239.613-10.937.168 0-.001.553.457 3.393.639"/>
+                        </svg>
+                    </div>
+                    <h3>Java</h3>
+                    <p>Forte em grandes sistemas empresariais, aplicações financeiras e Android. Principais IDEs: IntelliJ IDEA e Eclipse.</p>
+                </article>
+
+                <!-- Card de PHP -->
+                <article class="Card card-php">
+                    <div class="icone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 6C5.9 6 1.5 8.7 1.5 12S5.9 18 12 18s10.5-2.7 10.5-6S18.1 6 12 6zm0 10.4c-5 0-8.9-2.1-8.9-4.4S7 7.6 12 7.6s8.9 2.1 8.9 4.4-3.9 4.4-8.9 4.4z"/>
+                            <path d="M7.9 13.8H6.6l-.3 1.4H5.1l.9-4.6h2c1.1 0 1.7.5 1.5 1.5-.1 1-.8 1.7-1.6 1.7zm-.2-2.3H7l-.3 1.4h.6c.5 0 .9-.3 1-.8.1-.4-.1-.6-.6-.6zm4.1 2.3h-1.1l.4-2.1c.1-.4 0-.6-.4-.6h-.8l-.5 2.7H8.3l.9-4.6h1.1l-.2 1.2h1c.9 0 1.4.4 1.2 1.3l-.4 2.2zm4.8 0h-1.3l-.3 1.4h-1.2l.9-4.6h2c1.1 0 1.7.5 1.5 1.5-.1 1-.8 1.7-1.6 1.7zm-.2-2.3h-.7l-.3 1.4h.6c.5 0 .9-.3 1-.8.1-.4-.1-.6-.6-.6z"/>
+                        </svg>
+                    </div>
+                    <h3>PHP</h3>
+                    <p>Voltada ao desenvolvimento web backend, sites dinâmicos e sistemas como WordPress e Laravel. IDEs: PhpStorm e VS Code.</p>
+                </article>
+
+                <!-- Card de SQL -->
+                <article class="Card card-sql">
+                    <div class="icone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 2C6.48 2 2 3.79 2 6v12c0 2.21 4.48 4 10 4s10-1.79 10-4V6c0-2.21-4.48-4-10-4zm0 2c4.42 0 8 1.12 8 2.5S16.42 9 12 9 4 7.88 4 6.5 7.58 4 12 4zm0 16c-4.42 0-8-1.12-8-2.5v-2.61c1.82 1.01 4.74 1.61 8 1.61s6.18-.6 8-1.61v2.61c0 1.38-3.58 2.5-8 2.5zm0-5c-4.42 0-8-1.12-8-2.5V9.89c1.82 1.01 4.74 1.61 8 1.61s6.18-.6 8-1.61v2.61c0 1.38-3.58 2.5-8 2.5z"/>
+                        </svg>
+                    </div>
+                    <h3>SQL</h3>
+                    <p>Linguagem padrão para consultar, organizar e gerenciar bancos de dados relacionais. Ferramentas: MySQL Workbench e SSMS.</p>
+                </article>
+            </section>
+
+            <!-- Seção aonde mostrara as principais IDEs e mais utilizadas no mundo da tecnologia -->
+            <section id="ides">
+
+                <!-- Texto 2-->
+                <h2>Principais IDEs e Ferramentas de Desenvolvimento</h2>
+
+                <!-- Card de VS Code -->
+                <article class="Card card-vscode">
+                    <div class="icone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M17.5 2 8.2 10.6 4.1 7.4 2 8.6v6.8l2.1 1.2 4.1-3.2 9.3 8.6L22 20V4l-4.5-2zm0 4.3v11.4L10.7 12l6.8-5.7z"/>
+                        </svg>
+                    </div>
+                    <h3>Visual Studio Code</h3>
+                    <p>Editor leve, gratuito e altamente extensível. Suporta praticamente todas as linguagens, como Python, JS, TypeScript, PHP e C/C++.</p>
+                </article>
+
+                <!-- Card de Visual Studio -->
+                <article class="Card card-vs">
+                    <div class="icone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M16.8 2 8.5 9.8 4.2 6.5 2 7.8v8.4l2.2 1.3 4.3-3.3 8.3 7.8L22 19.7V4.3L16.8 2zm.2 4.5v11L11 12l6-5.5zM4.3 9.7 7 12l-2.7 2.3V9.7z"/>
+                        </svg>
+                    </div>
+                    <h3>Visual Studio</h3>
+                    <p>IDE completa da Microsoft voltada a aplicações corporativas, desktop, APIs e jogos. Principal escolha para C#, .NET e C++.</p>
+                </article>
+
+                <!-- Card de IntelliJ IDEA -->
+                <article class="Card card-intellij">
+                    <div class="icone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M3 3h18v18H3V3zm2 2v14h14V5H5zm2 2h4v1.5H9.8v4H11V14H7v-1.5h1.2v-4H7V7zm8.5 0h1.6v4.6c0 1.6-.9 2.5-2.4 2.5-1 0-1.7-.4-2.1-1l1.1-1c.3.4.6.6 1 .6.6 0 .8-.4.8-1.1V7zM7 16.5h6V18H7v-1.5z"/>
+                        </svg>
+                    </div>
+                    <h3>IntelliJ IDEA</h3>
+                    <p>IDE da JetBrains com análise inteligente de código e refatoração avançada. Referência principal para desenvolvimento em Java e Kotlin.</p>
+                </article>
+
+                <!-- Card de PyCharm -->
+                <article class="Card card-pycharm">
+                    <div class="icone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M3 3h18v18H3V3zm2 2v14h14V5H5zm2 2h2.8c1.6 0 2.6.9 2.6 2.3 0 1.5-1.1 2.3-2.7 2.3H8.5V14H7V7zm1.5 1.3v2h1.1c.8 0 1.3-.4 1.3-1s-.5-1-1.3-1H8.5zm7.9 5.8c-1.9 0-3.3-1.4-3.3-3.5s1.4-3.6 3.4-3.6c1.2 0 2 .4 2.6 1.1l-1 1.1c-.5-.5-1-.7-1.6-.7-1.1 0-1.9.9-1.9 2.1s.8 2.1 1.9 2.1c.7 0 1.1-.3 1.7-.8l1 1c-.7.8-1.5 1.2-2.8 1.2zM7 16.5h6V18H7v-1.5z"/>
+                        </svg>
+                    </div>
+                    <h3>PyCharm</h3>
+                    <p>IDE dedicada ao ecossistema Python, com depuração integrada, ambientes virtuais e ferramentas para ciência de dados e web.</p>
+                </article>
+
+                <!-- Card de PhpStorm -->
+                <article class="Card card-phpstorm">
+                    <div class="icone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M3 3h18v18H3V3zm2 2v14h14V5H5zm2 2h2.7c1.6 0 2.5.9 2.5 2.3 0 1.5-1.1 2.3-2.6 2.3H8.5V14H7V7zm1.5 1.3v2h1c.8 0 1.2-.4 1.2-1s-.4-1-1.2-1h-1zm7.3 5.8c-1.1 0-2.1-.4-2.8-1l.9-1.1c.6.5 1.2.8 2 .8.6 0 1-.2 1-.6 0-.4-.3-.6-1.4-.9-1.4-.3-2.2-.8-2.2-2.1 0-1.2 1-2.1 2.4-2.1 1 0 1.8.3 2.5.9l-.8 1.1c-.6-.4-1.1-.7-1.7-.7s-.9.3-.9.6c0 .4.3.6 1.4.9 1.4.4 2.2.9 2.2 2.1 0 1.4-1.1 2.2-2.6 2.2zM7 16.5h6V18H7v-1.5z"/>
+                        </svg>
+                    </div>
+                    <h3>PhpStorm</h3>
+                    <p>Ambiente completo para desenvolvimento web backend com PHP, oferecendo suporte nativo a Laravel, WordPress, HTML, CSS e SQL.</p>
+                </article>
+
+                <!-- Card de CLion -->
+                <article class="Card card-clion">
+                    <div class="icone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M3 3h18v18H3V3zm2 2v14h14V5H5zm5.2 9.1c-2 0-3.4-1.5-3.4-3.6s1.4-3.6 3.5-3.6c1.2 0 2 .4 2.6 1.1l-1 1.1c-.5-.5-1-.8-1.6-.8-1.1 0-1.9.9-1.9 2.2s.8 2.2 1.9 2.2c.7 0 1.2-.3 1.7-.8l1 1c-.7.8-1.5 1.2-2.8 1.2zM14 7h1.5v5.6h2.7V14H14V7zM7 16.5h6V18H7v-1.5z"/>
+                        </svg>
+                    </div>
+                    <h3>CLion</h3>
+                    <p>IDE multiplataforma focada em C e C++, com integração nativa ao CMake, análise estática e depuração de baixo nível.</p>
+                </article>
+
+                <!-- Card de Android Studio -->
+                <article class="Card card-android">
+                    <div class="icone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M16.6 7.8 18.2 5a.4.4 0 0 0-.7-.4l-1.6 2.8A9.4 9.4 0 0 0 12 6.6c-1.4 0-2.7.3-3.9.8L6.5 4.6a.4.4 0 0 0-.7.4l1.6 2.8A8.3 8.3 0 0 0 3.5 15h17a8.3 8.3 0 0 0-3.9-7.2zM8.5 12.2a.9.9 0 1 1 0-1.8.9.9 0 0 1 0 1.8zm7 0a.9.9 0 1 1 0-1.8.9.9 0 0 1 0 1.8zM5 16.5h14V19a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 19v-2.5z"/>
+                        </svg>
+                    </div>
+                    <h3>Android Studio</h3>
+                    <p>IDE oficial do Google para criação de aplicativos móveis Android usando Kotlin e Java, com emuladores integrados.</p>
+                </article>
+
+                <!-- Card de MySQL Workbench / SSMS -->
+                <article class="Card card-dbtools">
+                    <div class="icone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 2C6.5 2 2 3.8 2 6v12c0 2.2 4.5 4 10 4s10-1.8 10-4V6c0-2.2-4.5-4-10-4zm0 2c4.4 0 8 1.1 8 2.5S16.4 9 12 9 4 7.9 4 6.5 7.6 4 12 4zm0 16c-4.4 0-8-1.1-8-2.5v-2.6c1.8 1 4.7 1.6 8 1.6s6.2-.6 8-1.6v2.6c0 1.4-3.6 2.5-8 2.5zm0-5c-4.4 0-8-1.1-8-2.5V9.9c1.8 1 4.7 1.6 8 1.6s6.2-.6 8-1.6v2.6c0 1.4-3.6 2.5-8 2.5z"/>
+                        </svg>
+                    </div>
+                    <h3>MySQL Workbench & SSMS</h3>
+                    <p>Ambientes visuais para modelagem, administração e execução de consultas SQL em bancos de dados MySQL e SQL Server.</p>
+                </article>
+
+                <!-- Card de WebStorm -->
+                <article class="Card card-webstorm">
+                    <div class="icone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M3 3h18v18H3V3zm2 2v14h14V5H5zm1.3 2h1.5l.9 4.5.9-4.5h1.3l.9 4.5.9-4.5h1.5l-1.6 7H11l-.9-4.3-.9 4.3H7.9l-1.6-7zm11.2 5.9c0 1.4-1.1 2.2-2.7 2.2-1.1 0-2.1-.4-2.8-1l.9-1.1c.6.5 1.2.8 2 .8.6 0 1-.2 1-.6 0-.4-.3-.6-1.4-.9-1.4-.3-2.2-.8-2.2-2.1 0-1.2 1-2.1 2.4-2.1 1 0 1.8.3 2.5.9l-.8 1.1c-.6-.4-1.1-.7-1.7-.7s-.9.3-.9.6c0 .4.3.6 1.4.9 1.4.4 2.3.9 2.3 2.1zM7 16.5h6V18H7v-1.5z"/>
+                        </svg>
+                    </div>
+                    <h3>WebStorm</h3>
+                    <p>IDE da JetBrains especializada no ecossistema web moderno, com suporte avançado a JavaScript, TypeScript, React, Angular e Node.js.</p>
+                </article>
+
+                <!-- Card de Xcode -->
+                <article class="Card card-xcode">
+                    <div class="icone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M19.8 5.2 17.5 3l-4.2 4.2-2.1-2.1-3.4 3.4 2.1 2.1-6.9 6.9 2.2 2.2 6.9-6.9 2.1 2.1 3.4-3.4-2.1-2.1 4.3-4.2zM5.2 17.6l-.8-.8 6.1-6.1.8.8-6.1 6.1zm9.3-5.3-1.4 1.4-3.2-3.2 1.4-1.4 3.2 3.2z"/>
+                        </svg>
+                    </div>
+                    <h3>Xcode</h3>
+                    <p>IDE oficial da Apple para desenvolvimento de aplicativos nativos para iOS, iPadOS e macOS utilizando Swift e Objective-C.</p>
+                </article>
+
+                <!-- Card de Git -->
+                <article class="Card card-git">
+                    <div class="icone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21.6 11.2 12.8 2.4a1.2 1.2 0 0 0-1.6 0L9.4 4.2l2.3 2.3a1.4 1.4 0 0 1 1.8 1.8l2.2 2.2a1.4 1.4 0 1 1-.8.8l-2.1-2.1v5.5a1.4 1.4 0 1 1-1.2 0V9.1a1.4 1.4 0 0 1-.8-1.8L8.5 5 2.4 11.2a1.2 1.2 0 0 0 0 1.6l8.8 8.8a1.2 1.2 0 0 0 1.6 0l8.8-8.8a1.2 1.2 0 0 0 0-1.6z"/>
+                        </svg>
+                    </div>
+                    <h3>Git & GitHub</h3>
+                    <p>Sistema de controle de versão distribuído e plataforma de hospedagem essenciais para histórico de código, branches e trabalho em equipe.</p>
+                </article>
+
+                <!-- Card de Docker -->
+                <article class="Card card-docker">
+                    <div class="icone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M13.5 5h2.2v2h-2.2V5zm-2.8 0h2.2v2h-2.2V5zM7.9 5h2.2v2H7.9V5zm5.6 2.6h2.2v2h-2.2v-2zm-2.8 0h2.2v2h-2.2v-2zm-2.8 0h2.2v2H7.9v-2zm-2.8 0h2.2v2H5.1v-2zm15.7 2.5c-.5-.3-1.6-.4-2.4-.2-.1-.9-.6-1.7-1.4-2.3l-.5-.3-.3.5c-.4.6-.5 1.5-.2 2.3-.4.2-1.1.5-2.1.5H2.2c-.3 1.5-.1 3.5.9 5 1.2 1.8 3.1 2.7 5.7 2.7 5.4 0 9.4-2.5 11.3-7 .8 0 2.4 0 3.2-1.6l.2-.4-.7-.2z"/>
+                        </svg>
+                    </div>
+                    <h3>Docker</h3>
+                    <p>Plataforma de conteinerização que empacota aplicações e suas dependências, garantindo que o sistema rode igual em qualquer ambiente.</p>
+                </article>
+            </section>
+        </main>
+
+        <!-- Rodape da pagina -->
+        <footer>
+            <p>
+                &copy; 2026 Além do Código. Todos os direitos reservados.
+            </p>
+        </footer>
+
+        <!-- Reaproveitando o JS do index para usar a transição e mudar de pagina -->
+         <script src="index.js"></script>
+    </body>
+</html>

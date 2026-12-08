@@ -1,0 +1,982 @@
+<!-- Pagina aonde mostrara o conteudo pratico e teorico da programação iniciante -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- Titulo -->
+        <title>Além do Código - Iniciante</title>
+
+        <!-- Importando css que tem a animação -->
+        <link rel="stylesheet" href="transicao.css">
+
+        <!-- Criando arquivo css da pagina do aprendizado nivel iniciante -->
+        <link rel="stylesheet" href="iniciante.css">
+
+        <!-- Ícone que aparece na aba do navegador -->
+        <link rel="icon" type="image/png" href="/img/logo-icone.png">
+
+    </head>
+    <body>
+        <!-- Cabeçalho do site -->
+        <header>
+            <!-- nav = usado para criar uma barra de navegação -->
+
+            <!-- Barra de navegação -->
+            <nav>
+                <!-- Texto 1 -->
+                <!-- <span> = adicionando a tag no html e usando no css para mudar a cor do texto dando destaque -->
+                    <a href="aprendizado-iniciante.html" class="logo"><img src="/img/logo-icone.png" alt="Logo do Além do Código">
+                        <h1>Além do <span>Código</span></h1>
+                    </a>
+                
+                <!-- <ul> = lista não ordenada -->
+                <!-- Links -->
+                <ul>
+                    <!-- <li> = cada elemento da lista -->
+                    <!-- utilizando a class ativo no inicio pq a pagina que esta aberta no momento tera destaque na ... -->
+                    <!-- barra de navegação -->
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="introducao.html">Introdução</a></li>
+                    <li><a href="niveis.html" class="ativo">Aprendizado</a></li>
+                    <li><a href="linguagens.html">Linguagens</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Conteudo principal da pagina -->
+        <main>
+
+            <!-- Seção de apresentação da pagina -->
+            <section id="inicio">
+
+                <!-- Mostrando o nivel do aprendizado destacado -->
+                <span class="nivel">Aprendizado - Iniciante</span>
+
+                <!-- Texto 1 -->
+                <h1>
+                    Introdução à <span>Lógica de Programação</span>
+                </h1>
+
+                <!-- Paragrafo -->
+                <p>
+                    Aqui você vai aprender os conceitos básicos da programação,
+                    começando do zero! Vamos entender como criar variáveis,
+                    utilizar comandos e desenvolver seus primeiros algoritmos.
+                </p>
+
+            </section>
+
+            <!-- Seção de todos os conteudos do aprendizado -->
+            <section id="conteudo-aprendizado">
+
+                <!-- div com todos os conteudos de aprendizado -->
+                <div class="conteudo-aula">
+
+                    <!-- article com o primeiro assunto: variáveis -->
+                    <article class="topico-aula">
+
+                        <!-- Texto 2 -->
+                        <h2>1. Variáveis</h2>
+
+                        <!-- Paragrafo -->
+                        <p>
+                            Uma variável é utilizada para armazenar informações
+                            que podem ser acessadas e modificadas durante a
+                            execução de um programa.
+                        </p>
+
+                        <!-- Exemplo de criação de variáveis -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>Exemplo: criando variáveis</h3>
+
+                            <!-- Mostrando a criação de duas variaveis com valores fixos -->
+                            <pre><code>
+                        nome = "Ana"
+                        idade = 18</code></pre>
+                        </div>
+
+                        <!-- Explicação do exemplo -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>Entendendo o código</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                <code>nome</code> é o nome da variável. 
+                                O valor <code>"Ana"</code> é um texto, por isso
+                                utilizamos aspas.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                <code>idade</code> é outra variável, mas dessa vez
+                                armazenamos o número <code>18</code>. Como é um
+                                número inteiro, não precisamos utilizar aspas.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                O sinal <code>=</code> representa a atribuição,
+                                ou seja, indica qual valor será armazenado
+                                em cada variável.
+                            </p>
+
+                        </div>
+
+                        <!-- Div explicando os principais tipos de dados que uma variavel pode ter -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>Principais tipos de dados</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Além de textos e números inteiros, o Python permite
+                                armazenar outros tipos de informações:
+                            </p>
+
+                            <!-- Lista nao ordenada -->
+                            <ul>
+
+                                <!-- Elementos da lista -->
+                                <li>
+                                    <code>int</code> – números inteiros, como <code>10</code> e <code>25</code>.
+                                </li>
+
+                                <li>
+                                    <code>float</code> – números decimais, como <code>3.14</code> e <code>7.5</code>.
+                                </li>
+
+                                <li>
+                                    <code>str</code> – textos, como <code>"Olá"</code> e <code>"Python"</code>.
+                                </li>
+
+                                <li>
+                                    <code>bool</code> – valores lógicos: <code>True</code> ou <code>False</code>.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Descobrindo o tipo de uma variável -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>Descobrindo o tipo de dado</h3>
+
+                            <!-- type() = descobrir o tipo da variavel -->
+                            <pre><code>nome = "Ana"
+                        idade = 18
+
+                        print(type(nome))
+                        print(type(idade))</code></pre>
+
+                        </div>
+
+                        <!-- Exibindo o valor de uma variável -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>Exibindo variáveis com print()</h3>
+
+                            <pre><code>nome = "Ana"
+                        idade = 18
+
+                        print(nome)
+                        print(idade)</code></pre>
+
+                        </div>
+
+                        <!-- Concatenando textos e variáveis -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>Juntando textos e variáveis</h3>
+
+                            
+                            <!-- Em python da pra concatenar com "+" se a variavel for texto porem tambem da pra usa virgula -->
+                            <!-- Nao usa sinal de + pra concatenar varivael do tipo numero senao vai somar -->
+                            <!-- Python é bastante simples entao nao precisa usa ponto e virgula no final da linha -->
+                            <pre><code>nome = "Ana"
+                        idade = 18
+
+                        print("Meu nome é: ", nome)
+                        print("Minha idade é: ", idade)</code></pre>
+
+                        </div>
+
+                        <!-- Alterando o valor de uma variável -->
+                        <div class="exemplo-codigo">
+
+                            <h3>Alterando o valor de uma variável</h3>
+
+                            <pre><code>idade = 18
+                        print("Idade inicial: ", idade)
+
+                        idade = 19
+                        print("Nova idade: ", idade)</code></pre>
+
+                        </div>
+
+                        <!-- Exercício prático de variaveis -->
+                        <div class="exercicio-pratico">
+
+                            <!-- Texto 3 -->
+                            <h3>Hora de praticar!</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Agora é sua vez de criar um pequeno programa utilizando
+                                variáveis em Python.
+                            </p>
+
+                            <!-- Texto 4 -->
+                            <h4>Desafio: Sobre você</h4>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Crie duas variáveis para armazenar seu nome e sua idade.
+                                Depois, utilize o comando <code>print()</code> para
+                                exibir essas informações na tela.
+                            </p>
+
+                            <!-- Paragrafo em negrito -->
+                            <p><strong>O programa deve apresentar:</strong></p>
+
+                            <!-- Lista não ordenada -->
+                            <ul>
+                                <!-- Elementos da lista -->
+                                <li>Seu nome.</li>
+                                <li>Sua idade.</li>
+                            </ul>
+
+                        </div>
+
+                        <!-- Editor de código Python -->
+                        <div class="editor-codigo">
+
+                            <!-- div com os elementos do topo do codigo -->
+                            <div class="editor-cabecalho">
+                                <!-- destacando com span -->
+                                <span>Python</span>
+                                <span>main.py</span>
+                            </div>
+
+                            <!-- textarea = campo aonde vai programa -->
+                            <!-- placeholder = mensagem temporaria enquanto o campo ta vazio -->
+                            <textarea id="codigoAluno" placeholder="Escreva seu código Python aqui..."></textarea>
+                            
+                            <!-- Botão para executar o código -->
+                            <button id="executarCodigo">
+                                Run Code
+                            </button>
+
+                        </div>
+
+                        <!-- Terminal de execução -->
+                        <div class="terminal">
+
+                            <!-- div com o texto no topo destacado -->
+                            <div class="terminal-cabecalho">
+                                <span>Terminal</span>
+                            </div>
+
+                            <!-- div aonde o js vai substituir o texto abaixo pelo texto feito pelo usuario -->
+                            <div id="saidaTerminal">
+                                <!-- paragrafo -->
+                                <p>Aguardando execução do código...</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Segundo assunto: entrada de dados -->
+                    <article class="topico-aula">
+
+                        <!-- Texto 2 -->
+                        <h2>2. Entrada de dados</h2>
+
+                        <!-- Paragrafo -->
+                        <p>
+                            A função <code>input()</code> permite que o programa
+                            receba informações digitadas pelo usuário durante
+                            sua execução.
+                        </p>
+
+                        <!-- Exemplo de entrada de dados -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>Exemplo: recebendo o nome do usuário</h3>
+
+                            <pre><code>nome = input("Digite seu nome: ")
+
+                        print("Olá, ", nome)</code></pre>
+
+                        </div>
+
+                        <!-- Exemplo de entrada de números inteiros -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>Exemplo: recebendo uma idade</h3>
+
+                            <pre><code>idade = int(input("Digite sua idade: "))
+
+                        print("Sua idade é: ", idade)</code></pre>
+
+                        </div>
+
+                        <!-- Conversão de tipos de dados -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>Conversão de tipos de dados</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Em Python, podemos transformar um tipo de dado em outro
+                                utilizando funções de conversão. Isso é útil quando
+                                precisamos trabalhar com informações recebidas pelo
+                                usuário.
+                            </p>
+
+                            <!-- Lista nao ordenada -->
+                            <ul>
+
+                                <!-- Elementos da lista -->
+                                <li>
+                                    <code>int()</code> – converte um valor para número inteiro.
+                                    <pre><code>idade = int("18")</code></pre>
+                                </li>
+
+                                <li>
+                                    <code>float()</code> – converte um valor para número decimal.
+                                    <pre><code>altura = float("1.70")</code></pre>
+                                </li>
+
+                                <li>
+                                    <code>str()</code> – converte um valor para texto.
+                                    <pre><code>numero = str(25)</code></pre>
+                                </li>
+
+                            </ul>
+                        </div>
+
+                        <!-- Exercício prático de entrada de dados -->
+                        <div class="exercicio-pratico">
+
+                            <!-- Texto 3 -->
+                            <h3>Hora de praticar!</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Agora você vai criar um programa que recebe informações
+                                digitadas pelo usuário e apresenta os dados na tela.
+                            </p>
+
+                            <!-- Texto 4 -->
+                            <h4>Desafio: Apresentação pessoal</h4>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Crie um programa que solicite o nome, a idade e a altura
+                                de uma pessoa.
+                            </p>
+
+                            <!-- Paragrafo com texto em negrito -->
+                            <p><strong>O programa deve:</strong></p>
+
+                            <!-- Lista nao ordenada -->
+                            <ul>
+                                <!-- Elementos da lista -->
+                                <li>Solicitar o nome utilizando <code>input()</code>.</li>
+                                <li>Solicitar a idade e converter o valor utilizando <code>int()</code>.</li>
+                                <li>Solicitar a altura e converter o valor utilizando <code>float()</code>.</li>
+                                <li>Exibir todas as informações utilizando <code>print()</code>.</li>
+                            </ul>
+
+                        </div>
+
+                        <!-- Editor de código do exercício -->
+                        <div class="editor-codigo">
+
+                            <!-- div com os textos no topo -->
+                            <div class="editor-cabecalho">
+                                <span>Python</span>
+                                <span>main.py</span>
+                            </div>
+
+                            <!-- criando campo de texto para o usuario -->
+                            <textarea id="codigoAlunoInput" placeholder="Escreva seu código Python aqui..."></textarea>
+
+                            <!-- botao para rodar o codigo -->
+                            <button id="executarCodigoInput">
+                                Run Code
+                            </button>
+
+                        </div>
+
+                        <!-- Terminal do segundo exercício -->
+                        <div class="terminal">
+
+                            <!-- div com o texto terminal no topo destacado -->
+                            <div class="terminal-cabecalho">
+                                <span>Terminal</span>
+                            </div>
+
+                            <!-- div aonde o js vai substituir o texto abaixo pelo texto feito pelo usuario -->
+                            <div id="saidaTerminalInput">
+                                <p>Aguardando execução do código...</p>
+                            </div>
+
+                        </div>
+                    </article>
+
+                    <!-- Terceiro assunto: operadores aritméticos -->
+                    <article class="topico-aula">
+
+                        <!-- Texto 2 -->
+                        <h2>3. Operadores aritméticos</h2>
+
+                        <!-- Paragrafo -->
+                        <p>
+                            Os operadores aritméticos são utilizados para realizar
+                            cálculos matemáticos em Python. Com eles, podemos
+                            desenvolver programas capazes de somar, subtrair,
+                            multiplicar e dividir valores.
+                        </p>
+
+                        <!-- Lista de operadores aritméticos -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>Principais operadores aritméticos</h3>
+
+                            <!-- Lista não ordenada -->
+                            <ul>
+
+                                <!-- Elementos da lista -->
+                                <li>
+                                    <code>+</code> – Adição: soma dois valores.
+                                    <pre><code>10 + 5 = 15</code></pre>
+                                </li>
+
+                                <li>
+                                    <code>-</code> – Subtração: subtrai um valor de outro.
+                                    <pre><code>10 - 5 = 5</code></pre>
+                                </li>
+
+                                <li>
+                                    <code>*</code> – Multiplicação: multiplica dois valores.
+                                    <pre><code>10 * 5 = 50</code></pre>
+                                </li>
+
+                                <li>
+                                    <code>/</code> – Divisão: divide um valor por outro.
+                                    <pre><code>10 / 5 = 2.0</code></pre>
+                                </li>
+
+                                <li>
+                                    <code>//</code> – Divisão inteira: retorna a parte inteira da divisão.
+                                    <pre><code>10 // 3 = 3</code></pre>
+                                </li>
+
+                                <li>
+                                    <code>%</code> – Módulo: retorna o resto da divisão.
+                                    <pre><code>10 % 3 = 1</code></pre>
+                                </li>
+
+                                <li>
+                                    <code>**</code> – Potenciação: eleva um número a uma potência.
+                                    <pre><code>2 ** 3 = 8</code></pre>
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+                        <!-- Exemplo prático de operações matemáticas -->
+                        <div class="exemplo-codigo">
+
+                            <h3>Exemplo: realizando cálculos</h3>
+
+                            <pre><code>numero1 = 10
+                        numero2 = 5
+                        numero3 = 2
+
+                        print("Adição: ", numero1 + numero2)
+                        print("Subtração: ", numero1 - numero2)
+                        print("Multiplicação: ", numero1 * numero2)
+                        print("Divisão: ", numero1 / numero2)
+                        print("Divisão Inteira: ", numero2 // numero3)
+                        print("Resto da divisão: ", numero2 % numero3)
+                        print("Potência: ", numero1 ** 2)</code></pre>
+
+                        </div>
+
+                        <!-- Exemplo de cálculos com entrada de dados -->
+                        <div class="exemplo-codigo">
+                            
+                            <!-- Texto 3 -->
+                            <h3>Exemplo: calculando com valores digitados</h3>
+
+                            <pre><code>numero1 = int(input("Digite o primeiro número: "))
+                        numero2 = int(input("Digite o segundo número: "))
+
+                        soma = numero1 + numero2
+                        subtracao = numero1 - numero2
+                        multiplicacao = numero1 * numero2
+                        divisao = numero1 / numero2
+
+                        print("Soma: ", soma)
+                        print("Subtração: ", subtracao)
+                        print("Multiplicação: ", multiplicacao)
+                        print("Divisão: ", divisao)</code></pre>
+
+                        </div>
+
+                        <!-- Exercício prático de operadores aritméticos -->
+                        <div class="exercicio-pratico">
+
+                            <!-- Texto 3 -->
+                            <h3>Hora de praticar!</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Agora você vai desenvolver uma pequena calculadora
+                                utilizando os operadores aritméticos do Python.
+                            </p>
+
+                            <!-- Texto 4 -->
+                            <h4>Desafio: Minha primeira calculadora</h4>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Crie um programa que solicite dois números inteiros
+                                ao usuário e realize operações matemáticas com eles.
+                            </p>
+
+                            <!-- Paragrafo com texto em negrito -->
+                            <p><strong>O programa deve:</strong></p>
+
+                            <!-- Lista não ordenada -->
+                            <ul>
+                                <!-- Elementos da lista -->
+                                <li>Solicitar dois números inteiros utilizando <code>int()</code> e <code>input()</code>.</li>
+                                <li>Realizar adição, subtração e multiplicação.</li>
+                                <li>Realizar divisão e divisão inteira.</li>
+                                <li>Mostrar o resto da divisão e a potência do primeiro número.</li>
+                                <li>Exibir todos os resultados utilizando <code>print()</code>.</li>
+                            </ul>
+
+                        </div>
+
+                        <!-- Editor de código do terceiro exercício -->
+                        <div class="editor-codigo">
+
+                            <!-- div com o texto no topo destacado -->
+                            <div class="editor-cabecalho">
+                                <span>Python</span>
+                                <span>main.py</span>
+                            </div>
+
+                            <!-- criando campo para o usuario digitar -->
+                            <textarea id="codigoAlunoOperadores" placeholder="Escreva seu código Python aqui..."></textarea>
+
+                            <!-- botao para rodar o codigo -->
+                            <button id="executarCodigoOperadores">
+                                Run Code
+                            </button>
+
+                        </div>
+
+                        <!-- Terminal do terceiro exercício -->
+                        <div class="terminal">
+
+                            <!-- div com o texto do teminal no topo destacado -->
+                            <div class="terminal-cabecalho">
+                                <span>Terminal</span>
+                            </div>
+
+                            <!-- div aonde o js vai substituir o texto abaixo pelo texto feito pelo usuario -->
+                            <div id="saidaTerminalOperadores">
+                                <p>Aguardando execução do código...</p>
+                            </div>
+
+                        </div>
+                    </article>
+
+                    <!-- Quarto assunto: estruturas condicionais -->
+                    <article class="topico-aula">
+
+                        <!-- Texto 2 -->
+                        <h2>4. Estruturas condicionais</h2>
+
+                        <!-- Paragrafo -->
+                        <p>
+                            As estruturas condicionais permitem que um programa
+                            tome decisões de acordo com determinadas condições.
+                            Com elas, podemos executar diferentes instruções
+                            dependendo dos valores recebidos ou das situações
+                            encontradas durante a execução.
+                        </p>
+
+                        <!-- Primeiro exemplo de estrutura condicional -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>Conhecendo o if (se)</h3>
+
+                            <!-- if em python é com ":" e nao com "{}", as estruturas condicionais e de rep sao assim -->
+                            <pre><code>idade = 18
+                        
+                        if idade >= 18:
+                            print("Você é maior de idade")</code></pre>
+
+                        </div>
+
+                        <!-- Exemplo utilizando if e else -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>Utilizando if (se) e else (senão)</h3>
+
+                            <pre><code>idade = 16
+
+                        if idade >= 18:
+                            print("Você é maior de idade")
+                        else:
+                            print("Você é menor de idade")</code></pre>
+
+                        </div>
+
+                        <!-- Exemplo utilizando if, elif e else -->
+                        <div class="exemplo-codigo">
+
+                            <h3>Utilizando if (se), elif(senãoSe) e else(senão)</h3>
+
+                            <!-- elif (abreviação de elseif) em python não usa "()" -->
+                            <pre><code>nota = 7
+
+                        if nota >= 7:
+                            print("Aprovado")
+                        elif nota >= 5:
+                            print("Recuperação")
+                        else:
+                            print("Reprovado")</code></pre>
+
+                        </div>
+
+                        <!-- Exemplo de estrutura condicional com entrada de dados -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>Verificando a aprovação de um aluno</h3>
+
+                            <pre><code>nota = float(input("Digite sua nota: "))
+
+                        if nota >= 7:
+                            print("Aprovado!")
+                        elif nota >= 5:
+                            print("Em recuperação!")
+                        else:
+                            print("Reprovado!")</code></pre>
+
+                        </div>
+
+                        <!-- Exercício prático sobre estruturas condicionais -->
+                        <div class="exercicio-pratico">
+
+                            <!-- Texto 3 -->
+                            <h3>Exercício: Verificador de idade</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Crie um programa que solicite a idade do usuário
+                                e informe se ele é criança, adolescente ou adulto.
+                            </p>
+
+                            <!-- Paragrafo com texto em negrito -->
+                            <p><strong>Regras:</strong></p>
+
+                            <!-- Lista nao ordenada -->
+                            <ul>
+                                <!-- Elementos da lista -->
+                                <li>Menor de 13 anos: Criança.</li>
+                                <li>De 13 até 17 anos: Adolescente.</li>
+                                <li>18 anos até 49: Adulto.</li>
+                                <li>50 anos ou mais: Idoso.</li>
+                            </ul>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Utilize <code>input()</code>, <code>int()</code>,
+                                <code>if</code>, <code>elif</code> e <code>else</code>
+                                para desenvolver a solução.
+                            </p>
+
+                        </div>
+
+                        <!-- Editor de código para estruturas condicionais -->
+                        <div class="editor-codigo">
+
+                            <!-- div com os textos no topo e destacado -->
+                            <div class="editor-cabecalho">
+                                <span>Python</span>
+                                <span>main.py</span>
+                            </div>
+
+                            <!-- campo para o usuario digitar -->
+                            <textarea id="codigoAlunoCondicionais" placeholder="Escreva seu código Python aqui..."></textarea>
+
+                            <!-- botao para rodar o codigo -->
+                            <button id="executarCodigoCondicionais">Run Code</button>
+                        </div>
+
+                        <!-- Terminal para exibir o resultado das estruturas condicionais -->
+                        <div class="terminal">
+
+                            <!-- div com texto terminal em destaque no topo -->
+                            <div class="terminal-cabecalho">
+                                <span>Terminal</span>
+                            </div>
+
+                            <!-- div aonde ira substituir o texto abaixo pelo algoritmo feito pelo usuario -->
+                            <div id="saidaTerminalCondicionais">
+                                <p>Aguardando execução do código...</p>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Quinto assunto: estruturas de repetição -->
+                    <article class="topico-aula">
+
+                        <!-- Texto 2 -->
+                        <h2>5. Estruturas de repetição</h2>
+
+                        <!-- Paragrafo -->
+                        <p>
+                            As estruturas de repetição permitem executar um
+                            conjunto de comandos várias vezes, sem precisar
+                            escrever as mesmas instruções repetidamente.
+                            No Python, as principais estruturas de repetição
+                            são <code>for</code> e <code>while</code>.
+                        </p>
+
+                        <div class="exemplo-codigo">
+
+                            <h4>Exemplo:</h4>
+
+                            <pre><code>for i in range(1, 6):
+
+                            print(i)</code></pre>
+
+                            <h4>Resultado:</h4>
+
+                            <pre><code>
+                        1
+                        2
+                        3
+                        4
+                        5</code></pre>
+
+                            <p>
+                                Nesse exemplo, o <code>range(1, 6)</code> define o início e o limite da contagem.
+                                O primeiro valor indica onde a contagem começa (incluído), enquanto o segundo
+                                indica o limite final (não incluído). Por isso, a contagem começa em 1 e termina em 5.
+                            </p>
+
+                            <p>
+                                Também podemos utilizar o <code>range()</code> com apenas um valor.
+                                Nesse caso, a contagem começa automaticamente em 0 e termina antes do número informado.
+                            </p>
+
+                            <pre><code>for i in range(5):
+
+                            print(i)</code></pre>
+
+                            <p>
+                                O resultado será: 0, 1, 2, 3 e 4, totalizando 5 repetições.
+                            </p>
+
+                        </div>
+
+                        <!-- Exemplo utilizando for com listas -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>Utilizando for com listas</h3>
+
+                            <!-- mostrando os 5 elementos da fruta com for -->
+                            <pre><code>frutas = ["Maçã", "Banana", "Uva", "Laranja"]
+
+                        for fruta in frutas:
+                            print(fruta)</code></pre>
+
+                        </div>
+
+                        <!-- Primeiro exemplo utilizando while -->
+                        
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>Conhecendo o while</h3>
+
+                            <div class="exemplo-codigo">
+
+                                <h4>Exemplo:</h4>
+
+                                <pre><code>numero = int(input("Informe um número diferente de zero: "))
+
+                            while numero == 0:
+
+                                print("Informe um número diferente de zero!")
+
+                                numero = int(input("Digite novamente: "))
+
+                            print("Número informado:", numero)</code></pre>
+
+                                <h4>Resultado:</h4>
+
+                                <pre><code>Informe um número diferente de zero: 0
+                            Informe um número diferente de zero!
+                            Digite novamente: 0
+                            Informe um número diferente de zero!
+                            Digite novamente: 5
+                            Número informado: 5</code></pre>
+
+                                <p>
+                                    No exemplo acima, o <code>while</code> verifica se o número informado é igual a zero.
+                                    Enquanto essa condição for verdadeira, o programa solicita outro número.
+                                    Quando o usuário informa um número diferente de zero, a repetição termina.
+                                </p>
+
+                            </div>
+
+                            <!-- contador vai de 1 (inves de 0 por causa do + 1) até 5 ( <=5 ) -->
+                            <pre><code>contador = 1
+
+                        while contador <= 5:
+                            print(contador)
+                            contador = contador + 1</code></pre>
+
+                        </div>
+
+                        <!-- Exemplo de while com entrada de dados -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>Repetindo até o usuário sair</h3>
+
+                            <!-- exemplo usando while comparando um texto -->
+                            <pre><code>resposta = ""
+
+                        while resposta != "sair":
+                            resposta = input("Digite algo (ou sair para encerrar): ")
+
+                        print("Programa encerrado!")</code></pre>
+
+                        </div>
+
+                        <!-- Comparação entre for e while -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Texto 3 -->
+                            <h3>Diferença entre for e while</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Embora os dois comandos sejam utilizados para repetir
+                                instruções, cada um possui uma finalidade diferente.
+                            </p>
+
+                            <!-- Lista não ordenada -->
+                            <ul>
+                                <!-- Elementos da lista -->
+                                <li>
+                                    <strong>for:</strong> geralmente utilizado quando
+                                    sabemos quantas vezes queremos repetir um comando
+                                    ou quando precisamos percorrer uma sequência de valores.
+                                </li>
+
+                                <li>
+                                    <strong>while:</strong> utilizado quando queremos
+                                    repetir comandos enquanto uma determinada condição
+                                    permanecer verdadeira.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Exercício prático sobre estruturas de repetição -->
+                        <div class="exercicio-pratico">
+
+                            <!-- Texto 3 -->
+                            <h3>Exercício: Tabuada interativa</h3>
+
+                            <!-- Paragrafo -->
+                            <p>
+                                Crie um programa que solicite um número ao usuário
+                                e exiba a tabuada desse número de 1 até 10.
+                            </p>
+
+                            <!-- Paragrafo -->
+                            <p><strong>Requisitos:</strong></p>
+
+                            <!-- Lista não ordenada -->
+                            <ul>
+                                <!-- Elementos da lista -->
+                                <li>Receba um número inteiro usando <code>int()</code> e <code>input()</code></li>
+                                <li>Utilize uma estrutura de repetição <code>for</code> ou <code>while</code>.</li>
+                                <li>Exiba os resultados utilizando <code>print()</code>.</li>
+                            </ul>
+
+                        </div>
+
+                        <!-- Editor de código para estruturas de repetição -->
+                        <div class="editor-codigo">
+                            <!-- vo comenta mais não, ta td mais pra cima ai -->
+                            <div class="editor-cabecalho">
+                                <span>Python</span>
+                                <span>main.py</span>
+                            </div>
+
+                            <textarea id="codigoAlunoRepeticao" placeholder="Escreva seu código Python aqui..."></textarea>
+
+                            <button id="executarCodigoRepeticao">Run Code</button>
+                        </div>
+
+                        <!-- Terminal para exibir o resultado das estruturas de repetição -->
+                        <div class="terminal">
+                            <div class="terminal-cabecalho">
+                                <span>Terminal</span>
+                            </div>
+
+                            <div id="saidaTerminalRepeticao">
+                                <p>Aguardando execução do código...</p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+            </section>
+        </main>
+
+        <!--Rodapé do site -->
+        <footer>
+            <p> &copy; 2026 Além do Código. Todos os direitos reservados.</p>
+        </footer>
+
+        <!-- Biblioteca Pyodide para executar Python no navegador -->
+        <script src="https://cdn.jsdelivr.net/pyodide/v314.0.8/full/pyodide.js"></script>
+        
+        <!-- criando arquivo js dessa pagina aqui -->
+        <script src="iniciante.js"></script>
+
+        <!-- Importando js que tem a transição de paginas -->
+        <script src="index.js"></script>
+    </body>
+</html>

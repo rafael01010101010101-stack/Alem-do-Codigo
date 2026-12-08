@@ -1,0 +1,184 @@
+<!-- Pagina aonde exibira as opções de niveis de aprendizado (iniciante, intermediario e avançado) -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <!-- Titulo -->
+        <title>Além do Código - Níveis</title>
+
+        <!-- Ícone que aparece na aba do navegador -->
+        <link rel="icon" type="image/png" href="/img/logo-icone.png">
+
+        <!-- Criando arquivo css aonde tera a transição de entrar e sair da pagina -->
+        <link rel="stylesheet" href="transicao.css">
+
+        <!-- Crindo arquivo css da pagina niveis -->
+        <link rel="stylesheet" href="niveis.css">
+    </head>
+    <body>
+        <!-- Cabeçalho do site -->
+        <header>
+            <!-- nav = usado para criar uma barra de navegação -->
+
+            <!-- Barra de navegação -->
+            <nav>
+                <!-- Texto 1 -->
+                <!-- <span> = adicionando a tag no html e usando no css para mudar a cor do texto dando destaque -->
+                    <a href="niveis.html" class="logo"><img src="/img/logo-icone.png" alt="Logo do Além do Código">
+                        <h1>Além do <span>Código</span></h1>
+                    </a>
+                
+                <!-- <ul> = lista não ordenada -->
+                <!-- Links -->
+                <ul>
+                    <!-- <li> = cada elemento da lista -->
+                    <!-- utilizando a class ativo no inicio pq a pagina que esta aberta no momento tera destaque na ... -->
+                    <!-- barra de navegação -->
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="introducao.html">Introdução</a></li>
+                    <li><a href="niveis.html" class="ativo">Aprendizado</a></li>
+                    <li><a href="linguagens.html">Linguagens</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Conteudo principal da pagina -->
+        <main>
+
+            <!-- Apresentação dos níveis de aprendizado -->
+            <section id="inicio">
+
+                <!-- Texto 2 -->
+                <h2>Escolha seu caminho!</h2>
+
+                <!-- Texto 3 -->
+                <h3>Níveis de Aprendizado</h3>
+
+                <!-- Paragrafo -->
+                <p>
+                    Selecione o nível que mais combina com você
+                    e comece sua jornada na programação.
+                </p>
+
+            </section>
+
+            <!-- Opções de níveis de aprendizado -->
+            <section id="niveis">
+
+                <div class="cards-niveis">
+
+                    <!-- Nível iniciante -->
+                    <article class="card-nivel iniciante">
+
+                        <!-- Texto 3 -->
+                        <h3>Iniciante</h3>
+
+                        <!-- Paragrafo -->
+                        <p>
+                            Para quem nunca programou ou está tendo
+                            o primeiro contato com programação.
+                        </p>
+
+                        <!-- Lista não ordenada -->
+                        <ul>
+                            <!-- Elementos da lista -->
+                            <li>Conceitos básicos</li>
+                            <li>Exemplos simples</li>
+                            <li>Projetos práticos</li>
+                        </ul>
+
+                        <!-- Link para pagina de aprendizado nivel iniciante -->
+                        <a href="aprendizado-iniciante.html">
+                            Acessar conteúdo
+                        </a>
+
+                    </article>
+
+                    <!-- Nível intermediário -->
+                    <article class="card-nivel intermediario">
+
+                        <!-- Texto 3 -->
+                        <h3>Intermediário</h3>
+
+                        <!-- Paragrafo -->
+                        <p>
+                            Para quem já conhece os fundamentos e quer
+                            aprender conceitos mais elaborados.
+                        </p>
+
+                        <!-- Lista não ordenada -->
+                        <ul>
+                            <!-- Elementos da lista -->
+                            <li>Estruturas avançadas</li>
+                            <li>Projetos mais complexos</li>
+                            <li>Melhores práticas</li>
+                        </ul>
+
+                        <!-- Link para a pagina de aprendizado nivel intermediario -->
+                        <a href="aprendizado-intermediario.html">
+                            Acessar conteúdo
+                        </a>
+
+                    </article>
+
+                    <!-- Nível avançado -->
+                    <article class="card-nivel avancado">
+
+                        <!-- Texto 3 -->
+                        <h3>Avançado</h3>
+
+                        <!-- Paragrafo -->
+                        <p>
+                            Para quem já programa e deseja
+                            aprofundar seus conhecimentos.
+                        </p>
+
+                        <!-- Lista não ordenada -->
+                        <ul>
+                            <!-- Elementos da lista -->
+                            <li>Algoritmos complexos</li>
+                            <li>Estruturas de dados</li>
+                            <li>Desenvolvimento avançado</li>
+                        </ul>
+
+                        <!-- Link para a pagina de aprendizado nivel avançado -->
+                        <a href="aprendizado-avancado.html">
+                            Acessar conteúdo
+                        </a>
+
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- Mensagem top -->
+            <section id="mensagem">
+
+                <div class="mensagem-texto">
+
+                    <!-- Texto 3 -->
+                    <h3>Não se preocupe se estiver começando!</h3>
+
+                    <!-- Paragrafo -->
+                    <p>
+                        Aqui você aprende no seu ritmo,
+                        com explicações claras e exemplos práticos.
+                    </p>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <!--Rodapé do site -->
+        <footer>
+            <p> &copy; 2026 Além do Código. Todos os direitos reservados.</p>
+        </footer>
+
+        <!-- Reaproveitando o arquivo js que tem a transição de pagina -->
+        <script src="index.js"></script>
+    </body>
+</html>

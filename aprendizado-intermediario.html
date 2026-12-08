@@ -1,0 +1,1666 @@
+
+<!-- Pagina aonde mostrara o conteudo pratico e teorico da programação intermediario -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- Titulo -->
+        <title>Além do Código - Intermediário</title>
+
+        <!-- Criando arquivo css dessa pagina -->
+        <link rel="stylesheet" href="intermediario.css">
+
+        <!-- Importando css que tem a animação -->
+        <link rel="stylesheet" href="transicao.css">
+
+        <!-- Ícone que aparece na aba do navegador -->
+        <link rel="icon" type="image/png" href="/img/logo-icone.png">
+    </head>
+    <body>
+
+        <!-- Cabeçalho do site -->
+        <header>
+            <!-- nav = usado para criar uma barra de navegação -->
+
+            <!-- Barra de navegação -->
+            <nav>
+                <!-- Texto 1 -->
+                <!-- <span> = adicionando a tag no html e usando no css para mudar a cor do texto dando destaque -->
+                    <a href="aprendizado-intermediario.html" class="logo"><img src="/img/logo-icone.png" alt="Logo do Além do Código">
+                        <h1>Além do <span>Código</span></h1>
+                    </a>
+                
+                <!-- <ul> = lista não ordenada -->
+                <!-- Links -->
+                <ul>
+                    <!-- <li> = cada elemento da lista -->
+                    <!-- utilizando a class ativo no inicio pq a pagina que esta aberta no momento tera destaque na ... -->
+                    <!-- barra de navegação -->
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="introducao.html">Introdução</a></li>
+                    <li><a href="niveis.html" class="ativo">Aprendizado</a></li>
+                    <li><a href="linguagens.html">Linguagens</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Conteudo principal da pagina -->
+        <main>
+            <section id="inicio">
+
+                <!-- Mostrando o nivel do aprendizado destacado -->
+                <span class="nivel">Aprendizado - Intermediário</span>
+
+                <!-- Texto 1 -->
+                <h1>
+                    Aprofundando seus conhecimentos em <span>Programação</span>
+                </h1>
+
+                <!-- Paragrafo -->
+                <p>
+                    Agora que você já conhece os fundamentos da programação,
+                    vamos avançar para novos conceitos! Aqui você aprenderá
+                    a trabalhar com listas, matrizes, funções e outras estruturas,
+                    desenvolvendo programas mais completos.
+                </p>
+            </section>
+
+            <!-- Seção sobre todos os conteúdos do aprendizado -->
+            <section id="conteudo-aprendizado">
+
+                <!-- div com todos os conteudos de aprendizado -->
+                <div class="conteudo-aula">
+
+                    <!-- Primeiro assunto: vetores -->
+                    <article class="topico-aula">
+
+                        <!-- Seção sobre vetores -->
+                        <h2>O que são Vetores (Arrays)?</h2>
+
+                        <!-- Explicação -->
+                        <p>
+                            Em Python, os vetores são utilizados para armazenar vários valores
+                            em uma única variável. Isso permite organizar diferentes
+                            informações sem precisar criar uma variável para cada elemento.
+                        </p>
+
+                        <!-- Explicando como criar listas -->
+                        <h3>Como criar um vetor?</h3>
+
+                        <p>
+                            Para criar um vetor em Python, utilizamos colchetes
+                            <strong>[]</strong> e separamos os valores por vírgulas.
+                            Cada elemento pode armazenar um valor diferente.
+                        </p>
+
+                        <!-- Exemplo de código -->
+                        <div class="exemplo-codigo">
+
+                            <pre><code>
+                # Criando um vetor de nomes
+                nomes = ["Ana", "Carlos", "Mariana", "Pedro"]
+
+                # Exibindo a lista completa
+                print(nomes)
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Explicando como acessar elementos -->
+                        <h3>Acessando elementos de um vetor</h3>
+
+                        <p>
+                            Cada elemento de um vetor possui uma posição chamada índice.
+                            Em Python, os índices começam em 0, ou seja, o primeiro elemento
+                            está na posição 0, o segundo na posição 1 e assim por diante.
+                        </p>
+
+                        <!-- Exemplo de código -->
+                        <div class="exemplo-codigo">
+
+                            <pre><code>
+                # Criando um vetor de nomes
+                nomes = ["Ana", "Carlos", "Mariana", "Pedro"]
+
+                # Índice 0 = Ana
+                # Índice 1 = Carlos
+                # Índice 2 = Mariana
+                # Índice 3 = Pedro
+
+                # Acessando elementos pelo índice
+                print(nomes[0])
+                print(nomes[2])
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Explicando como alterar elementos -->
+                        <h3>Alterando elementos de um vetor</h3>
+
+                        <p>
+                            Podemos modificar um elemento de um vetor acessando sua posição
+                            pelo índice e atribuindo um novo valor a ela.
+                        </p>
+
+                        <!-- Exemplo de código -->
+                        <div class="exemplo-codigo">
+
+                            <pre><code>
+                # Criando um vetor de notas
+                notas = [7, 8, 5, 9]
+
+                # Alterando a nota da posição 2
+                notas[2] = 10
+
+                # Exibindo o vetor atualizado
+                print(notas)
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Explicando como adicionar elementos -->
+                        <h3>Adicionando elementos a um vetor</h3>
+
+                        <p>
+                            Podemos adicionar novos elementos a um vetor utilizando os métodos
+                            <code>append()</code> e <code>insert()</code>.
+                            A diferença entre eles está na posição em que o elemento será adicionado.
+                        </p>
+
+                        <!-- Exemplo de código -->
+                        <div class="exemplo-codigo">
+
+                            <pre><code>
+                # Criando um vetor de nomes
+                nomes = ["Ana", "Carlos", "Pedro"]
+
+                # Adicionando um nome ao final do vetor
+                nomes.append("Mariana")
+
+                # Adicionando um nome em uma posição específica
+                nomes.insert(1, "Lucas")
+
+                # Exibindo o vetor atualizado
+                print(nomes)
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Explicando como remover elementos -->
+                        <h3>Removendo elementos de um vetor</h3>
+
+                        <p>
+                            Podemos remover elementos de um vetor utilizando os métodos
+                            <code>remove()</code> e <code>pop()</code>.
+                            Cada um funciona de uma maneira diferente.
+                        </p>
+
+                        <!-- Exemplo de código -->
+                        <div class="exemplo-codigo">
+
+                            <pre><code>
+                # Criando um vetor de nomes
+                nomes = ["Ana", "Carlos", "Pedro", "Mariana"]
+
+                # Removendo um elemento pelo seu valor
+                nomes.remove("Carlos")
+
+                # Removendo um elemento pelo seu índice
+                nomes.pop(1)
+
+                # Exibindo o vetor atualizado
+                print(nomes)
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Explicando como descobrir o tamanho -->
+                        <h3>Descobrindo o tamanho de um vetor</h3>
+
+                        <p>
+                            A função <code>len()</code> permite descobrir a quantidade
+                            de elementos armazenados em um vetor. Ela retorna um número
+                            inteiro que representa o seu tamanho.
+                        </p>
+
+                        <!-- Exemplo de código -->
+                        <div class="exemplo-codigo">
+
+                            <pre><code>
+                # Criando um vetor de produtos
+                produtos = ["Mouse", "Teclado", "Monitor", "Notebook"]
+
+                # Descobrindo a quantidade de elementos
+                quantidade = len(produtos)
+
+                # Exibindo o resultado
+                print("Quantidade de produtos:", quantidade)
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Explicando como percorrer vetores -->
+                        <h3>Percorrendo vetores com for</h3>
+
+                        <p>
+                            Podemos utilizar o laço de repetição <strong>for</strong> para
+                            percorrer os elementos de um vetor. A cada repetição, uma variável
+                            recebe o próximo elemento, permitindo realizar operações e
+                            verificações individualmente em cada valor.
+                        </p>
+
+                        <p>
+                            Diferentemente de utilizar <code>print()</code> diretamente
+                            no vetor, o <strong>for</strong> permite trabalhar separadamente
+                            com cada elemento, sem precisar acessar suas posições manualmente.
+                        </p>
+
+                        <!-- Exemplo de código -->
+                        <div class="exemplo-codigo">
+
+                            <pre><code>
+                # Criando um vetor de notas
+                notas = [7, 4, 9, 5, 8, 6]
+
+                # Verificando cada nota
+                for nota in notas:
+                    if nota >= 6:
+                        print(nota, " - Aprovado")
+                    else:
+                        print(nota, " - Recuperação")
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Exercício prático sobre vetores -->
+                        <div class="exercicio-pratico">
+
+                            <!-- Título -->
+                            <h3>Hora de praticar!</h3>
+
+                            <!-- Enunciado -->
+                            <p>
+                                Imagine que você está desenvolvendo um pequeno sistema para
+                                organizar uma lista de produtos de uma loja.
+                            </p>
+
+                            <p>
+                                Crie um vetor chamado <strong>produtos</strong> com os seguintes
+                                elementos: "Mouse", "Teclado" e "Monitor".
+                            </p>
+
+                            <p>
+                                Em seguida, realize as seguintes tarefas:
+                            </p>
+
+                            <ol>
+                                <li>Adicione o produto "Notebook" ao final do vetor.</li>
+                                <li>Adicione o produto "Headset" na segunda posição.</li>
+                                <li>Remova o produto "Teclado" utilizando seu valor.</li>
+                                <li>Utilize um <strong>for</strong> para percorrer o vetor e mostrar cada produto separadamente.</li>
+                            </ol>
+
+                            <p>
+                                Ao finalizar, o programa deverá exibir os produtos restantes,
+                                um por linha.
+                            </p>
+
+                        </div>
+
+                        <!-- Editor de código do exercício -->
+                        <div class="editor-codigo">
+
+                            <!-- div com os elementos do topo do codigo -->
+                            <div class="editor-cabecalho">
+                                <!-- destacando com span -->
+                                <span>Python</span>
+                                <span>main.py</span>
+                            </div>
+
+                            <!-- textarea = campo para digitar -->
+                            <!-- placeholder = mensagem temporaria enquanto nao tem texto -->
+                            <!-- Área de edição -->
+                            <textarea id="codigoAlunoVetores" placeholder="Digite seu código Python aqui..."></textarea>
+
+                            <!-- Botão para executar -->
+                            <button id="executarCodigoVetores">Run Code</button>
+
+                        </div>
+
+                        <!-- Terminal do exercício -->
+                        <div class="terminal">
+
+                            <!-- div com o texto no topo destacado -->
+                            <div class="terminal-cabecalho">
+                                <span>Terminal</span>
+                            </div>
+
+                            <!-- Saída do programa -->
+                            <div id="saidaTerminalVetores">
+                                <p>Aguardando execução do código...</p>
+                            </div>
+
+                        </div>
+
+                        <!-- Exemplo de criação de vetor com tamanho definido -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Título do exemplo -->
+                            <h3>Criando um vetor vazio e com tamanho definido</h3>
+
+                            <!-- Explicação -->
+                            <p>
+                                Também podemos criar um vetor definindo antecipadamente a quantidade
+                                de posições que ele terá. Em Python, podemos utilizar
+                                <strong>[None] * quantidade</strong> para criar essas posições
+                                inicialmente sem valores definidos.
+                            </p>
+
+                            <p>
+                                Diferentemente de algumas linguagens, Python não exige que todos
+                                os elementos de um vetor sejam do mesmo tipo. Podemos armazenar
+                                números inteiros, textos e outros tipos de dados.
+                            </p>
+
+                            <!-- Código Python -->
+                            <pre><code>
+                # Criando um vetor com 5 posições
+                vetor = [None] * 5
+
+                # Inserindo valores inteiros nas posições
+                vetor[0] = 10
+                vetor[1] = 20
+                vetor[2] = 30
+                vetor[3] = 40
+                vetor[4] = 50
+
+                # Exibindo o vetor
+                print(vetor)
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Exemplo de preenchimento de vetor com input -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Título -->
+                            <h3>Preenchendo vetor com input() e for</h3>
+
+                            <!-- Explicação -->
+                            <p>
+                                Depois de criar um vetor com uma quantidade definida de posições,
+                                podemos utilizar o <code>input()</code> para solicitar que
+                                o usuário informe os valores que serão armazenados nele.
+                            </p>
+
+                            <p>
+                                Para isso, utilizamos o <strong>for</strong> para percorrer as
+                                posições do vetor e o <code>input()</code> para receber
+                                cada valor digitado. Como queremos armazenar números inteiros,
+                                utilizamos também o <code>int()</code> para converter
+                                os valores recebidos.
+                            </p>
+
+                            <!-- Código Python -->
+                            <pre><code>
+                # Criando um vetor com 5 posições
+                notas = [None] * 5
+
+                # Solicitando as notas ao usuário
+                for i in range(5):
+                    notas[i] = int(input("Digite uma nota: "))
+
+                # Exibindo o vetor preenchido
+                print(notas)
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Exercício prático sobre vetores com tamanho definido -->
+                        <div class="exercicio-pratico">
+
+                            <!-- Título -->
+                            <h3>Hora de praticar!</h3>
+
+                            <!-- Enunciado -->
+                            <p>
+                                Imagine que você está desenvolvendo um sistema para armazenar
+                                as notas de cinco alunos de uma turma.
+                            </p>
+
+                            <p>
+                                Crie um vetor chamado <strong>notas</strong> com cinco posições.
+                                Em seguida, utilize um <strong>for</strong> e o
+                                <code>input()</code> para solicitar ao usuário que informe
+                                a nota de cada aluno.
+                            </p>
+
+                            <p>
+                                Ao finalizar, utilize outro <strong>for</strong> para percorrer
+                                o vetor e exibir cada nota individualmente.
+                            </p>
+
+                            <p>
+                                <strong>Atenção:</strong> as notas devem ser armazenadas como números inteiros.
+                            </p>
+
+                        </div>
+
+                        <!-- Editor de código do exercício -->
+                        <div class="editor-codigo">
+
+                            <!-- div com os elementos do topo do codigo -->
+                            <div class="editor-cabecalho">
+                                <!-- destacando com span -->
+                                <span>Python</span>
+                                <span>main.py</span>
+                            </div>
+
+                            <!-- Área de edição -->
+                            <textarea id="codigoAlunoTamanhoVetor" placeholder="Digite seu código Python aqui..."></textarea>
+
+                            <!-- Botão para executar -->
+                            <button id="executarCodigoTamanhoVetor">Run Code</button>
+
+                        </div>
+
+                        <!-- Terminal do exercício -->
+                        <div class="terminal">
+
+                            <!-- div com o texto no topo destacado -->
+                            <div class="terminal-cabecalho">
+                                <span>Terminal</span>
+                            </div>
+
+                            <!-- Saída do programa -->
+                            <div id="saidaTerminalTamanhoVetor">
+                                <p>Aguardando execução do código...</p>
+                            </div>
+
+                        </div>
+
+                        <!-- Exemplo de operações matemáticas com vetores -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Título -->
+                            <h3>Realizando operações matemáticas com vetores</h3>
+
+                            <!-- Explicação -->
+                            <p>
+                                Podemos utilizar os elementos de um vetor para realizar operações
+                                matemáticas, como soma, subtração e cálculo de média.
+                                Para isso, podemos combinar o laço de repetição
+                                <strong>for</strong> com variáveis que armazenam os resultados.
+                            </p>
+
+                            <p>
+                                No exemplo abaixo, vamos percorrer um vetor de notas e somar
+                                todos os seus elementos. A cada repetição, o valor atual é
+                                adicionado à variável <strong>soma</strong>.
+                            </p>
+
+                            <!-- Código Python -->
+                            <pre><code>
+                # Criando um vetor de notas
+                notas = [1, 2, 3, 4, 5]
+
+                # Inicializando a variável de soma
+                soma = 0
+
+                # Percorrendo o vetor
+                for nota in notas:
+                    soma += nota
+
+                # Exibindo a soma das notas (15)
+                print("Soma das notas:", soma)
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Exemplo de cálculo de média com vetores -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Título -->
+                            <h3>Calculando a média dos elementos</h3>
+
+                            <!-- Explicação -->
+                            <p>
+                                Também podemos utilizar os elementos de um vetor para calcular
+                                a média de seus valores. Para isso, primeiro somamos todos os
+                                elementos utilizando o <strong>for</strong> e depois dividimos
+                                o resultado pela quantidade de elementos do vetor.
+                            </p>
+
+                            <p>
+                                Para descobrir essa quantidade, utilizamos a função
+                                <code>len()</code>, que retorna o número de elementos
+                                armazenados no vetor.
+                            </p>
+
+                            <!-- Código Python -->
+                            <pre><code>
+                # Criando um vetor de notas
+                notas = [7, 8, 9, 6, 10]
+
+                # Inicializando a variável de soma
+                soma = 0
+
+                # Somando os elementos do vetor
+                for nota in notas:
+                    soma += nota
+
+                # Calculando a média
+                # len = tamanho total
+                media = soma / len(notas)
+
+                # Exibindo o resultado
+                print("Média das notas:", media)
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Exemplo de identificação do maior e menor valor -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Título -->
+                            <h3>Encontrando o maior e o menor valor</h3>
+
+                            <!-- Explicação -->
+                            <p>
+                                Também podemos percorrer um vetor para identificar qual é o
+                                maior ou o menor elemento armazenado nele. Para isso, utilizamos
+                                variáveis para guardar esses valores e estruturas condicionais
+                                para compará-los com os demais elementos.
+                            </p>
+
+                            <p>
+                                Primeiro, consideramos que o primeiro elemento do vetor é
+                                tanto o maior quanto o menor valor. Isso serve como ponto
+                                de partida para as comparações.
+                            </p>
+
+                            <!-- Código Python -->
+                            <pre><code>
+                # Criando um vetor de notas
+                notas = [7, 8, 9, 6, 10]
+
+                # Considerando o primeiro elemento como maior e menor
+                maior = notas[0]
+                menor = notas[0]
+
+                # Percorrendo o vetor
+                for nota in notas:
+
+                    # Verificando se o elemento atual é maior
+                    if nota > maior:
+                        maior = nota
+
+                    # Verificando se o elemento atual é menor
+                    if nota < menor:
+                        menor = nota
+
+                # Exibindo os resultados
+                print("Maior nota:", maior)
+                print("Menor nota:", menor)
+                            </code></pre>
+
+                            <!-- Explicação de como acha o maior e o menor -->
+                            <p>
+                                Primeiro, o valor do primeiro elemento do vetor é armazenado
+                                nas variáveis <strong>maior</strong> e <strong>menor</strong>.
+                                Em seguida, o próximo elemento é comparado com esse valor.
+                                Na próxima repetição, o terceiro elemento é comparado com o
+                                maior e o menor valor encontrados até aquele momento.
+                                Esse processo continua até percorrer todos os elementos do vetor.
+                            </p>
+
+                            <p>
+                                A variável <strong>maior</strong> verifica se o elemento atual
+                                é maior que o valor que já está armazenado nela. Caso seja,
+                                esse novo valor substitui o anterior. Dessa forma, ela sempre
+                                guarda o maior valor encontrado até o momento.
+                            </p>
+
+                            <p>
+                                A variável <strong>menor</strong> realiza o processo inverso:
+                                verifica se o elemento atual é menor que o valor armazenado.
+                                Caso seja, substitui o anterior. Assim, ela sempre guarda
+                                o menor valor encontrado até o momento.
+                            </p>
+
+                            <p>
+                                Ao terminar de percorrer o vetor, as duas variáveis terão
+                                armazenado, respectivamente, o maior e o menor elemento.
+                            </p>
+
+                        </div>
+
+                        <!-- Exercício prático sobre operações matemáticas com vetores -->
+                        <div class="exercicio-pratico">
+
+                            <!-- Título -->
+                            <h3>Hora de praticar!</h3>
+
+                            <!-- Enunciado -->
+                            <p>
+                                Imagine que você está desenvolvendo um sistema para uma escola
+                                que precisa analisar as notas de cinco alunos.
+                            </p>
+
+                            <p>
+                                Crie um vetor chamado <strong>notas</strong> com cinco posições.
+                                Em seguida, utilize um <strong>for</strong> e o
+                                <code>input()</code> para solicitar ao usuário as notas
+                                dos cinco alunos.
+                            </p>
+
+                            <p>
+                                Depois de preencher o vetor, utilize um laço de repetição para:
+                            </p>
+
+                            <!-- Lista de tarefas -->
+                            <ul>
+                                <li>Calcular a soma de todas as notas.</li>
+                                <li>Calcular a média da turma.</li>
+                                <li>Encontrar a maior nota.</li>
+                                <li>Encontrar a menor nota.</li>
+                            </ul>
+
+                            <p>
+                                <strong>Atenção:</strong> as notas devem ser armazenadas como
+                                números inteiros. Utilize os conceitos que aprendemos até agora.
+                            </p>
+
+                        </div>
+
+                        <!-- Editor de código do exercício -->
+                        <div class="editor-codigo">
+
+                            <!-- div com os elementos do topo do codigo -->
+                            <div class="editor-cabecalho">
+                                <!-- destacando com span -->
+                                <span>Python</span>
+                                <span>main.py</span>
+                            </div>
+
+                            <!-- Área de edição -->
+                            <textarea id="codigoAlunoOperacoesVetor" placeholder="Digite seu código Python aqui..."></textarea>
+
+                            <!-- Botão para executar -->
+                            <button id="executarCodigoOperacoesVetor">Run Code</button>
+
+                        </div>
+
+                        <!-- Terminal do exercício -->
+                        <div class="terminal">
+
+                            <!-- div com o texto no topo destacado -->
+                            <div class="terminal-cabecalho">
+                                <span>Terminal</span>
+                            </div>
+
+                            <!-- Saída do programa -->
+                            <div id="saidaTerminalOperacoesVetor">
+                                <p>Aguardando execução do código...</p>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Segundo assunto: matrizes -->
+                    <article class="topico-aula">
+
+                        <!-- Exemplo de criação de matriz -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Título -->
+                            <h2>O que são Matrizes?</h2>
+
+                            <!-- Explicação -->
+                            <p>
+                                Em Python, matriz é uma lista que contém
+                                outras listas. Cada lista interna representa uma linha, enquanto
+                                os elementos dentro dela representam as colunas. Durante a
+                                manipulação da matriz, utilizamos <code>i</code> para representar
+                                as linhas e <code>j</code> para representar as colunas.
+                            </p>
+
+                            <p>
+                                No exemplo abaixo, criamos uma matriz com três linhas e três colunas,
+                                armazenando as notas de três alunos. Cada linha representa um aluno,
+                                e cada coluna representa uma nota.
+                            </p>
+
+                            <!-- Código Python -->
+                            <pre><code>
+                # Criando uma matriz de notas 3x3
+                notas = [
+                    [8, 7, 9],
+                    [6, 9, 7],
+                    [10, 8, 9]
+                ]
+
+                # Exibindo a matriz
+                print(notas)
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Exemplo de acesso aos elementos da matriz -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Título -->
+                            <h3>Acessando elementos de uma matriz</h3>
+
+                            <!-- Explicação -->
+                            <p>
+                                Para acessar um elemento específico de uma matriz, utilizamos
+                                dois índices: o primeiro indica a linha e o segundo indica
+                                a coluna em que o elemento está localizado.
+                            </p>
+
+                            <p>
+                                Assim como nos vetores, os índices começam em
+                                <strong>0</strong>. Portanto, a primeira linha e a primeira
+                                coluna possuem índice 0.
+                            </p>
+
+                            <!-- Código Python -->
+                            <pre><code>
+                # Criando uma matriz de notas
+                notas = [
+                    [8, 7, 9], # linha 1
+                    [6, 9, 7], # linha 2
+                    [10, 8, 9] # linha 3
+                ]
+
+                # coluna é a posição aonde o elemento está horizontalmente
+                # linha é a posição aonde o elemento está verticalmente
+
+                # Acessando elementos da matriz
+                print(notas[0][0]) # 8, linha 1 coluna 1
+                print(notas[1][2]) # 7, linha 2 coluna 3
+                print(notas[2][1]) # 8, linha 3 coluna 2
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Exemplo de alteração de elementos da matriz -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Título -->
+                            <h3>Alterando elementos de uma matriz</h3>
+
+                            <!-- Explicação -->
+                            <p>
+                                Assim como nos vetores, podemos alterar os valores armazenados
+                                em uma matriz utilizando seus índices. Para isso, informamos
+                                primeiro a linha e depois a coluna do elemento que desejamos modificar.
+                            </p>
+
+                            <p>
+                                No exemplo abaixo, vamos alterar a nota do Carlos na terceira
+                                prova, que está localizada na segunda linha e terceira coluna.
+                            </p>
+
+                            <!-- Código Python -->
+                            <pre><code>
+                # Criando uma matriz de notas
+                notas = [
+                    [8, 7, 9],   # Linha 1
+                    [6, 9, 7],   # Linha 2
+                    [10, 8, 9]   # Linha 3
+                ]
+
+                # Alterando a nota da linha 2 e coluna 3 (7) para 10:
+                notas[1][2] = 10
+
+                # Exibindo a matriz atualizada
+                print(notas)
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Exercício prático sobre criação, acesso e alteração de matrizes -->
+                        <div class="exercicio-pratico">
+
+                            <!-- Título -->
+                            <h3>Hora de praticar!</h3>
+
+                            <!-- Enunciado -->
+                            <p>
+                                Imagine que você está desenvolvendo um sistema para armazenar
+                                as notas de três alunos em três provas.
+                            </p>
+
+                            <p>
+                                Crie uma matriz chamada <strong>notas</strong> com três linhas
+                                e três colunas, armazenando as seguintes informações:
+                            </p>
+
+                            <ul>
+                                <li>Primeira linha as notas de Ana: 8, 7 e 9.</li>
+                                <li>Segunda linha as notas de Carlos: 6, 9 e 7.</li>
+                                <li>Terceira linha as notas de Mariana: 10, 8 e 9.</li>
+                            </ul>
+
+                            <p>
+                                Em seguida, realize as seguintes tarefas:
+                            </p>
+
+                            <ul>
+                                <li>Exiba a nota da Ana na segunda coluna.</li>
+                                <li>Exiba a nota de Carlos na terceira coluna.</li>
+                                <li>Exiba a nota de Mariana na primeira coluna.</li>
+                                <li>Altere a nota do Carlos na terceira coluna para 10.</li>
+                                <li>Exiba a matriz atualizada.</li>
+                            </ul>
+
+                        </div>
+
+                        <!-- Editor de código do exercício -->
+                        <div class="editor-codigo">
+
+                            <!-- div com os elementos do topo do codigo -->
+                            <div class="editor-cabecalho">
+                                <!-- destacando com span -->
+                                <span>Python</span>
+                                <span>main.py</span>
+                            </div>
+
+                            <!-- Área de edição -->
+                            <textarea id="codigoAlunoMatrizBasica" placeholder="Digite seu código Python aqui..."></textarea>
+
+                            <!-- Botão para executar -->
+                            <button id="executarCodigoMatrizBasica">Run Code</button>
+
+                        </div>
+
+                        <!-- Terminal do exercício -->
+                        <div class="terminal">
+
+                            <!-- div com o texto no topo destacado -->
+                            <div class="terminal-cabecalho">
+                                <span>Terminal</span>
+                            </div>
+
+                            <!-- Saída do programa -->
+                            <div id="saidaTerminalMatrizBasica">
+                                <p>Aguardando execução do código...</p>
+                            </div>
+
+                        </div>
+
+                        <!-- Exemplo de percurso de matriz com dois for -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Título -->
+                            <h3>Percorrendo matrizes com dois for</h3>
+
+                            <!-- Explicação -->
+                            <p>
+                                Quando queremos percorrer todos os elementos de uma matriz,
+                                podemos utilizar dois laços de repetição <strong>for</strong>.
+                                O primeiro percorre as linhas, enquanto o segundo percorre
+                                as colunas de cada linha.
+                            </p>
+
+                            <p>
+                                Para controlar esse percurso, utilizamos duas variáveis:
+                                <strong>i</strong>, que representa o índice da linha, e
+                                <strong>j</strong>, que representa o índice da coluna.
+                            </p>
+
+                            <!-- Código Python -->
+                            <pre><code>
+                # Criando uma matriz de notas
+                notas = [
+                    [8, 7, 9],
+                    [6, 9, 7],
+                    [10, 8, 9]
+                ]
+
+                # Percorrendo as linhas da matriz
+                for i in range(3):
+
+                    # Percorrendo as colunas da linha atual
+                    for j in range(3):
+
+                        # Exibindo o elemento atual
+                        print(notas[i][j])
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Exemplo de preenchimento de matriz com dois for -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Título -->
+                            <h3>Preenchendo matrizes com dois for</h3>
+
+                            <!-- Explicação -->
+                            <p>
+                                Também podemos utilizar dois laços de repetição
+                                <strong>for</strong> para preencher uma matriz com valores
+                                informados pelo usuário.
+                            </p>
+
+                            <p>
+                                Primeiro, criamos a matriz com suas posições inicialmente
+                                preenchidas com <strong>None</strong>. Em seguida, percorremos
+                                suas linhas e colunas, utilizando <code>input()</code>
+                                para receber os valores e armazená-los nas posições correspondentes.
+                            </p>
+
+                            <!-- Código Python -->
+                            <pre><code>
+                # Criando uma matriz vazia com 3 linhas e 3 colunas
+                notas = [
+                    [None, None, None],
+                    [None, None, None],
+                    [None, None, None]
+                ]
+
+                # Percorrendo as linhas
+                for i in range(3):
+
+                    # Percorrendo as colunas
+                    for j in range(3):
+
+                        # Solicitando uma nota ao usuário
+                        notas[i][j] = int(input("Digite uma nota: "))
+
+                # Exibindo a matriz preenchida
+                print(notas)
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Exercício prático sobre percurso de matrizes -->
+                        <div class="exercicio-pratico">
+
+                            <!-- Título -->
+                            <h3>Hora de praticar!</h3>
+
+                            <!-- Enunciado -->
+                            <p>
+                                Imagine que você está desenvolvendo um sistema para registrar
+                                as vendas de uma loja durante três dias.
+                            </p>
+
+                            <p>
+                                Crie uma matriz chamada <strong>vendas</strong> com três
+                                linhas e três colunas, em que:
+                            </p>
+
+                            <ul>
+                                <li>Cada linha representa um dia de vendas.</li>
+                                <li>Cada coluna representa um produto diferente.</li>
+                            </ul>
+
+                            <p>
+                                Utilize dois laços <strong>for</strong> para realizar
+                                as seguintes tarefas:
+                            </p>
+
+                            <ul>
+                                <li>Percorrer as linhas e colunas da matriz.</li>
+                                <li>
+                                    Solicitar ao usuário a quantidade de unidades vendidas
+                                    de cada produto em cada dia, armazenando os valores
+                                    como números inteiros.
+                                </li>
+                                <li>
+                                    Após preencher a matriz, percorrê-la novamente utilizando
+                                    dois <strong>for</strong> e exibir cada quantidade vendida
+                                    individualmente.
+                                </li>
+                            </ul>
+
+                            <p>
+                                <strong>Atenção:</strong> utilize os contadores
+                                <strong>i</strong> e <strong>j</strong> para controlar
+                                as posições da matriz.
+                            </p>
+
+                        </div>
+
+                        <!-- Editor de código do exemplo -->
+                        <div class="editor-codigo">
+
+                            <!-- div com os elementos do topo do codigo -->
+                            <div class="editor-cabecalho">
+                                <!-- destacando com span -->
+                                <span>Python</span>
+                                <span>main.py</span>
+                            </div>
+
+                            <!-- Área de edição -->
+                            <textarea id="codigoMatrizTamanhoDefinido" placeholder="Digite seu código Python aqui..."></textarea>
+
+                            <!-- Botão para executar -->
+                            <button id="executarMatrizTamanhoDefinido">Run Code</button>
+
+                        </div>
+
+                        <!-- Terminal do exemplo -->
+                        <div class="terminal">
+
+                            <!-- div com o texto no topo destacado -->
+                            <div class="terminal-cabecalho">
+                                <span>Terminal</span>
+                            </div>
+
+                            <!-- Saída do programa -->
+                            <div id="saidaTerminalMatrizTamanhoDefinido">
+                                <p>Aguardando execução do código...</p>
+                            </div>
+
+                        </div>
+
+                        <!-- Introdução às operações matemáticas com matrizes -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Título -->
+                            <h3>Realizando operações matemáticas com matrizes</h3>
+
+                            <!-- Explicação -->
+                            <p>
+                                Assim como nos vetores, também podemos utilizar os elementos de uma
+                                matriz para realizar operações matemáticas, como soma e cálculo de média.
+                                Além disso, podemos identificar o maior e o menor valor armazenado.
+                            </p>
+
+                            <p>
+                                Para realizar essas operações, utilizamos dois laços de repetição
+                                <strong>for</strong>: o primeiro percorre as linhas e o segundo percorre
+                                as colunas de cada linha. Dessa forma, conseguimos acessar todos os
+                                elementos da matriz e realizar as operações necessárias.
+                            </p>
+
+                            <p>
+                                Nos próximos exemplos, vamos aprender a somar os elementos de uma matriz,
+                                calcular sua média e encontrar o maior e o menor valor armazenado.
+                            </p>
+
+                        </div>
+
+                        <!-- Exemplo de soma dos elementos de uma matriz -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Título -->
+                            <h3>Somando os elementos de uma matriz</h3>
+
+                            <!-- Explicação -->
+                            <p>
+                                Podemos somar todos os elementos de uma matriz utilizando uma variável
+                                para armazenar o resultado. Para isso, percorremos suas linhas e colunas
+                                com dois laços de repetição <strong>for</strong>.
+                            </p>
+
+                            <p>
+                                A cada repetição, o elemento localizado na posição atual é adicionado
+                                à variável <strong>soma</strong>. Dessa forma, todos os valores da matriz
+                                são acumulados até finalizar o percurso.
+                            </p>
+
+                            <!-- Código Python -->
+                            <pre><code>
+                        # Criando uma matriz de notas
+                        notas = [
+                            [8, 7, 9],
+                            [6, 9, 7],
+                            [10, 8, 9]
+                        ]
+
+                        # Inicializando a variável de soma
+                        soma = 0
+
+                        # Percorrendo as linhas da matriz
+                        for i in range(3):
+
+                            # Percorrendo as colunas da linha atual
+                            for j in range(3):
+
+                                # Somando os elementos
+                                soma += notas[i][j]
+
+                        # Exibindo o resultado
+                        print("Soma das notas:", soma)
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Exemplo de cálculo de média dos elementos de uma matriz -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Título -->
+                            <h3>Calculando a média dos elementos</h3>
+
+                            <!-- Explicação -->
+                            <p>
+                                Também podemos utilizar os elementos de uma matriz para calcular
+                                a média de seus valores. Para isso, primeiro somamos todos os
+                                elementos utilizando dois laços de repetição <strong>for</strong>
+                                e depois dividimos o resultado pela quantidade total de elementos.
+                            </p>
+
+                            <p>
+                                Como a matriz do exemplo possui três linhas e três colunas,
+                                temos nove elementos ao todo. Portanto, dividimos a soma por
+                                <strong>9</strong> para encontrar a média.
+                            </p>
+
+                            <!-- Código Python -->
+                            <pre><code>
+                        # Criando uma matriz de notas
+                        notas = [
+                            [8, 7, 9],
+                            [6, 9, 7],
+                            [10, 8, 9]
+                        ]
+
+                        # Inicializando a variável de soma
+                        soma = 0
+
+                        # Percorrendo as linhas da matriz
+                        for i in range(3):
+
+                            # Percorrendo as colunas da linha atual
+                            for j in range(3):
+
+                                # Somando os elementos
+                                soma += notas[i][j]
+
+                        # Calculando a média
+                        media = soma / 9
+
+                        # Exibindo o resultado
+                        print("Média das notas:", media)
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Exemplo de identificação do maior e menor valor de uma matriz -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Título -->
+                            <h3>Encontrando o maior e o menor valor</h3>
+
+                            <!-- Explicação -->
+                            <p>
+                                Também podemos percorrer uma matriz para identificar qual é o
+                                maior ou o menor elemento armazenado nela. Para isso, utilizamos
+                                variáveis para guardar esses valores e estruturas condicionais
+                                para compará-los com os demais elementos.
+                            </p>
+
+                            <p>
+                                Primeiro, consideramos que o primeiro elemento da matriz é
+                                tanto o maior quanto o menor valor. Em seguida, percorremos
+                                todos os elementos utilizando dois laços de repetição
+                                <strong>for</strong> e realizamos as comparações.
+                            </p>
+
+                            <!-- Código Python -->
+                            <pre><code>
+                        # Criando uma matriz de notas
+                        notas = [
+                            [8, 7, 9],
+                            [6, 9, 7],
+                            [10, 8, 9]
+                        ]
+
+                        # Considerando o primeiro elemento como maior e menor
+                        maior = notas[0][0]
+                        menor = notas[0][0]
+
+                        # Percorrendo as linhas da matriz
+                        for i in range(3):
+
+                            # Percorrendo as colunas da linha atual
+                            for j in range(3):
+
+                                # Verificando se o elemento atual é maior
+                                if notas[i][j] > maior:
+                                    maior = notas[i][j]
+
+                                # Verificando se o elemento atual é menor
+                                if notas[i][j] < menor:
+                                    menor = notas[i][j]
+
+                        # Exibindo os resultados
+                        print("Maior nota:", maior)
+                        print("Menor nota:", menor)
+                            </code></pre>
+
+                            <!-- Explicação de como encontrar o maior e o menor -->
+                            <p>
+                                Primeiro, o valor localizado na primeira linha e primeira coluna
+                                é armazenado nas variáveis <strong>maior</strong> e
+                                <strong>menor</strong>. Em seguida, cada elemento da matriz é
+                                comparado com esses valores.
+                            </p>
+
+                            <p>
+                                A variável <strong>maior</strong> verifica se o elemento atual
+                                é maior que o valor armazenado nela. Caso seja, esse novo valor
+                                substitui o anterior. Dessa forma, ela sempre guarda o maior
+                                valor encontrado até o momento.
+                            </p>
+
+                            <p>
+                                A variável <strong>menor</strong> realiza o processo inverso:
+                                verifica se o elemento atual é menor que o valor armazenado.
+                                Caso seja, substitui o anterior. Assim, ela sempre guarda
+                                o menor valor encontrado até o momento.
+                            </p>
+
+                            <p>
+                                Ao terminar de percorrer a matriz, as duas variáveis terão
+                                armazenado, respectivamente, o maior e o menor elemento.
+                            </p>
+
+                        </div>
+
+                        <!-- Exercício prático sobre operações matemáticas com matrizes -->
+                        <div class="exercicio-pratico">
+
+                            <!-- Título -->
+                            <h3>Hora de praticar!</h3>
+
+                            <!-- Enunciado -->
+                            <p>
+                                Imagine que você está desenvolvendo um sistema para uma escola
+                                que precisa analisar as notas de três alunos em três provas.
+                            </p>
+
+                            <p>
+                                Crie uma matriz chamada <strong>notas</strong> com três linhas
+                                e três colunas. Cada linha deverá representar um aluno e cada
+                                coluna uma prova.
+                            </p>
+
+                            <p>
+                                Utilize dois laços <strong>for</strong> e o <code>input()</code>
+                                para solicitar ao usuário as notas de cada aluno, armazenando
+                                os valores como números inteiros.
+                            </p>
+
+                            <p>
+                                Depois de preencher a matriz, utilize dois laços
+                                <strong>for</strong> para realizar as seguintes tarefas:
+                            </p>
+
+                            <!-- Lista de tarefas -->
+                            <ul>
+                                <li>Calcular a soma de todas as notas.</li>
+                                <li>Calcular a média geral dos alunos.</li>
+                                <li>Encontrar a maior nota.</li>
+                                <li>Encontrar a menor nota.</li>
+                            </ul>
+
+                            <p>
+                                Ao finalizar, exiba a soma, a média, a maior e a menor nota.
+                            </p>
+
+                            <p>
+                                <strong>Atenção:</strong> utilize os contadores
+                                <strong>i</strong> e <strong>j</strong> para percorrer
+                                as posições da matriz.
+                            </p>
+
+                        </div>
+
+                        <!-- Editor de código do exercício -->
+                        <div class="editor-codigo">
+
+                            <!-- div com os elementos do topo do codigo -->
+                            <div class="editor-cabecalho">
+                                <!-- destacando com span -->
+                                <span>Python</span>
+                                <span>main.py</span>
+                            </div>
+
+                            <!-- Área de edição -->
+                            <textarea id="codigoAlunoOperacoesMatriz" placeholder="Digite seu código Python aqui..."></textarea>
+
+                            <!-- Botão para executar -->
+                            <button id="executarCodigoOperacoesMatriz">Run Code</button>
+
+                        </div>
+
+                        <!-- Terminal do exercício -->
+                        <div class="terminal">
+
+                            <!-- div com o texto no topo destacado -->
+                            <div class="terminal-cabecalho">
+                                <span>Terminal</span>
+                            </div>
+                            
+
+                            <!-- Saída do programa -->
+                            <div id="saidaTerminalOperacoesMatriz">
+                                <p>Aguardando execução do código...</p>
+                            </div>
+
+                        </div>
+                    </article>
+
+                    <!-- Conteúdo sobre funções -->
+                    <article class="topico-aula">
+
+                        <!-- Título -->
+                        <h2>O que são Funções?</h2>
+
+                        <!-- Explicação -->
+                        <p>
+                            Em Python, as funções são blocos de código criados para realizar
+                            tarefas específicas. Elas permitem organizar melhor o programa
+                            e reutilizar códigos sempre que necessário, sem precisar escrever
+                            as mesmas instruções várias vezes.
+                        </p>
+
+                        <!-- Exemplo de código -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Titulo -->
+                            <h3>Criando uma função</h3>
+
+                            <!-- Explicação -->
+                            <p>
+                                Para criar uma função em Python, utilizamos a palavra-chave
+                                <code>def</code>, seguida do nome da função e dos parênteses.
+                                As instruções que fazem parte dela devem ficar indentadas.
+                                Para executar a função, basta chamá-la pelo nome, colocando
+                                os parênteses. Dentro deles, também podemos definir parâmetros,
+                                que são variáveis responsáveis por receber informações que a
+                                função utilizará durante sua execução. Dessa forma, podemos
+                                utilizar a mesma função com diferentes valores, sem precisar
+                                modificar o código.
+                            </p>
+
+                            <!-- Código -->
+                            <pre><code>
+                        def saudacao():
+                            print("Olá! Seja bem-vindo!")
+
+                        saudacao()
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Exemplo de código -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Título -->
+                            <h3>Funções para operações matemáticas</h3>
+
+                            <!-- Explicação -->
+                            <p>
+                                Também podemos utilizar funções para realizar operações matemáticas.
+                                Para isso, criamos uma função para cada operação e recebemos os
+                                números que serão utilizados por meio dos parâmetros.
+                            </p>
+
+                            <!-- Código -->
+                            <pre><code>
+                        def somar(a, b):
+                            return a + b
+
+                        def subtrair(a, b):
+                            return a - b
+
+                        def multiplicar(a, b):
+                            return a * b
+
+                        def dividir(a, b):
+                            return a / b
+
+                        # primeiro número representa "a", segundo número representa "b" na função
+                        somar(10, 5)
+                        subtrair(10, 5)
+                        multiplicar(10, 5)
+                        dividir(10, 5)
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Exercício prático -->
+                        <div class="exercicio-pratico">
+
+                            <!-- Título -->
+                            <h3>Hora de praticar!</h3>
+
+                            <!-- Enunciado -->
+                            <p>
+                                Agora é sua vez! Crie um programa utilizando duas funções:
+                            </p>
+
+                            <p>
+                                <strong>1. Função de texto:</strong> crie uma função que exiba uma mensagem
+                                de sua escolha utilizando <code>print()</code>. Pode ser uma
+                                saudação, uma apresentação ou qualquer outra mensagem.
+                            </p>
+
+                            <p>
+                                <strong>2. Função matemática:</strong> crie uma função que receba dois números
+                                como parâmetros e realize uma operação matemática de sua escolha.
+                                Utilize <code>return</code> para devolver o resultado, armazene
+                                esse valor em uma variável e exiba-o com <code>print()</code>.
+                            </p>
+
+                            <p>
+                                Você pode escolher entre soma, subtração, multiplicação,
+                                divisão ou outra operação matemática que conhecer.
+                            </p>
+
+                        </div>
+
+                        <!-- Editor de código do exercício -->
+                        <div class="editor-codigo">
+
+                            <!-- div com os elementos do topo do codigo -->
+                            <div class="editor-cabecalho">
+                                <!-- destacando com span -->
+                                <span>Python</span>
+                                <span>main.py</span>
+                            </div>
+
+                            <!-- Área de código -->
+                            <textarea id="codigoAlunoFuncoesExercicio1" placeholder="Digite seu código Python aqui..."></textarea>
+
+                            <!-- Botão para executar -->
+                            <button id="executarFuncoesExercicio1">Run Code</button>
+
+                        </div>
+
+                        <!-- Terminal do exercício -->
+                        <div class="terminal">
+
+                            <!-- div com o texto no topo destacado -->
+                            <div class="terminal-cabecalho">
+                                <span>Terminal</span>
+                            </div>
+
+                            <div id="saidaTerminalFuncoesExercicio1">
+                                <p>Aguardando execução do código...</p>
+                            </div>
+                        </div>
+
+                    </article>
+
+                    <!-- Conteúdo sobre dicionários -->
+                    <article class="topico-aula">
+
+                        <!-- Título -->
+                        <h2>O que são Dicionários?</h2>
+
+                        <!-- Explicação -->
+                        <p>
+                            Em Python, os dicionários são estruturas utilizadas para armazenar
+                            informações em pares de chave e valor. Cada chave funciona como
+                            um identificador que permite acessar seu respectivo valor.
+                            Diferentemente dos vetores, que utilizam posições numéricas para
+                            acessar seus elementos, os dicionários utilizam chaves, tornando
+                            a organização e a consulta de informações mais práticas.
+                        </p>
+
+                        <!-- Exemplo de código -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Título -->
+                            <h3>Criando e acessando dicionários</h3>
+
+                            <!-- Explicação -->
+                            <p>
+                                Para criar um dicionário em Python, utilizamos as chaves
+                                <code>{}</code>, definindo cada informação por meio de um par
+                                de chave e valor, separados por dois-pontos. Para acessar
+                                uma informação, basta utilizar sua chave entre colchetes.
+                            </p>
+
+                            <!-- Código -->
+                            <pre><code>
+                        pessoa = {
+                            "nome": "Rafael",
+                            "idade": 18,
+                            "cidade": "São Paulo"
+                        }
+
+                        # nome do dicionario = pessoa
+                        # chaves = nome, idade, cidade
+                        # valores - Rafael, 18, São Paulo
+
+                        print("Nome:", pessoa["nome"])
+                        print("Idade:", pessoa["idade"])
+                        print("Cidade:", pessoa["cidade"])
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Exemplo de código -->
+                        <div class="exemplo-codigo">
+
+                            <!-- Título -->
+                            <h3>Adicionando e modificando informações</h3>
+
+                            <!-- Explicação -->
+                            <p>
+                                Para adicionar uma nova informação ao dicionário, basta definir
+                                uma nova chave e atribuir um valor a ela. Caso a chave já exista,
+                                o valor associado a ela será substituído pelo novo valor.
+                            </p>
+
+                            <!-- Código -->
+                            <pre><code>
+                        pessoa = {
+                            "nome": "Rafael",
+                            "idade": 18
+                        }
+
+                        # Adicionando uma nova chave com valor
+                        pessoa["cidade"] = "São Paulo"
+
+                        # Modificando um valor de uma chave já existente
+                        pessoa["idade"] = 19
+
+                        # Removendo uma chave
+                        pessoa.pop("cidade")
+
+                        print(pessoa)
+                            </code></pre>
+
+                        </div>
+
+                        <!-- Exercício prático -->
+                        <div class="exercicio-pratico">
+
+                            <!-- Título -->
+                            <h3>Hora de praticar!</h3>
+
+                            <!-- Enunciado -->
+                            <p>
+                                Agora é sua vez! Crie um programa utilizando um dicionário
+                                para armazenar informações de sua escolha.
+                            </p>
+
+                            <p>
+                                <strong>1. Criação:</strong> crie um dicionário com pelo menos
+                                três pares de chave e valor.
+                            </p>
+
+                            <p>
+                                <strong>2. Adição:</strong> adicione uma nova informação ao
+                                dicionário.
+                            </p>
+
+                            <p>
+                                <strong>3. Modificação:</strong> escolha uma informação existente
+                                e altere seu valor.
+                            </p>
+
+                            <p>
+                                <strong>4. Remoção:</strong> exclua uma informação do dicionário,
+                                removendo sua chave e seu respectivo valor.
+                            </p>
+
+                            <p>
+                                <strong>5. Exibição:</strong> mostre todas as chaves e todos os
+                                valores do dicionário separadamente.
+                            </p>
+
+                        </div>
+
+                        <!-- Editor de código do exercício -->
+                        <div class="editor-codigo">
+
+                            <!-- div com os elementos do topo do codigo -->
+                            <div class="editor-cabecalho">
+                                <!-- destacando com span -->
+                                <span>Python</span>
+                                <span>main.py</span>
+                            </div>
+
+                            <!-- Área de código -->
+                            <textarea id="codigoAlunoDicionarios" placeholder="Digite seu código Python aqui..."></textarea>
+
+                            <!-- Botão para executar -->
+                            <button id="executarCodigoDicionarios">Run Code</button>
+
+                        </div>
+
+                        <!-- Terminal do exercício -->
+                        <div class="terminal">
+
+                            <!-- div com o texto no topo destacado -->
+                            <div class="terminal-cabecalho">
+                                <span>Terminal</span>
+                            </div>
+
+                            <div id="saidaTerminalDicionarios">
+                                <p>Aguardando execução do código...</p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <!--Rodapé do site -->
+        <footer>
+            <p> &copy; 2026 Além do Código. Todos os direitos reservados.</p>
+        </footer>
+
+        <!-- Biblioteca Pyodide para executar Python no navegador -->
+        <script src="https://cdn.jsdelivr.net/pyodide/v314.0.8/full/pyodide.js"></script>
+
+        <script src="intermediario.js"></script>
+
+        <!-- Importando js que tem a transição de paginas -->
+        <script src="index.js"></script>
+    </body>
+</html>

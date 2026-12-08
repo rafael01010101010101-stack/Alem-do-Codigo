@@ -1,0 +1,749 @@
+/* Remove as margens e espaçamentos padrões */
+* {
+    /* tirando margens e espaçamentos definidos pelo navegador, fazendo a pagina pegar a tela inteira... */
+    margin: 0;
+    padding: 0;
+    /* box-sizing = faz com q o widht e o height possua um tamanho e esse tamanho ja inclua o conteudo da caixa, ... */ 
+    /* o espaçamento interno e a borda*/
+    box-sizing: border-box;
+}
+
+/* Configurações do corpo da página */
+body {
+    background-color: #070D1D;
+    color: #FFFFFF;
+    font-family: Arial, sans-serif;
+}
+
+/* Rolagem suave entre as seções ao clicar em links no html inteiro */
+html {
+    /* fazendo a rolagem suavemente... */
+    scroll-behavior: smooth;
+}
+
+/* Estilização do cabeçalho */
+header {
+    background-color: #0B1224;
+    border-bottom: 1px solid #183B68;
+    padding: 15px 30px;
+}
+
+/* Organização da barra de navegação */
+nav {
+    /* colocando os intens lado a lado */
+    display: flex;
+    /* distribui os elementos deixando o primeiro no começo na esquerda e o ultimo no final na direita */
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Agrupa a logo e o nome do site lado a lado */
+.logo {
+    display: flex;
+    align-items: center;
+    /* espaço entre a imagem e o texto */
+    gap: 12px;
+    /* remove o sublinhado do link */
+    text-decoration: none;
+}
+
+/* Tamanho da logo */
+.logo img {
+    height: 40px;
+    /* mantém a proporção da imagem */
+    width: auto;
+}
+
+/* Estilização do nome do projeto */
+nav h1 {
+    font-size: 28px;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+/* Destaque da palavra Código com cor diferente */
+nav h1 span {
+    color: #00BFFF;
+}
+
+/* Organização das abas de navegação */
+nav ul {
+    display: flex;
+
+    /* remove as bolinhas das listas */
+    list-style: none;
+    /* 30px de espaço em relação a outros itens */
+    gap: 30px;
+}
+
+/* Estilização dos links */
+nav ul li a {
+    color: #DCE6F5;
+    /* remove o sublinhado padrão dos links */
+    text-decoration: none;
+    font-size: 16px;
+    /* faz as mudanças visuais ocorrem em 0.3 segundos */
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse nos links */
+nav ul li a:hover {
+    color: #00BFFF;
+}
+
+/* Destaque da página atual */
+nav ul li a.ativo {
+    color: #FFFFFF;
+    border: 1px solid #743BFF;
+    border-radius: 25px;
+    padding: 8px 20px;
+    box-shadow: 0 0 10px #0066FF;
+}
+
+/* Mudando o espaçamento interno e centralizando os textos do section inicio */
+#inicio {
+    padding: 80px 40px;
+    text-align: center;
+}
+
+/* h2 do section inicio */
+#inicio h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+/* h3 do section inicio */
+#inicio h3 {
+    color: #B05CFF;
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+/* p do section inicio */
+#inicio p {
+    color: #C4CCDA;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+
+/* Botão do section inicio para acessar o conteudo da pagina */
+#inicio a {
+    display: inline-block;
+    background: linear-gradient(90deg, #00BFFF, #743BFF);
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+#inicio a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 15px #0066FF;
+}
+
+/* Seção sobre o conceito de programação */
+#conceito {
+    padding: 40px 40px;
+}
+
+/* Título da seção */
+.titulo-secao {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+/* Título principal da seção */
+.titulo-secao h2 {
+    font-size: 34px;
+    margin-bottom: 30px;
+}
+
+/* Destaque da palavra Programação */
+.titulo-secao h2 span {
+    color: #00BFFF;
+}
+
+/* Texto explicativo */
+.titulo-secao p {
+    color: #C4CCDA;
+    font-size: 18px;
+    max-width: 850px;
+    margin: 0 auto;
+
+    /* aumenta o espaçamento entre as linhas do texto */
+    line-height: 1.6;
+}
+
+/* Organização dos cards */
+.cards-conceito {
+    /* deixando os cards como linhas e colunas */
+    display: grid;
+    /* 4 = repete a configuração 4 vezes */
+    /* 1fr = vai usar 1 fração do espaço disponivel no grid */
+    /* resumindo: ta criando 4 colunas */
+    grid-template-columns: repeat(4, 1fr);
+
+    /* espaço entre as linhas e colunas */
+    gap: 20px;
+}
+
+/* Estilização dos cards */
+.card-conceito {
+    background: linear-gradient(145deg, #111E3B, #0B142A);
+    border: 1px solid #203B68;
+    border-radius: 18px;
+    padding: 25px;
+    min-height: 230px;
+    transition: 0.3s;
+}
+
+/* Título dos cards */
+.card-conceito h3 {
+    color: #FFFFFF;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+/* Texto dos cards */
+.card-conceito p {
+    color: #C4CCDA;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Efeito ao passar o mouse */
+.card-conceito:hover {
+    transform: translateY(-5px);
+    border-color: #743BFF;
+    box-shadow: 0 0 15px #263C80;
+}
+
+/* Link do último card */
+.card-conceito a {
+    /* vai usar o tamanho maximo do container */
+    display: inline-block;
+    margin-top: 20px;
+    color: #00BFFF;
+    text-decoration: none;
+    /* deixando em negrito */
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* mudando a cor do link para conhecer os niveis ao passar o mouse por cima */
+.card-conceito a:hover {
+    color: #A855F7;
+}
+
+/* Seção de profissões */
+#profissoes {
+    padding: 80px 40px;
+    background: linear-gradient(180deg, #070D1D, #0B142A);
+}
+
+/* Apresentação das profissões */
+.titulo-profissoes {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+/* h2 da seção de profissões */
+.titulo-profissoes h2 {
+    font-size: 34px;
+    margin-bottom: 30px;
+    margin-top: 100px;
+}
+
+/* Estilizando a cor do texto no <span> */
+.titulo-profissoes h2 span {
+    color: #00BFFF;
+}
+
+/* p da seção de profissões */
+.titulo-profissoes p {
+    color: #C4CCDA;
+    font-size: 17px;
+    line-height: 1.6;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+/* Organização das profissões transformando em linhas e colunas */
+.lista-profissoes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Estilo dos cards de profissões */
+.card-profissao {
+    background: linear-gradient(145deg, #111E3B, #0B142A);
+    border: 1px solid #203B68;
+    border-radius: 15px;
+    padding: 25px;
+    min-height: 180px;
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+.card-profissao:hover {
+    transform: translateY(-5px);
+    border-color: #743BFF;
+    box-shadow: 0 0 15px #263C80;
+}
+
+/* Títulos das profissões */
+.card-profissao h3 {
+    color: #00BFFF;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+/* Descrições das profissões */
+.card-profissao p {
+    color: #C4CCDA;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Mensagem final das profissões */
+.mensagem-profissoes {
+    background: linear-gradient(110deg, #101E3D, #21163D);
+    border: 1px solid #743BFF;
+    border-radius: 15px;
+    padding: 25px;
+    margin-top: 40px;
+    margin-bottom: 100px;
+    text-align: center;
+    box-shadow: 0 0 12px #263C80;
+}
+
+/* Título da mensagem */
+.mensagem-profissoes h3 {
+    color: #00BFFF;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+/* Texto da mensagem */
+.mensagem-profissoes p {
+    color: #DCE6F5;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Organização da área do exemplo */
+.codigo-exemplo {
+    display: grid;
+    /* criando duas colunas */
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    background-color: #101B35;
+    border: 1px solid #203B68;
+    border-radius: 18px;
+    padding: 30px;
+    margin-bottom: 35px;
+    align-items: center;
+}
+
+/* Título da apresentação do código */
+.codigo-texto h3 {
+    font-size: 24px;
+    color: #FFFFFF;
+    margin-bottom: 15px;
+}
+
+/* Descrição do exemplo */
+.codigo-texto p {
+    color: #C4CCDA;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Janela de apresentação do código */
+.codigo-janela {
+    background-color: #080D19;
+    border: 1px solid #203B68;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+/* Identificação da linguagem */
+.codigo-janela p {
+    color: #A855F7;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Formatação do código */
+.codigo-janela pre {
+    color: #00BFFF;
+    font-size: 18px;
+
+    /* Permite criar uma rolagem horizontal caso o código seja maior que o espaço disponível */
+    overflow-x: auto;
+}
+
+/* Formatação do texto de código */
+.codigo-janela code {
+    font-family: Consolas, monospace;
+}
+
+/* Botão para copiar o código */
+#copiarCodigo {
+    margin-top: 18px;
+    padding: 10px 18px;
+    background: linear-gradient(90deg, #00BFFF, #743BFF);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+#copiarCodigo:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 12px #0066FF;
+}
+
+/* Seção sobre o funcionamento da programação */
+#funcionamento {
+    padding: 60px 40px;
+}
+
+/* Organização dos três cards */
+.etapas-programacao {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Estilização dos cards */
+.card-etapa {
+    background: linear-gradient(145deg, #111E3B, #0B142A);
+    border: 1px solid #203B68;
+    border-radius: 18px;
+    padding: 30px;
+    min-height: 200px;
+    transition: 0.3s;
+}
+
+/* Título dos cards */
+.card-etapa h3 {
+    color: #00BFFF;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+/* Texto dos cards */
+.card-etapa p {
+    color: #C4CCDA;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Efeito ao passar o mouse */
+.card-etapa:hover {
+    transform: translateY(-5px);
+    border-color: #743BFF;
+    box-shadow: 0 0 15px #263C80;
+}
+
+/* Seção de exemplo de algoritmo */
+#algoritmo {
+    padding: 60px 40px;
+}
+
+/* Organização do conteúdo */
+.exemplo-algoritmo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    background: linear-gradient(145deg, #111E3B, #0B142A);
+    border: 1px solid #203B68;
+    border-radius: 18px;
+    padding: 35px;
+}
+
+/* Título do exemplo */
+.texto-algoritmo h3,
+.passos-algoritmo h3 {
+    color: #FFFFFF;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+/* Texto explicativo */
+.texto-algoritmo p {
+    color: #C4CCDA;
+    font-size: 16px;
+
+    /* altura da linha do texto */
+    line-height: 1.7;
+}
+
+/* Lista de passos do algoritmo */
+.passos-algoritmo ol {
+    padding-left: 25px;
+}
+
+/* Itens da lista */
+.passos-algoritmo li {
+    color: #C4CCDA;
+    font-size: 16px;
+    line-height: 2;
+    padding-left: 5px;
+}
+
+/* Área do exemplo de pseudocódigo */
+.pseudocodigo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+    margin-top: 30px;
+    background-color: #101B35;
+    border: 1px solid #203B68;
+    border-radius: 18px;
+    padding: 30px;
+}
+
+/* Título do pseudocódigo */
+.pseudocodigo-texto h3 {
+    color: #FFFFFF;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+/* Texto explicativo */
+.pseudocodigo-texto p {
+    color: #C4CCDA;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Janela do pseudocódigo */
+.pseudocodigo-janela {
+    background-color: #080D19;
+    border: 1px solid #203B68;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+/* Identificação do pseudocódigo */
+.pseudocodigo-janela p {
+    color: #A855F7;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Código apresentado */
+.pseudocodigo-janela pre {
+    color: #00BFFF;
+    font-size: 16px;
+    overflow-x: auto;
+}
+
+/* Fonte do código */
+.pseudocodigo-janela code {
+    font-family: Consolas, monospace;
+}
+
+/* Comparação entre pseudocódigo e Python */
+.comparacao-codigo {
+    margin-top: 60px;
+}
+
+/* Organização dos blocos de código */
+.codigos-comparacao {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+/* Blocos de comparação */
+.codigo-comparacao {
+    background-color: #080D19;
+    border: 1px solid #203B68;
+    border-radius: 12px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+/* Títulos dos blocos */
+.codigo-comparacao h3 {
+    color: #A855F7;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* Conteúdo dos códigos */
+.codigo-comparacao pre {
+    color: #00BFFF;
+    font-size: 14px;
+    overflow-x: auto;
+}
+
+/* Fonte dos códigos */
+.codigo-comparacao code {
+    font-family: Consolas, monospace;
+}
+
+/* Rodapé do site */
+footer {
+    background-color: #0B1224;
+    border-top: 1px solid #183B68;
+    color: #C4CCDA;
+    text-align: center;
+    font-size: 14px;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Responsividade do cabeçalho para diferentes tamanhos de telas */
+@media (max-width: 800px) {
+
+    /* Cabeçalho */
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* Introdução */
+    #inicio {
+        padding: 60px 25px;
+    }
+
+    #inicio h1 {
+        font-size: 32px;
+    }
+
+    /* Conteúdo das aulas */
+    #conteudo-aprendizado {
+        padding: 25px 20px 60px;
+    }
+
+    .topico-aula {
+        padding: 25px;
+    }
+
+}
+
+/* Responsividade para celulares */
+@media (max-width: 600px) {
+
+    /* Cabeçalho */
+    header {
+        padding: 15px 20px;
+    }
+
+    nav h1 {
+        font-size: 24px;
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+
+    nav ul li a {
+        font-size: 14px;
+    }
+
+    nav ul li a.ativo {
+        padding: 6px 12px;
+    }
+
+    /* Introdução */
+    #inicio {
+        padding: 50px 20px;
+    }
+
+    #inicio h1 {
+        font-size: 28px;
+    }
+
+    #inicio p {
+        font-size: 15px;
+    }
+
+    /* Conteúdo das aulas */
+    #conteudo-aprendizado {
+        padding: 20px 15px 50px;
+    }
+
+    .topico-aula {
+        padding: 18px;
+    }
+
+    .topico-aula h2 {
+        font-size: 22px;
+    }
+
+    .topico-aula h3 {
+        font-size: 18px;
+    }
+
+    .topico-aula p {
+        font-size: 14px;
+    }
+
+    /* Exemplos e explicações */
+    .topico-aula pre {
+        padding: 15px;
+    }
+
+    .topico-aula pre code {
+        font-size: 12px;
+    }
+
+    .explicacao-codigo,
+    .tipos-dados,
+    .conversao-dados,
+    .operadores-lista,
+    .comparacao-repeticao {
+        padding: 15px;
+    }
+
+    /* Desafios práticos */
+    .exercicio-pratico {
+        padding: 18px;
+    }
+
+    /* Editor de código */
+    .editor-codigo textarea {
+        min-height: 180px;
+        padding: 15px;
+        font-size: 13px;
+    }
+
+    .editor-codigo button {
+        margin: 12px 15px;
+    }
+
+    /* Terminal */
+    .terminal > div:last-child {
+        padding: 15px;
+        font-size: 13px;
+    }
+
+    /* Rodapé */
+    footer {
+        padding: 20px;
+    }
+
+}

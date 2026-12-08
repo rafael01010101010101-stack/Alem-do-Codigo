@@ -1,0 +1,45 @@
+/* Animação de transição de página (igual a do projeto do login) */
+
+/* Animação do conteúdo entrando */
+
+main{
+    /* criando animação do tipo suave e da seguinte velocidade... */
+    animation: suave 0.4s;
+}
+
+/* Usando key frames pra pegar o tipo da animação */
+@keyframes suave{
+    /* from = estado inicial da pagina */
+    from{
+        /* opacidade 0 = invisivel */
+        opacity: 0;
+        /* 0.8 = 80% do tamanho original */
+        transform: scale(0.8);
+    }
+    to{
+        /* to = estado final da animação */
+        /* Totalmente visivel e com seu 100% do tamanho */
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Removendo o conteudo da tela depois de clicar no botão */
+.oculta-main{
+    /* Movendo pra cima */
+    animation: top 0.4s;
+    /* Mantendo as propriedades do estado final do elemento */
+    animation-fill-mode: forwards;
+}
+
+/* pega o top */
+@keyframes top{
+    from{
+        /* começa normal */
+        transform: translateY(0);
+    }
+    to{
+        /* joga pra cima */
+        transform: translateY(-180vh);
+    }
+}

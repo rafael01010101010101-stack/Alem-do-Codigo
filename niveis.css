@@ -1,0 +1,417 @@
+/* Remove as margens e espaçamentos padrões */
+* {
+    /* tirando margens e espaçamentos definidos pelo navegador, fazendo a pagina pegar a tela inteira... */
+    margin: 0;
+    padding: 0;
+    /* box-sizing = faz com q o widht e o height possua um tamanho e esse tamanho ja inclua o conteudo da caixa, ... */ 
+    /* o espaçamento interno e a borda*/
+    box-sizing: border-box;
+}
+
+/* Configurações do corpo da página */
+body {
+    background-color: #070D1D;
+    color: #FFFFFF;
+    font-family: Arial, sans-serif;
+}
+
+/* Rolagem suave entre as seções ao clicar em links no html inteiro */
+html {
+    /* fazendo a rolagem suavemente... */
+    scroll-behavior: smooth;
+}
+
+
+/* Estilização do cabeçalho */
+header {
+    background-color: #0B1224;
+    border-bottom: 1px solid #183B68;
+    padding: 15px 30px;
+}
+
+/* Organização da barra de navegação */
+nav {
+    /* colocando os intens lado a lado */
+    display: flex;
+    /* distribui os elementos deixando o primeiro no começo na esquerda e o ultimo no final na direita */
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Agrupa a logo e o nome do site lado a lado */
+.logo {
+    display: flex;
+    align-items: center;
+    /* espaço entre a imagem e o texto */
+    gap: 12px;
+    /* remove o sublinhado do link */
+    text-decoration: none;
+}
+
+/* Tamanho da logo */
+.logo img {
+    height: 40px;
+    /* mantém a proporção da imagem */
+    width: auto;
+}
+
+/* Estilização do nome do projeto */
+nav h1 {
+    font-size: 28px;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+/* Destaque da palavra Código com cor diferente */
+nav h1 span {
+    color: #00BFFF;
+}
+
+/* Organização das abas de navegação */
+nav ul {
+    display: flex;
+
+    /* remove as bolinhas das listas */
+    list-style: none;
+    /* 30px de espaço em relação a outros itens */
+    gap: 30px;
+}
+
+/* Estilização dos links */
+nav ul li a {
+    color: #DCE6F5;
+    /* remove o sublinhado padrão dos links */
+    text-decoration: none;
+    font-size: 16px;
+    /* faz as mudanças visuais ocorrem em 0.3 segundos */
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse nos links */
+nav ul li a:hover {
+    color: #00BFFF;
+}
+
+/* Destaque da página atual */
+nav ul li a.ativo {
+    color: #FFFFFF;
+    border: 1px solid #743BFF;
+    border-radius: 25px;
+    padding: 8px 20px;
+    box-shadow: 0 0 10px #0066FF;
+}
+
+/* Mudando o espaçamento interno e centralizando os textos do section inicio */
+#inicio {
+     padding: 80px 40px 30px;
+    text-align: center;
+}
+
+/* h2 do section inicio */
+#inicio h2 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+/* h3 do section inicio */
+#inicio h3 {
+    color: #B05CFF;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* p da section inicio */
+#inicio p {
+    color: #C4CCDA;
+    font-size: 18px;
+}
+
+/* espaçamento interno da seção dos níveis */
+#niveis {
+    padding: 20px 40px 40px;
+}
+
+/* Organização dos cards */
+.cards-niveis {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Estilo geral dos cards */
+.card-nivel {
+    background: linear-gradient(145deg, #111E3B, #0B142A);
+    border: 1px solid #203B68;
+    border-radius: 18px;
+    padding: 30px;
+    min-height: 350px;
+    /* transformando em um container flexivel para manipular os elementos dentro dele */
+    display: flex;
+    /* os elementos do conteiner ficaram em posição de colunas */
+    flex-direction: column;
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+.card-nivel:hover {
+    transform: translateY(-5px);
+    border-color: #743BFF;
+    box-shadow: 0 0 15px #263C80;
+}
+
+/* Títulos dos níveis */
+.card-nivel h3 {
+    color: #FFFFFF;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+/* Descrições dos níveis */
+.card-nivel p {
+    color: #C4CCDA;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Listas de conteúdos */
+.card-nivel ul {
+    padding-left: 20px;
+    margin-bottom: 25px;
+}
+
+/* Itens das listas */
+.card-nivel li {
+    color: #C4CCDA;
+    font-size: 15px;
+    line-height: 2;
+}
+
+/* Botões de acesso aos conteúdos */
+.card-nivel a {
+    display: inline-block;
+    background: linear-gradient(90deg, #00BFFF, #743BFF);
+    color: #FFFFFF;
+    /* sem sublinhado padrão do texto que é um link*/
+    text-decoration: none;
+    text-align: center;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+.card-nivel a:hover {
+    /* Y = para cima; -3px = movimenta para cima */
+    transform: translateY(-3px);
+    box-shadow: 0 0 15px #0066FF;
+}
+
+/* Cores dos títulos de cada nível */
+.card-nivel.iniciante h3 {
+    color: #39FF88;
+}
+
+.card-nivel.intermediario h3 {
+    color: #00BFFF;
+}
+
+.card-nivel.avancado h3 {
+    color: #FF4D6D;
+}
+
+/* Mensagem top */
+#mensagem {
+    padding: 25px 40px;
+}
+
+/* Caixa da mensagem */
+.mensagem-texto {
+    background: linear-gradient(110deg, #101E3D, #21163D);
+    border: 1px solid #743BFF;
+    border-radius: 14px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 0 12px #263C80;
+}
+
+/* Título da mensagem */
+.mensagem-texto h3 {
+    color: #00BFFF;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+/* Texto da mensagem */
+.mensagem-texto p {
+    color: #DCE6F5;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Rodapé do site */
+footer {
+    background-color: #0B1224;
+    border-top: 1px solid #183B68;
+    color: #C4CCDA;
+    text-align: center;
+    font-size: 14px;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Responsividade do cabeçalho */
+@media (max-width: 800px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+}
+
+/* Responsividade do cabeçalho para diferentes tamanhos de telas */
+@media (max-width: 800px) {
+
+    /* Cabeçalho */
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* Introdução */
+    #inicio {
+        padding: 60px 25px;
+    }
+
+    #inicio h1 {
+        font-size: 32px;
+    }
+
+    /* Conteúdo das aulas */
+    #conteudo-aprendizado {
+        padding: 25px 20px 60px;
+    }
+
+    .topico-aula {
+        padding: 25px;
+    }
+
+}
+
+/* Responsividade para celulares */
+@media (max-width: 600px) {
+
+    /* Cabeçalho */
+    header {
+        padding: 15px 20px;
+    }
+
+    nav h1 {
+        font-size: 24px;
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+
+    nav ul li a {
+        font-size: 14px;
+    }
+
+    nav ul li a.ativo {
+        padding: 6px 12px;
+    }
+
+    /* Introdução */
+    #inicio {
+        padding: 50px 20px;
+    }
+
+    #inicio h1 {
+        font-size: 28px;
+    }
+
+    #inicio p {
+        font-size: 15px;
+    }
+
+    /* Conteúdo das aulas */
+    #conteudo-aprendizado {
+        padding: 20px 15px 50px;
+    }
+
+    .topico-aula {
+        padding: 18px;
+    }
+
+    .topico-aula h2 {
+        font-size: 22px;
+    }
+
+    .topico-aula h3 {
+        font-size: 18px;
+    }
+
+    .topico-aula p {
+        font-size: 14px;
+    }
+
+    /* Exemplos e explicações */
+    .topico-aula pre {
+        padding: 15px;
+    }
+
+    .topico-aula pre code {
+        font-size: 12px;
+    }
+
+    .explicacao-codigo,
+    .tipos-dados,
+    .conversao-dados,
+    .operadores-lista,
+    .comparacao-repeticao {
+        padding: 15px;
+    }
+
+    /* Desafios práticos */
+    .exercicio-pratico {
+        padding: 18px;
+    }
+
+    /* Editor de código */
+    .editor-codigo textarea {
+        min-height: 180px;
+        padding: 15px;
+        font-size: 13px;
+    }
+
+    .editor-codigo button {
+        margin: 12px 15px;
+    }
+
+    /* Terminal */
+    .terminal > div:last-child {
+        padding: 15px;
+        font-size: 13px;
+    }
+
+    /* Rodapé */
+    footer {
+        padding: 20px;
+    }
+
+}
