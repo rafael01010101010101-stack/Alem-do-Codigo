@@ -23,7 +23,6 @@ A proposta surgiu da percepção de que muitas pessoas têm interesse em aprende
 - CSS
 - JavaScript
 - Python (linguagem utilizada nos exemplos práticos)
-- C (utilizada em conteúdos específicos, como ponteiros e gerenciamento de memória)
 
 ## Objetivo
 
@@ -39,4 +38,4 @@ Por ser um site desenvolvido com HTML, CSS e JavaScript, não é necessário ins
 
 ## Autor
 
-Desenvolvido por um estudante do curso de Sistemas de Informação como projeto de extensão acadêmica.
+Desenvolvido por Rafael de Barros Almeida.
